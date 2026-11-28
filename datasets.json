@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "2d9510199d0deede",
+  "catalog_id": "929e95b0df841b66",
   "catalog_version": "17",
   "schema_version": "0.0.17",
   "builder_version": "1.0.0",
-  "built_utc": "2026-11-28T16:58:52+00:00",
+  "built_utc": "2026-11-28T23:42:42+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -5626,6 +5626,56 @@
    "json": "datasets/PXD032900-tmt.json",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD032900-tmt.html",
    "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD032900-tmt.json"
+  },
+  {
+   "dataset_id": "PXD032932",
+   "accession": "PXD032932",
+   "split_group": null,
+   "split_reason": null,
+   "title": "A TMT- based comparative quantitative proteomics analysis was used to reveal the changes of plasma proteomics profiles between longevity subjects and non-longevity area participants  in order to identify plasma proteins associated with glucose metabolism in longevity population",
+   "organisms": [
+    "NCBITaxon:9606"
+   ],
+   "organism_names": [
+    "Homo sapiens"
+   ],
+   "acquisition": "DDA",
+   "quant_method": "isobaric",
+   "labelling": "TMT",
+   "enrichment": [
+    "none"
+   ],
+   "enrichment_mixed": false,
+   "n_runs": 27,
+   "n_samples": 12,
+   "n_psms_1pct": 100734,
+   "n_peptidoforms_1pct": 9502,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 1323,
+   "n_ptm_sites": 19268,
+   "sdrf_status": "trusted",
+   "findings_by_severity": {
+    "error": 0,
+    "warning": 6,
+    "info": 4
+   },
+   "finding_codes": [
+    "isobaric_channels_not_in_sdrf",
+    "isobaric_reference_channels",
+    "isobaric_rows_ambiguous_peptides",
+    "low_core_use",
+    "low_id_rate",
+    "no_output_sdrf",
+    "occupancy_not_ingested",
+    "output_sdrf_failed",
+    "run_counts_missing",
+    "unplaced_ptm_sites"
+   ],
+   "summary": "PXD032932 is a DDA isobaric dataset (Homo sapiens) with 27 runs, 12 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 100,734 PSMs and 1,323 protein groups; 9,502 peptidoforms pass 1% on its PEP q-value, and the repository holds 19,268 PTM sites for it. 6 open warnings about it are recorded.",
+   "page": "datasets/PXD032932.html",
+   "json": "datasets/PXD032932.json",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD032932.html",
+   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD032932.json"
   },
   {
    "dataset_id": "PXD033430",

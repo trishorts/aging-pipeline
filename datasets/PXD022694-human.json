@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "a623c157a68a2725",
+  "catalog_id": "2d9510199d0deede",
   "catalog_version": "17",
   "schema_version": "0.0.17",
   "builder_version": "1.0.0",
-  "built_utc": "2026-11-28T11:53:34+00:00",
+  "built_utc": "2026-11-28T16:58:52+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -438,7 +438,9 @@
    "run_counts_missing",
    "unplaced_ptm_sites"
   ],
-  "siblings": [],
+  "siblings": [
+   "PXD022694-mouse"
+  ],
   "bundle": {
    "bundle_id": "cc2f5baf1ca4a35c",
    "written_utc": "2026-11-28T11:21:51+00:00",
@@ -449,7 +451,7 @@
    ],
    "reconciliation_explained": []
   },
-  "summary": "PXD022694-human is a DDA label-free dataset (Homo sapiens) with 20 runs, 2 samples and enrichment: affinity_purification. It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 86,099 PSMs and 3,439 protein groups; 23,962 peptidoforms pass 1% on its PEP q-value, and the repository holds 7,006 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD022694, which was searched in parts (split by species). No other part of it is in this repository.",
+  "summary": "PXD022694-human is a DDA label-free dataset (Homo sapiens) with 20 runs, 2 samples and enrichment: affinity_purification. It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 86,099 PSMs and 3,439 protein groups; 23,962 peptidoforms pass 1% on its PEP q-value, and the repository holds 7,006 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD022694, which was searched in parts (split by species). The deposit's other part is PXD022694-mouse.",
   "page": "datasets/PXD022694-human.html",
   "json": "datasets/PXD022694-human.json",
   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD022694-human.html",

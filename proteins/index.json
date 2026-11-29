@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "929e95b0df841b66",
+  "catalog_id": "b0efaa500a190870",
   "catalog_version": "17",
   "schema_version": "0.0.17",
   "builder_version": "1.0.0",
-  "built_utc": "2026-11-28T23:42:42+00:00",
+  "built_utc": "2026-11-29T00:21:58+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -898,9 +898,13 @@
    "file": "proteins/A0ACM8R.json",
    "n": 4
   },
+  "A0ACN": {
+   "file": "proteins/A0ACN.json",
+   "n": 1
+  },
   "A0ACP": {
    "file": "proteins/A0ACP.json",
-   "n": 97
+   "n": 119
   },
   "A0AU": {
    "file": "proteins/A0AU.json",
@@ -916,7 +920,7 @@
   },
   "A0J": {
    "file": "proteins/A0J.json",
-   "n": 23
+   "n": 24
   },
   "A0M": {
    "file": "proteins/A0M.json",
@@ -1744,7 +1748,7 @@
   },
   "E9QA": {
    "file": "proteins/E9QA.json",
-   "n": 28
+   "n": 29
   },
   "E9QM": {
    "file": "proteins/E9QM.json",
@@ -13060,6 +13064,10 @@
   },
   "Q8C1N": {
    "file": "proteins/Q8C1N.json",
+   "n": 1
+  },
+  "Q8C1P": {
+   "file": "proteins/Q8C1P.json",
    "n": 1
   },
   "Q8C1Q": {
@@ -24448,7 +24456,7 @@
   },
   "Q9Z0L": {
    "file": "proteins/Q9Z0L.json",
-   "n": 5
+   "n": 6
   },
   "Q9Z0M": {
    "file": "proteins/Q9Z0M.json",
@@ -24803,7 +24811,7 @@
   "1": 31,
   "2": 15,
   "3": 3,
-  "4": 31,
+  "4": 30,
   "5": 4,
   "6": 1,
   "8": 1,
@@ -24811,10 +24819,10 @@
   "A": 1564,
   "B": 413,
   "C": 2360,
-  "D": 755,
+  "D": 756,
   "E": 726,
   "F": 746,
-  "G": 1145,
+  "G": 1146,
   "H": 663,
   "I": 895,
   "J": 46,

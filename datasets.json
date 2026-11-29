@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "929e95b0df841b66",
+  "catalog_id": "b0efaa500a190870",
   "catalog_version": "17",
   "schema_version": "0.0.17",
   "builder_version": "1.0.0",
-  "built_utc": "2026-11-28T23:42:42+00:00",
+  "built_utc": "2026-11-29T00:21:58+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -9241,6 +9241,55 @@
    "json": "datasets/PXD058253.json",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD058253.html",
    "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD058253.json"
+  },
+  {
+   "dataset_id": "PXD058344",
+   "accession": "PXD058344",
+   "split_group": null,
+   "split_reason": null,
+   "title": "Mitochondrial Protein Import Stress Causes Lysosomal Damage and Tissue Atrophy",
+   "organisms": [
+    "NCBITaxon:10090"
+   ],
+   "organism_names": [
+    "Mus musculus"
+   ],
+   "acquisition": "DDA",
+   "quant_method": "isobaric",
+   "labelling": "TMT",
+   "enrichment": [
+    "none"
+   ],
+   "enrichment_mixed": false,
+   "n_runs": 9,
+   "n_samples": 8,
+   "n_psms_1pct": 66947,
+   "n_peptidoforms_1pct": 18737,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 2708,
+   "n_ptm_sites": 31561,
+   "sdrf_status": "trusted",
+   "findings_by_severity": {
+    "error": 0,
+    "warning": 5,
+    "info": 4
+   },
+   "finding_codes": [
+    "isobaric_channels_not_in_sdrf",
+    "isobaric_reference_channels",
+    "isobaric_rows_ambiguous_peptides",
+    "low_core_use",
+    "no_output_sdrf",
+    "occupancy_not_ingested",
+    "output_sdrf_failed",
+    "run_counts_missing",
+    "unplaced_ptm_sites"
+   ],
+   "summary": "PXD058344 is a DDA isobaric dataset (Mus musculus) with 9 runs, 8 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 66,947 PSMs and 2,708 protein groups; 18,737 peptidoforms pass 1% on its PEP q-value, and the repository holds 31,561 PTM sites for it. 5 open warnings about it are recorded.",
+   "page": "datasets/PXD058344.html",
+   "json": "datasets/PXD058344.json",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD058344.html",
+   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD058344.json"
   },
   {
    "dataset_id": "PXD058611",

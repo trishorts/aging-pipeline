@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "b0efaa500a190870",
-  "catalog_version": "17",
+  "catalog_id": "82b24903ee2c083c",
+  "catalog_version": "18",
   "schema_version": "0.0.17",
-  "builder_version": "1.0.0",
-  "built_utc": "2026-11-29T00:21:58+00:00",
+  "builder_version": "1.0.3",
+  "built_utc": "2026-12-01T21:09:52+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -12,7 +12,7 @@
   "dataset_id": "PXD058344",
   "accession": "PXD058344",
   "split_group": null,
-  "bundle_id": "40e89790e11ed031",
+  "bundle_id": "6200ebd26e4c78eb",
   "title": "Mitochondrial Protein Import Stress Causes Lysosomal Damage and Tissue Atrophy",
   "organisms": [
    "NCBITaxon:10090"
@@ -22,7 +22,7 @@
   "quant_scale": "reporter_ms2",
   "labelling": "TMT",
   "enrichment": [
-   "none"
+   "other"
   ],
   "enrichment_mixed": false,
   "instrument_vendor": null,
@@ -39,7 +39,9 @@
   "n_ptm_sites": 31561,
   "n_quant_values": 294853,
   "n_open_findings": 5,
-  "restrictions": [],
+  "restrictions": [
+   "occupancy"
+  ],
   "split_reason": null,
   "instruments": null,
   "search_database": "UP000000589_all_genecentric_2026_04_agingPTM-v10.xml",
@@ -345,8 +347,8 @@
    "unplaced_ptm_sites"
   ],
   "bundle": {
-   "bundle_id": "40e89790e11ed031",
-   "written_utc": "2026-11-28T23:46:43+00:00",
+   "bundle_id": "6200ebd26e4c78eb",
+   "written_utc": "2026-12-01T19:29:54+00:00",
    "ingester_version": "1.0.3",
    "reconciliation_ok": false,
    "reconciliation_failed": [
@@ -354,7 +356,7 @@
    ],
    "reconciliation_explained": []
   },
-  "summary": "PXD058344 is a DDA isobaric dataset (Mus musculus) with 9 runs, 8 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 66,947 PSMs and 2,708 protein groups; 18,737 peptidoforms pass 1% on its PEP q-value, and the repository holds 31,561 PTM sites for it. 5 open warnings about it are recorded.",
+  "summary": "PXD058344 is a DDA isobaric dataset (Mus musculus) with 9 runs, 8 samples and an enrichment step outside the controlled list (recorded as `other`). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 66,947 PSMs and 2,708 protein groups; 18,737 peptidoforms pass 1% on its PEP q-value, and the repository holds 31,561 PTM sites for it. 5 open warnings about it are recorded.",
   "page": "datasets/PXD058344.html",
   "json": "datasets/PXD058344.json",
   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD058344.html",

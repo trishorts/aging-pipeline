@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "b236fde9b138271c",
+  "catalog_id": "08dd5c07868579de",
   "catalog_version": "18",
   "schema_version": "0.0.17",
   "builder_version": "1.0.3",
-  "built_utc": "2026-12-02T02:57:14+00:00",
+  "built_utc": "2026-12-02T11:10:21+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -8726,6 +8726,52 @@
    "json": "datasets/PXD057306.json",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD057306.html",
    "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD057306.json"
+  },
+  {
+   "dataset_id": "PXD057309",
+   "accession": "PXD057309",
+   "split_group": null,
+   "split_reason": null,
+   "title": "Protein solubility changes in mouse liver tissue during aging.",
+   "organisms": [
+    "NCBITaxon:10090"
+   ],
+   "organism_names": [
+    "Mus musculus"
+   ],
+   "acquisition": "DDA",
+   "quant_method": "isobaric",
+   "labelling": "TMT",
+   "enrichment": [
+    "none"
+   ],
+   "enrichment_mixed": false,
+   "n_runs": 60,
+   "n_samples": 18,
+   "n_psms_1pct": 1053279,
+   "n_peptidoforms_1pct": 112795,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 9260,
+   "n_ptm_sites": 178304,
+   "sdrf_status": "trusted",
+   "findings_by_severity": {
+    "error": 0,
+    "warning": 4,
+    "info": 2
+   },
+   "finding_codes": [
+    "cysteine_poor",
+    "isobaric_rows_ambiguous_peptides",
+    "low_core_use",
+    "occupancy_not_ingested",
+    "run_counts_missing",
+    "unplaced_ptm_sites"
+   ],
+   "summary": "PXD057309 is a DDA isobaric dataset (Mus musculus) with 60 runs, 18 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 1,053,279 PSMs and 9,260 protein groups; 112,795 peptidoforms pass 1% on its PEP q-value, and the repository holds 178,304 PTM sites for it. 4 open warnings about it are recorded.",
+   "page": "datasets/PXD057309.html",
+   "json": "datasets/PXD057309.json",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD057309.html",
+   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD057309.json"
   },
   {
    "dataset_id": "PXD057407",

@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "08dd5c07868579de",
+  "catalog_id": "72716600ee99f40e",
   "catalog_version": "18",
-  "schema_version": "0.0.17",
-  "builder_version": "1.0.3",
-  "built_utc": "2026-12-02T11:10:21+00:00",
+  "schema_version": "0.0.18",
+  "builder_version": "1.1.0",
+  "built_utc": "2026-12-03T11:08:57+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -8772,6 +8772,100 @@
    "json": "datasets/PXD057309.json",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD057309.html",
    "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD057309.json"
+  },
+  {
+   "dataset_id": "PXD057311",
+   "accession": "PXD057311",
+   "split_group": null,
+   "split_reason": null,
+   "title": "Protein solubility changes in mouse neocortex during aging.",
+   "organisms": [
+    "NCBITaxon:10090"
+   ],
+   "organism_names": [
+    "Mus musculus"
+   ],
+   "acquisition": "DDA",
+   "quant_method": "isobaric",
+   "labelling": "TMT",
+   "enrichment": [
+    "none"
+   ],
+   "enrichment_mixed": false,
+   "n_runs": 50,
+   "n_samples": 18,
+   "n_psms_1pct": 484029,
+   "n_peptidoforms_1pct": 127513,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 10459,
+   "n_ptm_sites": 189898,
+   "sdrf_status": "trusted",
+   "findings_by_severity": {
+    "error": 0,
+    "warning": 5,
+    "info": 2
+   },
+   "finding_codes": [
+    "cysteine_poor",
+    "isobaric_rows_ambiguous_peptides",
+    "low_core_use",
+    "occupancy_not_ingested",
+    "run_counts_missing",
+    "unplaced_ptm_sites",
+    "unresolved_modifications"
+   ],
+   "summary": "PXD057311 is a DDA isobaric dataset (Mus musculus) with 50 runs, 18 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 484,029 PSMs and 10,459 protein groups; 127,513 peptidoforms pass 1% on its PEP q-value, and the repository holds 189,898 PTM sites for it. 5 open warnings about it are recorded.",
+   "page": "datasets/PXD057311.html",
+   "json": "datasets/PXD057311.json",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD057311.html",
+   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD057311.json"
+  },
+  {
+   "dataset_id": "PXD057313",
+   "accession": "PXD057313",
+   "split_group": null,
+   "split_reason": null,
+   "title": "Protein solubility changes in mouse hippocampus during aging",
+   "organisms": [
+    "NCBITaxon:10090"
+   ],
+   "organism_names": [
+    "Mus musculus"
+   ],
+   "acquisition": "DDA",
+   "quant_method": "isobaric",
+   "labelling": "TMT",
+   "enrichment": [
+    "none"
+   ],
+   "enrichment_mixed": false,
+   "n_runs": 50,
+   "n_samples": 18,
+   "n_psms_1pct": 306896,
+   "n_peptidoforms_1pct": 80280,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 9227,
+   "n_ptm_sites": 109629,
+   "sdrf_status": "trusted",
+   "findings_by_severity": {
+    "error": 0,
+    "warning": 5,
+    "info": 2
+   },
+   "finding_codes": [
+    "cysteine_poor",
+    "isobaric_rows_ambiguous_peptides",
+    "low_core_use",
+    "occupancy_not_ingested",
+    "run_counts_missing",
+    "unplaced_ptm_sites",
+    "unresolved_modifications"
+   ],
+   "summary": "PXD057313 is a DDA isobaric dataset (Mus musculus) with 50 runs, 18 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 306,896 PSMs and 9,227 protein groups; 80,280 peptidoforms pass 1% on its PEP q-value, and the repository holds 109,629 PTM sites for it. 5 open warnings about it are recorded.",
+   "page": "datasets/PXD057313.html",
+   "json": "datasets/PXD057313.json",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD057313.html",
+   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD057313.json"
   },
   {
    "dataset_id": "PXD057407",

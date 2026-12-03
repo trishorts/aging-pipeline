@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "72716600ee99f40e",
+  "catalog_id": "0bfb2ab77a9ea172",
   "catalog_version": "18",
   "schema_version": "0.0.18",
   "builder_version": "1.1.0",
-  "built_utc": "2026-12-03T11:08:57+00:00",
+  "built_utc": "2026-12-03T23:35:26+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -12,7 +12,7 @@
   "dataset_id": "PXD013708",
   "accession": "PXD013708",
   "split_group": null,
-  "bundle_id": "09221ee20c050ebf",
+  "bundle_id": "3218357fd704deb8",
   "title": "Changes in the oligodendrocyte cell progenitor cell proteome with ageing",
   "organisms": [
    "NCBITaxon:10116"
@@ -36,7 +36,7 @@
   "confidence_rule": "q_value_and_notch",
   "n_protein_groups_1pct": 8823,
   "n_psms_all": 643397,
-  "n_ptm_sites": 208366,
+  "n_ptm_sites": 207179,
   "n_quant_values": 4838718,
   "n_open_findings": 3,
   "restrictions": [],
@@ -67,7 +67,7 @@
    {
     "code": "unplaced_ptm_sites",
     "severity": "warning",
-    "message": "Some modifications on peptides shared between proteins were not written to ptm_sites for one or more of those proteins, because the peptide could not be located in that protein's sequence and the producer's residue spans cannot be paired with its accessions. Of the (PSM, protein) pairs affected: 2556 named a protein that does not contain the stored peptide -- typically a PSM ambiguous between peptide sequences (level 4 or 5), where this protein carries a different candidate than the first, which is the one stored. Sites on the other proteins of the same PSMs are written. Counts are in bundle.json under protein_databases."
+    "message": "Some modifications on peptides shared between proteins were not written to ptm_sites for one or more of those proteins, because the peptide could not be located in that protein's sequence and the producer's residue spans cannot be paired with its accessions. Of the (PSM, protein) pairs affected: 2536 named a protein that does not contain the stored peptide -- typically a PSM ambiguous between peptide sequences (level 4 or 5), where this protein carries a different candidate than the first, which is the one stored. Sites on the other proteins of the same PSMs are written. Counts are in bundle.json under protein_databases."
    },
    {
     "code": "occupancy_not_ingested",
@@ -84,27 +84,27 @@
    {
     "modification_name": "TMT10 on X",
     "modification": "UNIMOD:737",
-    "n_sites": 102103
+    "n_sites": 101509
    },
    {
     "modification_name": "TMT10 on K",
     "modification": "UNIMOD:737",
-    "n_sites": 70450
+    "n_sites": 70047
    },
    {
     "modification_name": "Carbamidomethyl on C",
     "modification": "UNIMOD:4",
-    "n_sites": 19555
+    "n_sites": 19466
    },
    {
     "modification_name": "Oxidation on M",
     "modification": "UNIMOD:35",
-    "n_sites": 12639
+    "n_sites": 12550
    },
    {
     "modification_name": "Phosphoserine on S",
     "modification": "UNIMOD:21",
-    "n_sites": 387
+    "n_sites": 383
    },
    {
     "modification_name": "Acetylation on X",
@@ -114,7 +114,7 @@
    {
     "modification_name": "N-acetylalanine on A",
     "modification": "UNIMOD:1",
-    "n_sites": 211
+    "n_sites": 210
    },
    {
     "modification_name": "N-acetylmethionine on M",
@@ -139,7 +139,7 @@
    {
     "modification_name": "Phosphorylation on S",
     "modification": "UNIMOD:21",
-    "n_sites": 54
+    "n_sites": 53
    },
    {
     "modification_name": "Deamidated asparagine on N",
@@ -167,24 +167,24 @@
     "n_sites": 27
    },
    {
-    "modification_name": "Omega-N-methylarginine on R",
-    "modification": "UNIMOD:34",
-    "n_sites": 21
-   },
-   {
     "modification_name": "N-acetylthreonine on T",
     "modification": "UNIMOD:1",
     "n_sites": 20
    },
    {
-    "modification_name": "Asymmetric dimethylarginine on R",
-    "modification": "UNIMOD:36",
-    "n_sites": 18
+    "modification_name": "Omega-N-methylarginine on R",
+    "modification": "UNIMOD:34",
+    "n_sites": 20
    },
    {
     "modification_name": "N6,N6,N6-trimethyllysine on K",
     "modification": "UNIMOD:37",
     "n_sites": 18
+   },
+   {
+    "modification_name": "Asymmetric dimethylarginine on R",
+    "modification": "UNIMOD:36",
+    "n_sites": 17
    },
    {
     "modification_name": "Glutarylation on K",
@@ -209,7 +209,7 @@
    {
     "modification_name": "Phosphotyrosine on Y",
     "modification": "UNIMOD:21",
-    "n_sites": 11
+    "n_sites": 10
    },
    {
     "modification_name": "Dimethylation on R",
@@ -430,16 +430,16 @@
    "unplaced_ptm_sites"
   ],
   "bundle": {
-   "bundle_id": "09221ee20c050ebf",
-   "written_utc": "2026-11-27T00:56:56+00:00",
-   "ingester_version": "1.0.0",
+   "bundle_id": "3218357fd704deb8",
+   "written_utc": "2026-12-03T18:18:46+00:00",
+   "ingester_version": "1.1.0",
    "reconciliation_ok": true,
    "reconciliation_failed": [],
    "reconciliation_explained": [
     "psms_target_1pct"
    ]
   },
-  "summary": "PXD013708 is a DDA isobaric dataset (Rattus norvegicus) with 72 runs, 19 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.14. At 1% FDR the search reports 411,470 PSMs and 8,823 protein groups; 113,987 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 208,366 PTM sites for it. 3 open warnings about it are recorded.",
+  "summary": "PXD013708 is a DDA isobaric dataset (Rattus norvegicus) with 72 runs, 19 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.14. At 1% FDR the search reports 411,470 PSMs and 8,823 protein groups; 113,987 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 207,179 PTM sites for it. 3 open warnings about it are recorded.",
   "page": "datasets/PXD013708.html",
   "json": "datasets/PXD013708.json",
   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD013708.html",

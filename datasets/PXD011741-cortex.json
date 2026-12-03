@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "72716600ee99f40e",
+  "catalog_id": "0bfb2ab77a9ea172",
   "catalog_version": "18",
   "schema_version": "0.0.18",
   "builder_version": "1.1.0",
-  "built_utc": "2026-12-03T11:08:57+00:00",
+  "built_utc": "2026-12-03T23:35:26+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -12,7 +12,7 @@
   "dataset_id": "PXD011741-cortex",
   "accession": "PXD011741",
   "split_group": "cortex",
-  "bundle_id": "b439312911c7f523",
+  "bundle_id": "c2391d00b1014ce1",
   "title": "Mouse HiRIEF LCMS Proteomics  - Sedentary VS Exercise, WT VS PolgA mutant",
   "organisms": [
    "NCBITaxon:10090"
@@ -36,7 +36,7 @@
   "confidence_rule": "q_value_and_notch",
   "n_protein_groups_1pct": 10231,
   "n_psms_all": 1571773,
-  "n_ptm_sites": 270253,
+  "n_ptm_sites": 270148,
   "n_quant_values": 8364368,
   "n_open_findings": 4,
   "restrictions": [],
@@ -67,7 +67,7 @@
    {
     "code": "unplaced_ptm_sites",
     "severity": "warning",
-    "message": "Some modifications on peptides shared between proteins were not written to ptm_sites for one or more of those proteins, because the peptide could not be located in that protein's sequence and the producer's residue spans cannot be paired with its accessions. Of the (PSM, protein) pairs affected: 11698 named a protein that does not contain the stored peptide -- typically a PSM ambiguous between peptide sequences (level 4 or 5), where this protein carries a different candidate than the first, which is the one stored. Sites on the other proteins of the same PSMs are written. Counts are in bundle.json under protein_databases."
+    "message": "Some modifications on peptides shared between proteins were not written to ptm_sites for one or more of those proteins, because the peptide could not be located in that protein's sequence and the producer's residue spans cannot be paired with its accessions. Of the (PSM, protein) pairs affected: 11684 named a protein that does not contain the stored peptide -- typically a PSM ambiguous between peptide sequences (level 4 or 5), where this protein carries a different candidate than the first, which is the one stored. Sites on the other proteins of the same PSMs are written. Counts are in bundle.json under protein_databases."
    },
    {
     "code": "unresolved_modifications",
@@ -89,27 +89,27 @@
    {
     "modification_name": "TMT10 on X",
     "modification": "UNIMOD:737",
-    "n_sites": 132094
+    "n_sites": 132045
    },
    {
     "modification_name": "TMT10 on K",
     "modification": "UNIMOD:737",
-    "n_sites": 84721
+    "n_sites": 84685
    },
    {
     "modification_name": "Carbamidomethyl on C",
     "modification": "UNIMOD:4",
-    "n_sites": 26080
+    "n_sites": 26073
    },
    {
     "modification_name": "Oxidation on M",
     "modification": "UNIMOD:35",
-    "n_sites": 22334
+    "n_sites": 22325
    },
    {
     "modification_name": "Phosphoserine on S",
     "modification": "UNIMOD:21",
-    "n_sites": 1308
+    "n_sites": 1306
    },
    {
     "modification_name": "Acetylation on X",
@@ -144,7 +144,7 @@
    {
     "modification_name": "N-acetylmethionine on M",
     "modification": "UNIMOD:1",
-    "n_sites": 166
+    "n_sites": 165
    },
    {
     "modification_name": "Methylation on R",
@@ -427,11 +427,6 @@
     "n_sites": 1
    },
    {
-    "modification_name": "N6-crotonyllysine on K",
-    "modification": "UNIMOD:1363",
-    "n_sites": 1
-   },
-   {
     "modification_name": "N6-isonicotinyllysine on K",
     "modification": "UNIMOD:697",
     "n_sites": 1
@@ -495,16 +490,16 @@
    "PXD011741-striatum"
   ],
   "bundle": {
-   "bundle_id": "b439312911c7f523",
-   "written_utc": "2026-11-27T02:43:52+00:00",
-   "ingester_version": "1.0.1",
+   "bundle_id": "c2391d00b1014ce1",
+   "written_utc": "2026-12-03T18:01:16+00:00",
+   "ingester_version": "1.1.0",
    "reconciliation_ok": true,
    "reconciliation_failed": [],
    "reconciliation_explained": [
     "psms_target_1pct"
    ]
   },
-  "summary": "PXD011741-cortex is a DDA isobaric dataset (Mus musculus) with 144 runs, 20 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.14. At 1% FDR the search reports 851,589 PSMs and 10,231 protein groups; 148,470 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 270,253 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD011741, which was searched in parts (split by tissue). The deposit's other parts are PXD011741-muscle and PXD011741-striatum.",
+  "summary": "PXD011741-cortex is a DDA isobaric dataset (Mus musculus) with 144 runs, 20 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.14. At 1% FDR the search reports 851,589 PSMs and 10,231 protein groups; 148,470 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 270,148 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD011741, which was searched in parts (split by tissue). The deposit's other parts are PXD011741-muscle and PXD011741-striatum.",
   "page": "datasets/PXD011741-cortex.html",
   "json": "datasets/PXD011741-cortex.json",
   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD011741-cortex.html",

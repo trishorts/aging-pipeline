@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "03c25d3687b980cc",
+  "catalog_id": "00439922a24b7c39",
   "catalog_version": "18",
   "schema_version": "0.0.18",
   "builder_version": "1.1.0",
-  "built_utc": "2026-12-04T09:02:27+00:00",
+  "built_utc": "2026-12-04T11:15:15+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -8745,11 +8745,11 @@
    "enrichment_mixed": false,
    "n_runs": 60,
    "n_samples": 18,
-   "n_psms_1pct": 1053279,
-   "n_peptidoforms_1pct": 112795,
+   "n_psms_1pct": 1124971,
+   "n_peptidoforms_1pct": 124011,
    "confidence_rule": "pep_q_value",
-   "n_protein_groups_1pct": 9260,
-   "n_ptm_sites": 178304,
+   "n_protein_groups_1pct": 9444,
+   "n_ptm_sites": 213203,
    "sdrf_status": "trusted",
    "findings_by_severity": {
     "error": 0,
@@ -8757,14 +8757,14 @@
     "info": 2
    },
    "finding_codes": [
-    "cysteine_poor",
     "isobaric_rows_ambiguous_peptides",
     "low_core_use",
     "occupancy_not_ingested",
     "run_counts_missing",
-    "unplaced_ptm_sites"
+    "unplaced_ptm_sites",
+    "unresolved_modifications"
    ],
-   "summary": "PXD057309 is a DDA isobaric dataset (Mus musculus) with 60 runs, 18 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 1,053,279 PSMs and 9,260 protein groups; 112,795 peptidoforms pass 1% on its PEP q-value, and the repository holds 178,304 PTM sites for it. 4 open warnings about it are recorded.",
+   "summary": "PXD057309 is a DDA isobaric dataset (Mus musculus) with 60 runs, 18 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 1,124,971 PSMs and 9,444 protein groups; 124,011 peptidoforms pass 1% on its PEP q-value, and the repository holds 213,203 PTM sites for it. 4 open warnings about it are recorded.",
    "page": "datasets/PXD057309.html",
    "json": "datasets/PXD057309.json",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD057309.html",
@@ -8791,11 +8791,11 @@
    "enrichment_mixed": false,
    "n_runs": 50,
    "n_samples": 18,
-   "n_psms_1pct": 484029,
-   "n_peptidoforms_1pct": 127513,
+   "n_psms_1pct": 505970,
+   "n_peptidoforms_1pct": 132989,
    "confidence_rule": "pep_q_value",
-   "n_protein_groups_1pct": 10459,
-   "n_ptm_sites": 189898,
+   "n_protein_groups_1pct": 10670,
+   "n_ptm_sites": 215568,
    "sdrf_status": "trusted",
    "findings_by_severity": {
     "error": 0,
@@ -8805,13 +8805,13 @@
    "finding_codes": [
     "cysteine_poor",
     "isobaric_rows_ambiguous_peptides",
-    "low_core_use",
     "occupancy_not_ingested",
     "run_counts_missing",
+    "spectral_library",
     "unplaced_ptm_sites",
     "unresolved_modifications"
    ],
-   "summary": "PXD057311 is a DDA isobaric dataset (Mus musculus) with 50 runs, 18 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 484,029 PSMs and 10,459 protein groups; 127,513 peptidoforms pass 1% on its PEP q-value, and the repository holds 189,898 PTM sites for it. 5 open warnings about it are recorded.",
+   "summary": "PXD057311 is a DDA isobaric dataset (Mus musculus) with 50 runs, 18 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 505,970 PSMs and 10,670 protein groups; 132,989 peptidoforms pass 1% on its PEP q-value, and the repository holds 215,568 PTM sites for it. 5 open warnings about it are recorded.",
    "page": "datasets/PXD057311.html",
    "json": "datasets/PXD057311.json",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD057311.html",
@@ -8838,27 +8838,25 @@
    "enrichment_mixed": false,
    "n_runs": 50,
    "n_samples": 18,
-   "n_psms_1pct": 306896,
-   "n_peptidoforms_1pct": 80280,
+   "n_psms_1pct": 313318,
+   "n_peptidoforms_1pct": 82840,
    "confidence_rule": "pep_q_value",
-   "n_protein_groups_1pct": 9227,
-   "n_ptm_sites": 109629,
+   "n_protein_groups_1pct": 9272,
+   "n_ptm_sites": 137196,
    "sdrf_status": "trusted",
    "findings_by_severity": {
     "error": 0,
-    "warning": 5,
+    "warning": 3,
     "info": 2
    },
    "finding_codes": [
     "cysteine_poor",
     "isobaric_rows_ambiguous_peptides",
-    "low_core_use",
     "occupancy_not_ingested",
     "run_counts_missing",
-    "unplaced_ptm_sites",
-    "unresolved_modifications"
+    "unplaced_ptm_sites"
    ],
-   "summary": "PXD057313 is a DDA isobaric dataset (Mus musculus) with 50 runs, 18 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 306,896 PSMs and 9,227 protein groups; 80,280 peptidoforms pass 1% on its PEP q-value, and the repository holds 109,629 PTM sites for it. 5 open warnings about it are recorded.",
+   "summary": "PXD057313 is a DDA isobaric dataset (Mus musculus) with 50 runs, 18 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 313,318 PSMs and 9,272 protein groups; 82,840 peptidoforms pass 1% on its PEP q-value, and the repository holds 137,196 PTM sites for it. 3 open warnings about it are recorded.",
    "page": "datasets/PXD057313.html",
    "json": "datasets/PXD057313.json",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD057313.html",

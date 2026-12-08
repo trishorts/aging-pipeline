@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "f63ed694a368fbac",
+  "catalog_id": "c6604d9d6e5ddabe",
   "catalog_version": "18",
   "schema_version": "0.0.18",
   "builder_version": "1.1.0",
-  "built_utc": "2026-12-08T03:18:03+00:00",
+  "built_utc": "2026-12-08T06:53:36+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -6588,6 +6588,54 @@
    "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD039172.json"
   },
   {
+   "dataset_id": "PXD039538",
+   "accession": "PXD039538",
+   "split_group": null,
+   "split_reason": null,
+   "title": "Protein sequencing of human bone tissue at different ages",
+   "organisms": [
+    "NCBITaxon:9606"
+   ],
+   "organism_names": [
+    "Homo sapiens"
+   ],
+   "acquisition": "DDA",
+   "quant_method": "label_free",
+   "labelling": "none",
+   "enrichment": [
+    "none"
+   ],
+   "enrichment_mixed": false,
+   "n_runs": 33,
+   "n_samples": 33,
+   "n_psms_1pct": 1340555,
+   "n_peptidoforms_1pct": 68277,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 6011,
+   "n_ptm_sites": 35351,
+   "sdrf_status": "trusted",
+   "findings_by_severity": {
+    "error": 0,
+    "warning": 6,
+    "info": 2
+   },
+   "finding_codes": [
+    "low_core_use",
+    "occupancy_decoy_groups",
+    "occupancy_not_stored",
+    "peptide_rows_localization_ambiguous",
+    "run_counts_missing",
+    "spectral_library",
+    "unplaced_ptm_sites",
+    "unresolved_modifications"
+   ],
+   "summary": "PXD039538 is a DDA label-free dataset (Homo sapiens) with 33 runs, 33 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 1,340,555 PSMs and 6,011 protein groups; 68,277 peptidoforms pass 1% on its PEP q-value, and the repository holds 35,351 PTM sites for it. 6 open warnings about it are recorded.",
+   "page": "datasets/PXD039538.html",
+   "json": "datasets/PXD039538.json",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD039538.html",
+   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD039538.json"
+  },
+  {
    "dataset_id": "PXD039548-human",
    "accession": "PXD039548",
    "split_group": "human",
@@ -10226,7 +10274,9 @@
    "accession": "PXD061756",
    "split_group": "nmg",
    "split_reason": "enrichment",
-   "siblings": [],
+   "siblings": [
+    "PXD061756-surr"
+   ],
    "title": "A spatially resolved view on the aging substantia nigra: an exploratory proteomic study",
    "organisms": [
     "NCBITaxon:9606"
@@ -10262,11 +10312,60 @@
     "run_counts_missing",
     "unplaced_ptm_sites"
    ],
-   "summary": "PXD061756-nmg is a DDA label-free dataset (Homo sapiens) with 8 runs, 8 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 163,600 PSMs and 3,730 protein groups; 28,573 peptidoforms pass 1% on its PEP q-value, and the repository holds 16,900 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD061756, which was searched in parts (split by enrichment). No other part of it is in this repository.",
+   "summary": "PXD061756-nmg is a DDA label-free dataset (Homo sapiens) with 8 runs, 8 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 163,600 PSMs and 3,730 protein groups; 28,573 peptidoforms pass 1% on its PEP q-value, and the repository holds 16,900 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD061756, which was searched in parts (split by enrichment). The deposit's other part is PXD061756-surr.",
    "page": "datasets/PXD061756-nmg.html",
    "json": "datasets/PXD061756-nmg.json",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD061756-nmg.html",
    "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD061756-nmg.json"
+  },
+  {
+   "dataset_id": "PXD061756-surr",
+   "accession": "PXD061756",
+   "split_group": "surr",
+   "split_reason": "enrichment",
+   "siblings": [
+    "PXD061756-nmg"
+   ],
+   "title": "A spatially resolved view on the aging substantia nigra: an exploratory proteomic study",
+   "organisms": [
+    "NCBITaxon:9606"
+   ],
+   "organism_names": [
+    "Homo sapiens"
+   ],
+   "acquisition": "DDA",
+   "quant_method": "label_free",
+   "labelling": "none",
+   "enrichment": [
+    "none"
+   ],
+   "enrichment_mixed": false,
+   "n_runs": 8,
+   "n_samples": 8,
+   "n_psms_1pct": 138756,
+   "n_peptidoforms_1pct": 18377,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 2800,
+   "n_ptm_sites": 10691,
+   "sdrf_status": "trusted",
+   "findings_by_severity": {
+    "error": 0,
+    "warning": 4,
+    "info": 2
+   },
+   "finding_codes": [
+    "low_core_use",
+    "occupancy_decoy_groups",
+    "occupancy_not_stored",
+    "peptide_rows_localization_ambiguous",
+    "run_counts_missing",
+    "unplaced_ptm_sites"
+   ],
+   "summary": "PXD061756-surr is a DDA label-free dataset (Homo sapiens) with 8 runs, 8 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 138,756 PSMs and 2,800 protein groups; 18,377 peptidoforms pass 1% on its PEP q-value, and the repository holds 10,691 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD061756, which was searched in parts (split by enrichment). The deposit's other part is PXD061756-nmg.",
+   "page": "datasets/PXD061756-surr.html",
+   "json": "datasets/PXD061756-surr.json",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD061756-surr.html",
+   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD061756-surr.json"
   },
   {
    "dataset_id": "PXD064681",
@@ -11011,7 +11110,8 @@
   {
    "accession": "PXD061756",
    "dataset_ids": [
-    "PXD061756-nmg"
+    "PXD061756-nmg",
+    "PXD061756-surr"
    ],
    "split_reasons": [
     "enrichment"

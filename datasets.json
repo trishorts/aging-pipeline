@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "2d6f2cf6a1e41bbb",
+  "catalog_id": "42b0ab608fc8d26c",
   "catalog_version": "18",
   "schema_version": "0.0.18",
   "builder_version": "1.1.0",
-  "built_utc": "2026-12-08T15:21:00+00:00",
+  "built_utc": "2026-12-08T21:25:20+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -2386,6 +2386,210 @@
    "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD015729.json"
   },
   {
+   "dataset_id": "PXD015982-forearmchaps",
+   "accession": "PXD015982",
+   "split_group": "forearmchaps",
+   "split_reason": "tissue",
+   "siblings": [
+    "PXD015982-hipchaps",
+    "PXD015982-hipurea",
+    "PXD015982-underarmurea"
+   ],
+   "title": "Alterations in Extracellular Matrix Composition during Aging and Photoaging of the Skin",
+   "organisms": [
+    "NCBITaxon:9606"
+   ],
+   "organism_names": [
+    "Homo sapiens"
+   ],
+   "acquisition": "DDA",
+   "quant_method": "label_free",
+   "labelling": "none",
+   "enrichment": [
+    "none"
+   ],
+   "enrichment_mixed": false,
+   "n_runs": 6,
+   "n_samples": 6,
+   "n_psms_1pct": 95833,
+   "n_peptidoforms_1pct": 19809,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 2464,
+   "n_ptm_sites": 7631,
+   "sdrf_status": "trusted",
+   "findings_by_severity": {
+    "error": 0,
+    "warning": 4,
+    "info": 2
+   },
+   "finding_codes": [
+    "low_core_use",
+    "occupancy_decoy_groups",
+    "occupancy_not_stored",
+    "peptide_rows_localization_ambiguous",
+    "run_counts_missing",
+    "unplaced_ptm_sites"
+   ],
+   "summary": "PXD015982-forearmchaps is a DDA label-free dataset (Homo sapiens) with 6 runs, 6 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 95,833 PSMs and 2,464 protein groups; 19,809 peptidoforms pass 1% on its PEP q-value, and the repository holds 7,631 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD015982, which was searched in parts (split by tissue). The deposit's other parts are PXD015982-hipchaps, PXD015982-hipurea and PXD015982-underarmurea.",
+   "page": "datasets/PXD015982-forearmchaps.html",
+   "json": "datasets/PXD015982-forearmchaps.json",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD015982-forearmchaps.html",
+   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD015982-forearmchaps.json"
+  },
+  {
+   "dataset_id": "PXD015982-hipchaps",
+   "accession": "PXD015982",
+   "split_group": "hipchaps",
+   "split_reason": "tissue",
+   "siblings": [
+    "PXD015982-forearmchaps",
+    "PXD015982-hipurea",
+    "PXD015982-underarmurea"
+   ],
+   "title": "Alterations in Extracellular Matrix Composition during Aging and Photoaging of the Skin",
+   "organisms": [
+    "NCBITaxon:9606"
+   ],
+   "organism_names": [
+    "Homo sapiens"
+   ],
+   "acquisition": "DDA",
+   "quant_method": "label_free",
+   "labelling": "none",
+   "enrichment": [
+    "none"
+   ],
+   "enrichment_mixed": false,
+   "n_runs": 6,
+   "n_samples": 6,
+   "n_psms_1pct": 100589,
+   "n_peptidoforms_1pct": 21582,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 2575,
+   "n_ptm_sites": 8118,
+   "sdrf_status": "trusted",
+   "findings_by_severity": {
+    "error": 0,
+    "warning": 4,
+    "info": 2
+   },
+   "finding_codes": [
+    "low_core_use",
+    "occupancy_decoy_groups",
+    "occupancy_not_stored",
+    "peptide_rows_localization_ambiguous",
+    "run_counts_missing",
+    "unplaced_ptm_sites"
+   ],
+   "summary": "PXD015982-hipchaps is a DDA label-free dataset (Homo sapiens) with 6 runs, 6 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 100,589 PSMs and 2,575 protein groups; 21,582 peptidoforms pass 1% on its PEP q-value, and the repository holds 8,118 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD015982, which was searched in parts (split by tissue). The deposit's other parts are PXD015982-forearmchaps, PXD015982-hipurea and PXD015982-underarmurea.",
+   "page": "datasets/PXD015982-hipchaps.html",
+   "json": "datasets/PXD015982-hipchaps.json",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD015982-hipchaps.html",
+   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD015982-hipchaps.json"
+  },
+  {
+   "dataset_id": "PXD015982-hipurea",
+   "accession": "PXD015982",
+   "split_group": "hipurea",
+   "split_reason": "tissue",
+   "siblings": [
+    "PXD015982-forearmchaps",
+    "PXD015982-hipchaps",
+    "PXD015982-underarmurea"
+   ],
+   "title": "Alterations in Extracellular Matrix Composition during Aging and Photoaging of the Skin",
+   "organisms": [
+    "NCBITaxon:9606"
+   ],
+   "organism_names": [
+    "Homo sapiens"
+   ],
+   "acquisition": "DDA",
+   "quant_method": "label_free",
+   "labelling": "none",
+   "enrichment": [
+    "none"
+   ],
+   "enrichment_mixed": false,
+   "n_runs": 6,
+   "n_samples": 6,
+   "n_psms_1pct": 81863,
+   "n_peptidoforms_1pct": 12525,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 1243,
+   "n_ptm_sites": 6185,
+   "sdrf_status": "trusted",
+   "findings_by_severity": {
+    "error": 0,
+    "warning": 4,
+    "info": 2
+   },
+   "finding_codes": [
+    "low_core_use",
+    "occupancy_decoy_groups",
+    "occupancy_not_stored",
+    "peptide_rows_localization_ambiguous",
+    "run_counts_missing",
+    "unplaced_ptm_sites"
+   ],
+   "summary": "PXD015982-hipurea is a DDA label-free dataset (Homo sapiens) with 6 runs, 6 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 81,863 PSMs and 1,243 protein groups; 12,525 peptidoforms pass 1% on its PEP q-value, and the repository holds 6,185 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD015982, which was searched in parts (split by tissue). The deposit's other parts are PXD015982-forearmchaps, PXD015982-hipchaps and PXD015982-underarmurea.",
+   "page": "datasets/PXD015982-hipurea.html",
+   "json": "datasets/PXD015982-hipurea.json",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD015982-hipurea.html",
+   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD015982-hipurea.json"
+  },
+  {
+   "dataset_id": "PXD015982-underarmurea",
+   "accession": "PXD015982",
+   "split_group": "underarmurea",
+   "split_reason": "tissue",
+   "siblings": [
+    "PXD015982-forearmchaps",
+    "PXD015982-hipchaps",
+    "PXD015982-hipurea"
+   ],
+   "title": "Alterations in Extracellular Matrix Composition during Aging and Photoaging of the Skin",
+   "organisms": [
+    "NCBITaxon:9606"
+   ],
+   "organism_names": [
+    "Homo sapiens"
+   ],
+   "acquisition": "DDA",
+   "quant_method": "label_free",
+   "labelling": "none",
+   "enrichment": [
+    "none"
+   ],
+   "enrichment_mixed": false,
+   "n_runs": 6,
+   "n_samples": 6,
+   "n_psms_1pct": 95189,
+   "n_peptidoforms_1pct": 13979,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 1446,
+   "n_ptm_sites": 6812,
+   "sdrf_status": "trusted",
+   "findings_by_severity": {
+    "error": 0,
+    "warning": 4,
+    "info": 2
+   },
+   "finding_codes": [
+    "low_core_use",
+    "occupancy_decoy_groups",
+    "occupancy_not_stored",
+    "peptide_rows_localization_ambiguous",
+    "run_counts_missing",
+    "unplaced_ptm_sites"
+   ],
+   "summary": "PXD015982-underarmurea is a DDA label-free dataset (Homo sapiens) with 6 runs, 6 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 95,189 PSMs and 1,446 protein groups; 13,979 peptidoforms pass 1% on its PEP q-value, and the repository holds 6,812 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD015982, which was searched in parts (split by tissue). The deposit's other parts are PXD015982-forearmchaps, PXD015982-hipchaps and PXD015982-hipurea.",
+   "page": "datasets/PXD015982-underarmurea.html",
+   "json": "datasets/PXD015982-underarmurea.json",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD015982-underarmurea.html",
+   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD015982-underarmurea.json"
+  },
+  {
    "dataset_id": "PXD016199",
    "accession": "PXD016199",
    "split_group": null,
@@ -2725,7 +2929,9 @@
    "accession": "PXD018212",
    "split_group": "achillesifm",
    "split_reason": "tissue",
-   "siblings": [],
+   "siblings": [
+    "PXD018212-tibialisfm"
+   ],
    "title": "Structure-function Relationships in Human Tendons: Interfascicular Matrix Specialisation in the Achilles Tendon C4PR_LIV",
    "organisms": [
     "NCBITaxon:9606"
@@ -2762,11 +2968,60 @@
     "run_counts_missing",
     "unplaced_ptm_sites"
    ],
-   "summary": "PXD018212-achillesifm is a DDA label-free dataset (Homo sapiens) with 9 runs, 10 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 14,053 PSMs and 494 protein groups; 3,155 peptidoforms pass 1% on its PEP q-value, and the repository holds 1,618 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD018212, which was searched in parts (split by tissue). No other part of it is in this repository.",
+   "summary": "PXD018212-achillesifm is a DDA label-free dataset (Homo sapiens) with 9 runs, 10 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 14,053 PSMs and 494 protein groups; 3,155 peptidoforms pass 1% on its PEP q-value, and the repository holds 1,618 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD018212, which was searched in parts (split by tissue). The deposit's other part is PXD018212-tibialisfm.",
    "page": "datasets/PXD018212-achillesifm.html",
    "json": "datasets/PXD018212-achillesifm.json",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD018212-achillesifm.html",
    "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD018212-achillesifm.json"
+  },
+  {
+   "dataset_id": "PXD018212-tibialisfm",
+   "accession": "PXD018212",
+   "split_group": "tibialisfm",
+   "split_reason": "tissue",
+   "siblings": [
+    "PXD018212-achillesifm"
+   ],
+   "title": "Structure-function Relationships in Human Tendons: Interfascicular Matrix Specialisation in the Achilles Tendon C4PR_LIV",
+   "organisms": [
+    "NCBITaxon:9606"
+   ],
+   "organism_names": [
+    "Homo sapiens"
+   ],
+   "acquisition": "DDA",
+   "quant_method": "label_free",
+   "labelling": "none",
+   "enrichment": [
+    "none"
+   ],
+   "enrichment_mixed": false,
+   "n_runs": 10,
+   "n_samples": 10,
+   "n_psms_1pct": 14543,
+   "n_peptidoforms_1pct": 2307,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 250,
+   "n_ptm_sites": 1397,
+   "sdrf_status": "trusted",
+   "findings_by_severity": {
+    "error": 0,
+    "warning": 4,
+    "info": 2
+   },
+   "finding_codes": [
+    "low_core_use",
+    "occupancy_decoy_groups",
+    "occupancy_not_stored",
+    "peptide_rows_localization_ambiguous",
+    "run_counts_missing",
+    "unplaced_ptm_sites"
+   ],
+   "summary": "PXD018212-tibialisfm is a DDA label-free dataset (Homo sapiens) with 10 runs, 10 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 14,543 PSMs and 250 protein groups; 2,307 peptidoforms pass 1% on its PEP q-value, and the repository holds 1,397 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD018212, which was searched in parts (split by tissue). The deposit's other part is PXD018212-achillesifm.",
+   "page": "datasets/PXD018212-tibialisfm.html",
+   "json": "datasets/PXD018212-tibialisfm.json",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD018212-tibialisfm.html",
+   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD018212-tibialisfm.json"
   },
   {
    "dataset_id": "PXD018352",
@@ -11098,9 +11353,24 @@
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD011741.html"
   },
   {
+   "accession": "PXD015982",
+   "dataset_ids": [
+    "PXD015982-forearmchaps",
+    "PXD015982-hipchaps",
+    "PXD015982-hipurea",
+    "PXD015982-underarmurea"
+   ],
+   "split_reasons": [
+    "tissue"
+   ],
+   "page": "datasets/PXD015982.html",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD015982.html"
+  },
+  {
    "accession": "PXD018212",
    "dataset_ids": [
-    "PXD018212-achillesifm"
+    "PXD018212-achillesifm",
+    "PXD018212-tibialisfm"
    ],
    "split_reasons": [
     "tissue"

@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "02051af368e08650",
+  "catalog_id": "df61ffd1c05e7cae",
   "catalog_version": "18",
   "schema_version": "0.0.18",
   "builder_version": "1.1.0",
-  "built_utc": "2026-12-09T04:29:21+00:00",
+  "built_utc": "2026-12-09T08:49:54+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -3165,6 +3165,53 @@
    "json": "datasets/PXD018545.json",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD018545.html",
    "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD018545.json"
+  },
+  {
+   "dataset_id": "PXD018736",
+   "accession": "PXD018736",
+   "split_group": null,
+   "split_reason": null,
+   "title": "Characterization of human aging and Parkinson’s disease pre-frontal cortex by multi-omics: a glycomics, proteomics study.",
+   "organisms": [
+    "NCBITaxon:9606"
+   ],
+   "organism_names": [
+    "Homo sapiens"
+   ],
+   "acquisition": "DDA",
+   "quant_method": "label_free",
+   "labelling": "none",
+   "enrichment": [
+    "none"
+   ],
+   "enrichment_mixed": false,
+   "n_runs": 74,
+   "n_samples": 25,
+   "n_psms_1pct": 779634,
+   "n_peptidoforms_1pct": 20422,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 2760,
+   "n_ptm_sites": 8543,
+   "sdrf_status": "trusted",
+   "findings_by_severity": {
+    "error": 0,
+    "warning": 5,
+    "info": 2
+   },
+   "finding_codes": [
+    "low_core_use",
+    "mbr_kept_exceeds_msms",
+    "occupancy_decoy_groups",
+    "occupancy_not_stored",
+    "peptide_rows_localization_ambiguous",
+    "run_counts_missing",
+    "unplaced_ptm_sites"
+   ],
+   "summary": "PXD018736 is a DDA label-free dataset (Homo sapiens) with 74 runs, 25 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 779,634 PSMs and 2,760 protein groups; 20,422 peptidoforms pass 1% on its PEP q-value, and the repository holds 8,543 PTM sites for it. 5 open warnings about it are recorded.",
+   "page": "datasets/PXD018736.html",
+   "json": "datasets/PXD018736.json",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD018736.html",
+   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD018736.json"
   },
   {
    "dataset_id": "PXD018969",

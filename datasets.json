@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "df61ffd1c05e7cae",
+  "catalog_id": "9bdc2c7a38de7d9c",
   "catalog_version": "18",
   "schema_version": "0.0.18",
   "builder_version": "1.1.0",
-  "built_utc": "2026-12-09T08:49:54+00:00",
+  "built_utc": "2026-12-09T15:09:56+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -3500,6 +3500,53 @@
    "json": "datasets/PXD020051.json",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD020051.html",
    "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD020051.json"
+  },
+  {
+   "dataset_id": "PXD020539-aav",
+   "accession": "PXD020539",
+   "split_group": "aav",
+   "split_reason": "plex",
+   "siblings": [],
+   "title": "Contribution of the Unfolded Protein Response (UPR) transcription factor XBP1 to brain aging",
+   "organisms": [
+    "NCBITaxon:10090"
+   ],
+   "organism_names": [
+    "Mus musculus"
+   ],
+   "acquisition": "DDA",
+   "quant_method": "isobaric",
+   "labelling": "TMT",
+   "enrichment": [
+    "none"
+   ],
+   "enrichment_mixed": false,
+   "n_runs": 12,
+   "n_samples": 11,
+   "n_psms_1pct": 75914,
+   "n_peptidoforms_1pct": 13410,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 3303,
+   "n_ptm_sites": 22426,
+   "sdrf_status": "trusted",
+   "findings_by_severity": {
+    "error": 0,
+    "warning": 3,
+    "info": 3
+   },
+   "finding_codes": [
+    "isobaric_reference_channels",
+    "isobaric_rows_ambiguous_peptides",
+    "low_core_use",
+    "occupancy_not_ingested",
+    "run_counts_missing",
+    "unplaced_ptm_sites"
+   ],
+   "summary": "PXD020539-aav is a DDA isobaric dataset (Mus musculus) with 12 runs, 11 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 75,914 PSMs and 3,303 protein groups; 13,410 peptidoforms pass 1% on its PEP q-value, and the repository holds 22,426 PTM sites for it. 3 open warnings about it are recorded. It is one part of deposit PXD020539, which was searched in parts (split by plex). No other part of it is in this repository.",
+   "page": "datasets/PXD020539-aav.html",
+   "json": "datasets/PXD020539-aav.json",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD020539-aav.html",
+   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD020539-aav.json"
   },
   {
    "dataset_id": "PXD021069",
@@ -8751,6 +8798,52 @@
    "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD053611.json"
   },
   {
+   "dataset_id": "PXD053698",
+   "accession": "PXD053698",
+   "split_group": null,
+   "split_reason": null,
+   "title": "Mouse CSF analysis of 3, 6, and 12 months old mice in comparison to human CSF",
+   "organisms": [
+    "NCBITaxon:10090"
+   ],
+   "organism_names": [
+    "Mus musculus"
+   ],
+   "acquisition": "DDA",
+   "quant_method": "label_free",
+   "labelling": "none",
+   "enrichment": [
+    "none"
+   ],
+   "enrichment_mixed": false,
+   "n_runs": 19,
+   "n_samples": 19,
+   "n_psms_1pct": 208222,
+   "n_peptidoforms_1pct": 15575,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 1959,
+   "n_ptm_sites": 8712,
+   "sdrf_status": "trusted",
+   "findings_by_severity": {
+    "error": 0,
+    "warning": 4,
+    "info": 2
+   },
+   "finding_codes": [
+    "low_core_use",
+    "occupancy_decoy_groups",
+    "occupancy_not_stored",
+    "peptide_rows_localization_ambiguous",
+    "run_counts_missing",
+    "unplaced_ptm_sites"
+   ],
+   "summary": "PXD053698 is a DDA label-free dataset (Mus musculus) with 19 runs, 19 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 208,222 PSMs and 1,959 protein groups; 15,575 peptidoforms pass 1% on its PEP q-value, and the repository holds 8,712 PTM sites for it. 4 open warnings about it are recorded.",
+   "page": "datasets/PXD053698.html",
+   "json": "datasets/PXD053698.json",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD053698.html",
+   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD053698.json"
+  },
+  {
    "dataset_id": "PXD054016",
    "accession": "PXD054016",
    "split_group": null,
@@ -11482,6 +11575,17 @@
    ],
    "page": "datasets/PXD019690.html",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD019690.html"
+  },
+  {
+   "accession": "PXD020539",
+   "dataset_ids": [
+    "PXD020539-aav"
+   ],
+   "split_reasons": [
+    "plex"
+   ],
+   "page": "datasets/PXD020539.html",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD020539.html"
   },
   {
    "accession": "PXD022694",

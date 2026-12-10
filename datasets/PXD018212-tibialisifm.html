@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PXD018212-tibialisifm: Structure-function Relationships in Human Tendons: Interfascicular Matrix Specialisation in the Achilles Tendon C4PR_LIV</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" type="text/plain" href="../llms.txt" title="llms.txt">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org/",
+ "@type": "Dataset",
+ "dct:conformsTo": {
+  "@id": "https://bioschemas.org/profiles/Dataset/1.0-RELEASE",
+  "@type": "CreativeWork"
+ },
+ "@id": "https://trishorts.github.io/aging-pipeline/datasets/PXD018212-tibialisifm.html",
+ "url": "https://trishorts.github.io/aging-pipeline/datasets/PXD018212-tibialisifm.html",
+ "name": "PXD018212-tibialisifm reanalysis: Structure-function Relationships in Human Tendons: Interfascicular Matrix Specialisation in the Achilles Tendon C4PR_LIV",
+ "identifier": [
+  "PXD018212-tibialisifm",
+  "datarepo:bundle:3666e506eb266ff0"
+ ],
+ "description": "PXD018212-tibialisifm is a DDA label-free dataset (Homo sapiens) with 10 runs, 10 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 15,182 PSMs and 430 protein groups; 3,243 peptidoforms pass 1% on its PEP q-value, and the repository holds 1,660 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD018212, which was searched in parts (split by tissue). The deposit's other parts are PXD018212-achillesifm and PXD018212-tibialisfm.",
+ "version": "3666e506eb266ff0",
+ "dateModified": "2026-12-09T22:21:08+00:00",
+ "keywords": [
+  "proteomics",
+  "mass spectrometry",
+  "reanalysis",
+  "aging",
+  "Homo sapiens"
+ ],
+ "measurementTechnique": "mass spectrometry",
+ "variableMeasured": [
+  "peptide-spectrum match",
+  "peptidoform",
+  "protein group",
+  "PTM site",
+  "protein abundance"
+ ],
+ "isBasedOn": "https://www.ebi.ac.uk/pride/archive/projects/PXD018212",
+ "isPartOf": {
+  "@type": "Dataset",
+  "name": "PXD018212",
+  "url": "https://trishorts.github.io/aging-pipeline/datasets/PXD018212.html"
+ },
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "creator": {
+  "@type": "Organization",
+  "name": "NCEMS Aging Proteome Working Group"
+ },
+ "includedInDataCatalog": {
+  "@type": "DataCatalog",
+  "name": "datarepo catalog a6dc224143a43cd9",
+  "url": "https://trishorts.github.io/aging-pipeline/index.html"
+ }
+}
+</script>
+</head>
+<body>
+<header>
+<p class="crumb"><a href="../index.html">Aging proteomics repository</a> / PXD018212-tibialisifm</p>
+<h1>Structure-function Relationships in Human Tendons: Interfascicular Matrix Specialisation in the Achilles Tendon C4PR_LIV</h1>
+<p>PXD018212-tibialisifm · <a href="https://www.ebi.ac.uk/pride/archive/projects/PXD018212">PRIDE record</a></p>
+<p class="note">One part of deposit <a href="PXD018212.html">PXD018212</a>, split by tissue: a search of some of its runs, not the whole deposit. Its other parts: <a href="PXD018212-achillesifm.html">PXD018212-achillesifm</a>, <a href="PXD018212-tibialisfm.html">PXD018212-tibialisfm</a>.</p>
+</header>
+<main>
+<div class="generated"><span class="label">Generated summary</span>
+PXD018212-tibialisifm is a DDA label-free dataset (Homo sapiens) with 10 runs, 10 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 15,182 PSMs and 430 protein groups; 3,243 peptidoforms pass 1% on its PEP q-value, and the repository holds 1,660 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD018212, which was searched in parts (split by tissue). The deposit&#x27;s other parts are PXD018212-achillesifm and PXD018212-tibialisfm.
+<br><span class="note">Written from catalog fields only (D17), with no model involved. It says nothing the tables below do not.</span></div>
+
+<h2>Open findings</h2>
+<p><strong>Recorded against this dataset: 0 errors, 4 warnings and 2 for information</strong></p>
+<div class="finding warning"><span class="code">low_core_use</span> <span class="note">warning</span><br>6.68 avg cores of 32 allowed (S5)</div>
+<div class="finding warning"><span class="code">occupancy_not_stored</span> <span class="note">warning</span><br>Of 7944 occupancy entries MetaMorpheus wrote, some are not in ptm_stoichiometry: 230 site not in ptm_sites. &#x27;site not in ptm_sites&#x27; means the entry&#x27;s site has no ptm_sites row to key on; &#x27;not determinable&#x27; means a cell&#x27;s segments could not be assigned to its accessions from the sequences (QuantProject DEF-OCC-ACCESSION), which is never guessed. Absence of a row for these sites is therefore not NA. A &#x27;duplicate&#x27; is a second entry for a (site, run) that already has a row: one with identical values loses nothing; one with DIFFERENT values means MetaMorpheus wrote two answers and the first in file order was stored (examples in bundle.json occupancy.differing_duplicates; which one should be stored is QuantProject&#x27;s to define).</div>
+<div class="finding warning"><span class="code">peptide_rows_localization_ambiguous</span> <span class="note">warning</span><br>39 row(s) of AllQuantifiedPeptides.tsv name several full sequences, joined by `|`: a peptide whose modification site the search did not settle (MetaMorpheus #2917). Their 214 value(s) are not stored, since storing them under one of the sequences would place them on a site the search never decided. The PSMs behind them are in `psms`. E.g. `DGSPGGK[Common Biological:Acetylation on K]GDRGE[Metal:Magnesium on E]NGSPGAPGAPGHPGPPGPVGPAGK|DGSPGGK[Common Biological:Acetylation on K]GD[Metal:Magnesium on D]RGENGSPGAPGAPGHPGPPGPVGPAGK`, `GAAGLP[UniProt:4-hydroxyproline on P]GPK[Common Biological:Hydroxylation on K]GDR|GAAGLP[UniProt:4-hydroxyproline on P]GP[Common Biological:Hydroxylation on P]KGDR`, `GAAGLP[UniProt:4-hydroxyproline on P]GPK[Common Biological:Hydroxylation on K]|GAAGLP[UniProt:4-hydroxyproline on P]GP[Common Biological:Hydroxylation on P]K`.</div>
+<div class="finding warning"><span class="code">unplaced_ptm_sites</span> <span class="note">warning</span><br>Some modifications on peptides shared between proteins were not written to ptm_sites for one or more of those proteins, because the peptide could not be located in that protein&#x27;s sequence and the producer&#x27;s residue spans cannot be paired with its accessions. Of the (PSM, protein) pairs affected: 3 named a protein that does not contain the stored peptide -- typically a PSM ambiguous between peptide sequences (level 4 or 5), where this protein carries a different candidate than the first, which is the one stored. Sites on the other proteins of the same PSMs are written. Counts are in bundle.json under protein_databases.</div>
+<div class="finding info"><span class="code">occupancy_decoy_groups</span> <span class="note">info</span><br>10 occupancy entries on decoy protein groups were not stored: MetaMorpheus computes them, and they are FDR machinery, not biology.</div>
+<div class="finding info"><span class="code">run_counts_missing</span> <span class="note">info</span><br>No per-run `metrics` row from results.txt for `psms_1pct` (10 of 10 runs), `peptides` (10 of 10 runs), `protein_groups` (10 of 10 runs). These counts were not written, which is not a count of zero. The search task sets `WriteIndividualFiles = false`, and MetaMorpheus writes results.txt&#x27;s per-file PSM, peptide and protein-group lines only when it is true (before 1.1.14, MetaMorpheus #2955, its per-file precursor and MS2 lines too). PXReprise&#x27;s QC payload counts each run&#x27;s share of the whole search&#x27;s 1% set instead, a different number (the FDR is the whole search&#x27;s, not recomputed on each file), under names of its own (`source = &#x27;qc_payload.json&#x27;`): `psms_1pct_whole_search` for 10 of the 10 runs, `peptides_1pct_whole_search` for 10 of the 10 runs, `protein_groups_1pct_whole_search` for 10 of the 10 runs.</div>
+
+<h2>What was found</h2>
+<div class="scroll"><table><tbody>
+<tr><td>PSMs at 1% FDR</td><td class="num">15,182</td></tr>
+<tr><td>Peptidoforms at 1% (PEP q-value)</td><td class="num">3,243</td></tr>
+<tr><td>Protein groups at 1% FDR</td><td class="num">430</td></tr>
+<tr><td>PTM sites</td><td class="num">1,660</td></tr>
+<tr><td>Quantitative values</td><td class="num">32,704</td></tr>
+<tr><td>PSMs, all (including decoys and sub-threshold)</td><td class="num">19,640</td></tr>
+<tr><td>Contaminant share of PSMs <span class="note">(pxreprise:DEF-CONTAM-PSM)</span></td><td class="num">0.7%</td></tr>
+</tbody></table></div>
+
+<h2>How it was measured</h2>
+<dl>
+<dt>Organism searched</dt><dd>Homo sapiens <span class="note">(the protein database's organism, not a statement about the samples)</span></dd>
+<dt>Acquisition</dt><dd>DDA</dd>
+<dt>Quantification</dt><dd>label_free <span class="note">(value scale label_free_apex: never pool values across scales)</span></dd>
+<dt>Labelling</dt><dd>none</dd>
+<dt>Enrichment</dt><dd>none</dd>
+<dt>Instrument vendor</dt><dd>Thermo</dd>
+<dt>Runs / samples</dt><dd>10 / 10</dd>
+<dt>Sample metadata</dt><dd>trusted</dd>
+<dt>Search engine</dt><dd>MetaMorpheus 1.1.16</dd>
+<dt>Protein database</dt><dd>UP000005640_all_genecentric_2026_04_agingPTM-v10.xml</dd>
+<dt>Pipeline commit</dt><dd><a href="https://github.com/smith-chem-wisc/PXReprise/tree/ee781ab1a8b9e537b6d4a53f5f58eb4dd6ea2869">ee781ab1a8b9</a></dd>
+</dl>
+
+<h2>Modifications</h2>
+<div class="scroll"><table>
+<thead><tr><th>Search engine's name</th><th>UNIMOD</th><th class="num">Sites</th></tr></thead>
+<tbody>
+<tr><td>Carbamidomethyl on C</td><td>UNIMOD:4</td><td class="num">698</td></tr>
+<tr><td>Oxidation on M</td><td>UNIMOD:35</td><td class="num">209</td></tr>
+<tr><td>Hydroxylation on P</td><td>UNIMOD:35</td><td class="num">167</td></tr>
+<tr><td>4-hydroxyproline on P</td><td>UNIMOD:35</td><td class="num">160</td></tr>
+<tr><td>Deamidation on N</td><td>UNIMOD:7</td><td class="num">70</td></tr>
+<tr><td>Ammonia loss on C</td><td>UNIMOD:385</td><td class="num">44</td></tr>
+<tr><td>Deamidation on Q</td><td>UNIMOD:7</td><td class="num">37</td></tr>
+<tr><td>Phosphorylation on S</td><td>UNIMOD:21</td><td class="num">24</td></tr>
+<tr><td>Ammonia loss on N</td><td>UNIMOD:385</td><td class="num">23</td></tr>
+<tr><td>N-acetylalanine on A</td><td>UNIMOD:1</td><td class="num">19</td></tr>
+<tr><td>Sodium on E</td><td>UNIMOD:30</td><td class="num">19</td></tr>
+<tr><td>Hydroxylation on K</td><td>UNIMOD:35</td><td class="num">18</td></tr>
+<tr><td>Hydroxylation on N</td><td>UNIMOD:35</td><td class="num">18</td></tr>
+<tr><td>Sodium on D</td><td>UNIMOD:30</td><td class="num">14</td></tr>
+<tr><td>Phosphorylation on T</td><td>UNIMOD:21</td><td class="num">11</td></tr>
+<tr><td>Acetylation on K</td><td>UNIMOD:1</td><td class="num">10</td></tr>
+<tr><td>Carbamyl on X</td><td>UNIMOD:5</td><td class="num">8</td></tr>
+<tr><td>N6-acetyllysine on K</td><td>UNIMOD:1</td><td class="num">8</td></tr>
+<tr><td>5-hydroxylysine on K</td><td>UNIMOD:35</td><td class="num">7</td></tr>
+<tr><td>Magnesium on E</td><td>UNIMOD:956</td><td class="num">7</td></tr>
+<tr><td>Carbamyl on K</td><td>UNIMOD:5</td><td class="num">6</td></tr>
+<tr><td>Hydroxyproline on P</td><td>UNIMOD:35</td><td class="num">6</td></tr>
+<tr><td>Phosphoserine on S</td><td>UNIMOD:21</td><td class="num">6</td></tr>
+<tr><td>Citrullination on R</td><td>UNIMOD:7</td><td class="num">4</td></tr>
+<tr><td>Magnesium on D</td><td>UNIMOD:956</td><td class="num">4</td></tr>
+<tr><td>Methylation on R</td><td>UNIMOD:34</td><td class="num">4</td></tr>
+<tr><td>N-acetylserine on S</td><td>UNIMOD:1</td><td class="num">4</td></tr>
+<tr><td>Crotonylation on K</td><td>UNIMOD:1363</td><td class="num">3</td></tr>
+<tr><td>Deamidated asparagine on N</td><td>UNIMOD:7</td><td class="num">3</td></tr>
+<tr><td>N-acetylmethionine on M</td><td>UNIMOD:1</td><td class="num">3</td></tr>
+<tr><td>N6-methyllysine on K</td><td>UNIMOD:34</td><td class="num">3</td></tr>
+<tr><td>3-hydroxyproline on P</td><td>UNIMOD:35</td><td class="num">2</td></tr>
+<tr><td>Carbamyl on M</td><td>UNIMOD:5</td><td class="num">2</td></tr>
+<tr><td>Methylation on K</td><td>UNIMOD:34</td><td class="num">2</td></tr>
+<tr><td>N-acetylthreonine on T</td><td>UNIMOD:1</td><td class="num">2</td></tr>
+<tr><td>Omega-N-methylarginine on R</td><td>UNIMOD:34</td><td class="num">2</td></tr>
+<tr><td>Potassium on E</td><td>UNIMOD:530</td><td class="num">2</td></tr>
+<tr><td>Acetylation on X</td><td>UNIMOD:1</td><td class="num">1</td></tr>
+<tr><td>Carbamyl on R</td><td>UNIMOD:5</td><td class="num">1</td></tr>
+<tr><td>HexNAc on S</td><td>UNIMOD:43</td><td class="num">1</td></tr>
+<tr><td>N-acetylaspartate on D</td><td>UNIMOD:1</td><td class="num">1</td></tr>
+<tr><td>N-acetylcysteine on C</td><td>UNIMOD:1</td><td class="num">1</td></tr>
+<tr><td>N-acetylglutamate on E</td><td>UNIMOD:1</td><td class="num">1</td></tr>
+</tbody></table></div>
+<p class="note">Every modification with a site on a target protein, most frequent first. A dash in the UNIMOD
+column means the modification has no UNIMOD term in the registry that searched it, not that it is
+unknown. One chemistry can appear under two names (UniProt's and MetaMorpheus's); the catalog's
+<code>ptm_sites_by_chemistry</code> view merges them.</p>
+
+<h2>Data</h2>
+<p>The Parquet files for this dataset are not published yet.</p>
+<dl>
+<dt>Bundle</dt><dd><code>3666e506eb266ff0</code>, written 2026-12-09T22:21:08+00:00 by ingester 1.1.0</dd>
+<dt>Reconciliation</dt><dd>failed: psms_target_1pct <span class="note">(the bundle disagrees with the producer's own count here)</span></dd>
+<dt>Licence</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/">CC-BY-4.0</a></dd>
+<dt>Credit</dt><dd>NCEMS Aging Proteome Working Group</dd>
+</dl>
+</main>
+<footer>
+Generated by <a href="https://github.com/smith-chem-wisc/dataRepo">datarepo</a> 1.1.0 from catalog
+<code>a6dc224143a43cd9</code>, built 2026-12-10T20:51:51+00:00 by datarepo
+1.1.0 (schema 0.0.18).
+Every number on this site is read from that catalog; cite its id with any number you reuse.
+</footer>
+</body>
+</html>

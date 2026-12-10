@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "9bdc2c7a38de7d9c",
+  "catalog_id": "a6dc224143a43cd9",
   "catalog_version": "18",
   "schema_version": "0.0.18",
   "builder_version": "1.1.0",
-  "built_utc": "2026-12-09T15:09:56+00:00",
+  "built_utc": "2026-12-10T20:51:51+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -2930,7 +2930,8 @@
    "split_group": "achillesifm",
    "split_reason": "tissue",
    "siblings": [
-    "PXD018212-tibialisfm"
+    "PXD018212-tibialisfm",
+    "PXD018212-tibialisifm"
    ],
    "title": "Structure-function Relationships in Human Tendons: Interfascicular Matrix Specialisation in the Achilles Tendon C4PR_LIV",
    "organisms": [
@@ -2968,7 +2969,7 @@
     "run_counts_missing",
     "unplaced_ptm_sites"
    ],
-   "summary": "PXD018212-achillesifm is a DDA label-free dataset (Homo sapiens) with 9 runs, 10 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 14,053 PSMs and 494 protein groups; 3,155 peptidoforms pass 1% on its PEP q-value, and the repository holds 1,618 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD018212, which was searched in parts (split by tissue). The deposit's other part is PXD018212-tibialisfm.",
+   "summary": "PXD018212-achillesifm is a DDA label-free dataset (Homo sapiens) with 9 runs, 10 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 14,053 PSMs and 494 protein groups; 3,155 peptidoforms pass 1% on its PEP q-value, and the repository holds 1,618 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD018212, which was searched in parts (split by tissue). The deposit's other parts are PXD018212-tibialisfm and PXD018212-tibialisifm.",
    "page": "datasets/PXD018212-achillesifm.html",
    "json": "datasets/PXD018212-achillesifm.json",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD018212-achillesifm.html",
@@ -2980,7 +2981,8 @@
    "split_group": "tibialisfm",
    "split_reason": "tissue",
    "siblings": [
-    "PXD018212-achillesifm"
+    "PXD018212-achillesifm",
+    "PXD018212-tibialisifm"
    ],
    "title": "Structure-function Relationships in Human Tendons: Interfascicular Matrix Specialisation in the Achilles Tendon C4PR_LIV",
    "organisms": [
@@ -3017,11 +3019,61 @@
     "run_counts_missing",
     "unplaced_ptm_sites"
    ],
-   "summary": "PXD018212-tibialisfm is a DDA label-free dataset (Homo sapiens) with 10 runs, 10 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 14,543 PSMs and 250 protein groups; 2,307 peptidoforms pass 1% on its PEP q-value, and the repository holds 1,397 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD018212, which was searched in parts (split by tissue). The deposit's other part is PXD018212-achillesifm.",
+   "summary": "PXD018212-tibialisfm is a DDA label-free dataset (Homo sapiens) with 10 runs, 10 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 14,543 PSMs and 250 protein groups; 2,307 peptidoforms pass 1% on its PEP q-value, and the repository holds 1,397 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD018212, which was searched in parts (split by tissue). The deposit's other parts are PXD018212-achillesifm and PXD018212-tibialisifm.",
    "page": "datasets/PXD018212-tibialisfm.html",
    "json": "datasets/PXD018212-tibialisfm.json",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD018212-tibialisfm.html",
    "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD018212-tibialisfm.json"
+  },
+  {
+   "dataset_id": "PXD018212-tibialisifm",
+   "accession": "PXD018212",
+   "split_group": "tibialisifm",
+   "split_reason": "tissue",
+   "siblings": [
+    "PXD018212-achillesifm",
+    "PXD018212-tibialisfm"
+   ],
+   "title": "Structure-function Relationships in Human Tendons: Interfascicular Matrix Specialisation in the Achilles Tendon C4PR_LIV",
+   "organisms": [
+    "NCBITaxon:9606"
+   ],
+   "organism_names": [
+    "Homo sapiens"
+   ],
+   "acquisition": "DDA",
+   "quant_method": "label_free",
+   "labelling": "none",
+   "enrichment": [
+    "none"
+   ],
+   "enrichment_mixed": false,
+   "n_runs": 10,
+   "n_samples": 10,
+   "n_psms_1pct": 15182,
+   "n_peptidoforms_1pct": 3243,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 430,
+   "n_ptm_sites": 1660,
+   "sdrf_status": "trusted",
+   "findings_by_severity": {
+    "error": 0,
+    "warning": 4,
+    "info": 2
+   },
+   "finding_codes": [
+    "low_core_use",
+    "occupancy_decoy_groups",
+    "occupancy_not_stored",
+    "peptide_rows_localization_ambiguous",
+    "run_counts_missing",
+    "unplaced_ptm_sites"
+   ],
+   "summary": "PXD018212-tibialisifm is a DDA label-free dataset (Homo sapiens) with 10 runs, 10 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 15,182 PSMs and 430 protein groups; 3,243 peptidoforms pass 1% on its PEP q-value, and the repository holds 1,660 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD018212, which was searched in parts (split by tissue). The deposit's other parts are PXD018212-achillesifm and PXD018212-tibialisfm.",
+   "page": "datasets/PXD018212-tibialisifm.html",
+   "json": "datasets/PXD018212-tibialisifm.json",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD018212-tibialisifm.html",
+   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD018212-tibialisifm.json"
   },
   {
    "dataset_id": "PXD018352",
@@ -3506,7 +3558,9 @@
    "accession": "PXD020539",
    "split_group": "aav",
    "split_reason": "plex",
-   "siblings": [],
+   "siblings": [
+    "PXD020539-tg"
+   ],
    "title": "Contribution of the Unfolded Protein Response (UPR) transcription factor XBP1 to brain aging",
    "organisms": [
     "NCBITaxon:10090"
@@ -3542,11 +3596,61 @@
     "run_counts_missing",
     "unplaced_ptm_sites"
    ],
-   "summary": "PXD020539-aav is a DDA isobaric dataset (Mus musculus) with 12 runs, 11 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 75,914 PSMs and 3,303 protein groups; 13,410 peptidoforms pass 1% on its PEP q-value, and the repository holds 22,426 PTM sites for it. 3 open warnings about it are recorded. It is one part of deposit PXD020539, which was searched in parts (split by plex). No other part of it is in this repository.",
+   "summary": "PXD020539-aav is a DDA isobaric dataset (Mus musculus) with 12 runs, 11 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 75,914 PSMs and 3,303 protein groups; 13,410 peptidoforms pass 1% on its PEP q-value, and the repository holds 22,426 PTM sites for it. 3 open warnings about it are recorded. It is one part of deposit PXD020539, which was searched in parts (split by plex). The deposit's other part is PXD020539-tg.",
    "page": "datasets/PXD020539-aav.html",
    "json": "datasets/PXD020539-aav.json",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD020539-aav.html",
    "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD020539-aav.json"
+  },
+  {
+   "dataset_id": "PXD020539-tg",
+   "accession": "PXD020539",
+   "split_group": "tg",
+   "split_reason": "plex",
+   "siblings": [
+    "PXD020539-aav"
+   ],
+   "title": "Contribution of the Unfolded Protein Response (UPR) transcription factor XBP1 to brain aging",
+   "organisms": [
+    "NCBITaxon:10090"
+   ],
+   "organism_names": [
+    "Mus musculus"
+   ],
+   "acquisition": "DDA",
+   "quant_method": "isobaric",
+   "labelling": "TMT",
+   "enrichment": [
+    "none"
+   ],
+   "enrichment_mixed": false,
+   "n_runs": 29,
+   "n_samples": 24,
+   "n_psms_1pct": 179795,
+   "n_peptidoforms_1pct": 18158,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 4106,
+   "n_ptm_sites": 30576,
+   "sdrf_status": "partial",
+   "findings_by_severity": {
+    "error": 0,
+    "warning": 4,
+    "info": 3
+   },
+   "finding_codes": [
+    "isobaric_reference_channels",
+    "isobaric_rows_ambiguous_peptides",
+    "low_core_use",
+    "occupancy_not_ingested",
+    "run_counts_missing",
+    "sdrf_partial",
+    "unplaced_ptm_sites"
+   ],
+   "summary": "PXD020539-tg is a DDA isobaric dataset (Mus musculus) with 29 runs, 24 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 179,795 PSMs and 4,106 protein groups; 18,158 peptidoforms pass 1% on its PEP q-value, and the repository holds 30,576 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD020539, which was searched in parts (split by plex). The deposit's other part is PXD020539-aav.",
+   "page": "datasets/PXD020539-tg.html",
+   "json": "datasets/PXD020539-tg.json",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD020539-tg.html",
+   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD020539-tg.json"
   },
   {
    "dataset_id": "PXD021069",
@@ -3830,6 +3934,53 @@
    "json": "datasets/PXD022196.json",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD022196.html",
    "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD022196.json"
+  },
+  {
+   "dataset_id": "PXD022614",
+   "accession": "PXD022614",
+   "split_group": null,
+   "split_reason": null,
+   "title": "Influence of spermidine on the mouse brain proteome",
+   "organisms": [
+    "NCBITaxon:10090"
+   ],
+   "organism_names": [
+    "Mus musculus"
+   ],
+   "acquisition": "DDA",
+   "quant_method": "label_free",
+   "labelling": "none",
+   "enrichment": [
+    "none"
+   ],
+   "enrichment_mixed": false,
+   "n_runs": 90,
+   "n_samples": 9,
+   "n_psms_1pct": 4764065,
+   "n_peptidoforms_1pct": 139546,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 9757,
+   "n_ptm_sites": 59709,
+   "sdrf_status": "trusted",
+   "findings_by_severity": {
+    "error": 0,
+    "warning": 5,
+    "info": 2
+   },
+   "finding_codes": [
+    "low_core_use",
+    "occupancy_decoy_groups",
+    "occupancy_not_stored",
+    "peptide_rows_localization_ambiguous",
+    "run_counts_missing",
+    "unplaced_ptm_sites",
+    "unresolved_modifications"
+   ],
+   "summary": "PXD022614 is a DDA label-free dataset (Mus musculus) with 90 runs, 9 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 4,764,065 PSMs and 9,757 protein groups; 139,546 peptidoforms pass 1% on its PEP q-value, and the repository holds 59,709 PTM sites for it. 5 open warnings about it are recorded.",
+   "page": "datasets/PXD022614.html",
+   "json": "datasets/PXD022614.json",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD022614.html",
+   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD022614.json"
   },
   {
    "dataset_id": "PXD022694-human",
@@ -5072,6 +5223,204 @@
    "json": "datasets/PXD027526-mouse.json",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD027526-mouse.html",
    "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD027526-mouse.json"
+  },
+  {
+   "dataset_id": "PXD027540-lepphospho",
+   "accession": "PXD027540",
+   "split_group": "lepphospho",
+   "split_reason": "enrichment",
+   "siblings": [
+    "PXD027540-leptotal",
+    "PXD027540-mepphospho",
+    "PXD027540-meptotal"
+   ],
+   "title": "Proteomic and phosphoproteomic profiling of aging human mammary myoepithelial and luminal epithelial cells",
+   "organisms": [
+    "NCBITaxon:9606"
+   ],
+   "organism_names": [
+    "Homo sapiens"
+   ],
+   "acquisition": "DDA",
+   "quant_method": "isobaric",
+   "labelling": "TMT",
+   "enrichment": [
+    "phospho"
+   ],
+   "enrichment_mixed": false,
+   "n_runs": 4,
+   "n_samples": 10,
+   "n_psms_1pct": 39015,
+   "n_peptidoforms_1pct": 16208,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 3641,
+   "n_ptm_sites": 38266,
+   "sdrf_status": "trusted",
+   "findings_by_severity": {
+    "error": 0,
+    "warning": 3,
+    "info": 2
+   },
+   "finding_codes": [
+    "isobaric_rows_ambiguous_peptides",
+    "low_id_rate",
+    "occupancy_not_ingested",
+    "run_counts_missing",
+    "unplaced_ptm_sites"
+   ],
+   "summary": "PXD027540-lepphospho is a DDA isobaric dataset (Homo sapiens) with 4 runs, 10 samples and enrichment: phospho. It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 39,015 PSMs and 3,641 protein groups; 16,208 peptidoforms pass 1% on its PEP q-value, and the repository holds 38,266 PTM sites for it. 3 open warnings about it are recorded. It is one part of deposit PXD027540, which was searched in parts (split by enrichment). The deposit's other parts are PXD027540-leptotal, PXD027540-mepphospho and PXD027540-meptotal.",
+   "page": "datasets/PXD027540-lepphospho.html",
+   "json": "datasets/PXD027540-lepphospho.json",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD027540-lepphospho.html",
+   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD027540-lepphospho.json"
+  },
+  {
+   "dataset_id": "PXD027540-leptotal",
+   "accession": "PXD027540",
+   "split_group": "leptotal",
+   "split_reason": "enrichment",
+   "siblings": [
+    "PXD027540-lepphospho",
+    "PXD027540-mepphospho",
+    "PXD027540-meptotal"
+   ],
+   "title": "Proteomic and phosphoproteomic profiling of aging human mammary myoepithelial and luminal epithelial cells",
+   "organisms": [
+    "NCBITaxon:9606"
+   ],
+   "organism_names": [
+    "Homo sapiens"
+   ],
+   "acquisition": "DDA",
+   "quant_method": "isobaric",
+   "labelling": "TMT",
+   "enrichment": [
+    "phospho"
+   ],
+   "enrichment_mixed": false,
+   "n_runs": 14,
+   "n_samples": 10,
+   "n_psms_1pct": 170660,
+   "n_peptidoforms_1pct": 80360,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 8504,
+   "n_ptm_sites": 144220,
+   "sdrf_status": "trusted",
+   "findings_by_severity": {
+    "error": 0,
+    "warning": 2,
+    "info": 2
+   },
+   "finding_codes": [
+    "isobaric_rows_ambiguous_peptides",
+    "occupancy_not_ingested",
+    "run_counts_missing",
+    "unplaced_ptm_sites"
+   ],
+   "summary": "PXD027540-leptotal is a DDA isobaric dataset (Homo sapiens) with 14 runs, 10 samples and enrichment: phospho. It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 170,660 PSMs and 8,504 protein groups; 80,360 peptidoforms pass 1% on its PEP q-value, and the repository holds 144,220 PTM sites for it. 2 open warnings about it are recorded. It is one part of deposit PXD027540, which was searched in parts (split by enrichment). The deposit's other parts are PXD027540-lepphospho, PXD027540-mepphospho and PXD027540-meptotal.",
+   "page": "datasets/PXD027540-leptotal.html",
+   "json": "datasets/PXD027540-leptotal.json",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD027540-leptotal.html",
+   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD027540-leptotal.json"
+  },
+  {
+   "dataset_id": "PXD027540-mepphospho",
+   "accession": "PXD027540",
+   "split_group": "mepphospho",
+   "split_reason": "enrichment",
+   "siblings": [
+    "PXD027540-lepphospho",
+    "PXD027540-leptotal",
+    "PXD027540-meptotal"
+   ],
+   "title": "Proteomic and phosphoproteomic profiling of aging human mammary myoepithelial and luminal epithelial cells",
+   "organisms": [
+    "NCBITaxon:9606"
+   ],
+   "organism_names": [
+    "Homo sapiens"
+   ],
+   "acquisition": "DDA",
+   "quant_method": "isobaric",
+   "labelling": "TMT",
+   "enrichment": [
+    "phospho"
+   ],
+   "enrichment_mixed": false,
+   "n_runs": 2,
+   "n_samples": 10,
+   "n_psms_1pct": 34236,
+   "n_peptidoforms_1pct": 17715,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 4059,
+   "n_ptm_sites": 43639,
+   "sdrf_status": "trusted",
+   "findings_by_severity": {
+    "error": 0,
+    "warning": 2,
+    "info": 2
+   },
+   "finding_codes": [
+    "isobaric_rows_ambiguous_peptides",
+    "occupancy_not_ingested",
+    "run_counts_missing",
+    "unplaced_ptm_sites"
+   ],
+   "summary": "PXD027540-mepphospho is a DDA isobaric dataset (Homo sapiens) with 2 runs, 10 samples and enrichment: phospho. It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 34,236 PSMs and 4,059 protein groups; 17,715 peptidoforms pass 1% on its PEP q-value, and the repository holds 43,639 PTM sites for it. 2 open warnings about it are recorded. It is one part of deposit PXD027540, which was searched in parts (split by enrichment). The deposit's other parts are PXD027540-lepphospho, PXD027540-leptotal and PXD027540-meptotal.",
+   "page": "datasets/PXD027540-mepphospho.html",
+   "json": "datasets/PXD027540-mepphospho.json",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD027540-mepphospho.html",
+   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD027540-mepphospho.json"
+  },
+  {
+   "dataset_id": "PXD027540-meptotal",
+   "accession": "PXD027540",
+   "split_group": "meptotal",
+   "split_reason": "enrichment",
+   "siblings": [
+    "PXD027540-lepphospho",
+    "PXD027540-leptotal",
+    "PXD027540-mepphospho"
+   ],
+   "title": "Proteomic and phosphoproteomic profiling of aging human mammary myoepithelial and luminal epithelial cells",
+   "organisms": [
+    "NCBITaxon:9606"
+   ],
+   "organism_names": [
+    "Homo sapiens"
+   ],
+   "acquisition": "DDA",
+   "quant_method": "isobaric",
+   "labelling": "TMT",
+   "enrichment": [
+    "phospho"
+   ],
+   "enrichment_mixed": false,
+   "n_runs": 17,
+   "n_samples": 10,
+   "n_psms_1pct": 184637,
+   "n_peptidoforms_1pct": 79614,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 8868,
+   "n_ptm_sites": 144482,
+   "sdrf_status": "trusted",
+   "findings_by_severity": {
+    "error": 0,
+    "warning": 3,
+    "info": 2
+   },
+   "finding_codes": [
+    "isobaric_rows_ambiguous_peptides",
+    "occupancy_not_ingested",
+    "run_counts_missing",
+    "spectral_library",
+    "unplaced_ptm_sites"
+   ],
+   "summary": "PXD027540-meptotal is a DDA isobaric dataset (Homo sapiens) with 17 runs, 10 samples and enrichment: phospho. It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 184,637 PSMs and 8,868 protein groups; 79,614 peptidoforms pass 1% on its PEP q-value, and the repository holds 144,482 PTM sites for it. 3 open warnings about it are recorded. It is one part of deposit PXD027540, which was searched in parts (split by enrichment). The deposit's other parts are PXD027540-lepphospho, PXD027540-leptotal and PXD027540-mepphospho.",
+   "page": "datasets/PXD027540-meptotal.html",
+   "json": "datasets/PXD027540-meptotal.json",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD027540-meptotal.html",
+   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD027540-meptotal.json"
   },
   {
    "dataset_id": "PXD027754",
@@ -7180,6 +7529,831 @@
    "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD039548-mouse.json"
   },
   {
+   "dataset_id": "PXD040722-aorta",
+   "accession": "PXD040722",
+   "split_group": "aorta",
+   "split_reason": "plex",
+   "siblings": [
+    "PXD040722-balbcfemale",
+    "PXD040722-brain",
+    "PXD040722-cb6f1male",
+    "PXD040722-heartfemale",
+    "PXD040722-heartwhole",
+    "PXD040722-kidneyfemale",
+    "PXD040722-liver",
+    "PXD040722-lungsds",
+    "PXD040722-musclesds",
+    "PXD040722-musclewhole",
+    "PXD040722-skinsds",
+    "PXD040722-skinwhole"
+   ],
+   "title": "The mouse aging proteomic atlas",
+   "organisms": [
+    "NCBITaxon:10090"
+   ],
+   "organism_names": [
+    "Mus musculus"
+   ],
+   "acquisition": "DDA",
+   "quant_method": "isobaric",
+   "labelling": "TMT",
+   "enrichment": [
+    "none"
+   ],
+   "enrichment_mixed": false,
+   "n_runs": 11,
+   "n_samples": 16,
+   "n_psms_1pct": 120323,
+   "n_peptidoforms_1pct": 65236,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 7874,
+   "n_ptm_sites": 117236,
+   "sdrf_status": "trusted",
+   "findings_by_severity": {
+    "error": 0,
+    "warning": 6,
+    "info": 4
+   },
+   "finding_codes": [
+    "cysteine_poor",
+    "isobaric_channels_not_in_sdrf",
+    "isobaric_reference_channels",
+    "isobaric_rows_ambiguous_peptides",
+    "low_core_use",
+    "no_output_sdrf",
+    "occupancy_not_ingested",
+    "output_sdrf_failed",
+    "run_counts_missing",
+    "unplaced_ptm_sites"
+   ],
+   "summary": "PXD040722-aorta is a DDA isobaric dataset (Mus musculus) with 11 runs, 16 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 120,323 PSMs and 7,874 protein groups; 65,236 peptidoforms pass 1% on its PEP q-value, and the repository holds 117,236 PTM sites for it. 6 open warnings about it are recorded. It is one part of deposit PXD040722, which was searched in parts (split by plex). The deposit's other parts are PXD040722-balbcfemale, PXD040722-brain, PXD040722-cb6f1male, PXD040722-heartfemale, PXD040722-heartwhole, PXD040722-kidneyfemale, PXD040722-liver, PXD040722-lungsds, PXD040722-musclesds, PXD040722-musclewhole, PXD040722-skinsds and PXD040722-skinwhole.",
+   "page": "datasets/PXD040722-aorta.html",
+   "json": "datasets/PXD040722-aorta.json",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD040722-aorta.html",
+   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD040722-aorta.json"
+  },
+  {
+   "dataset_id": "PXD040722-balbcfemale",
+   "accession": "PXD040722",
+   "split_group": "balbcfemale",
+   "split_reason": "plex",
+   "siblings": [
+    "PXD040722-aorta",
+    "PXD040722-brain",
+    "PXD040722-cb6f1male",
+    "PXD040722-heartfemale",
+    "PXD040722-heartwhole",
+    "PXD040722-kidneyfemale",
+    "PXD040722-liver",
+    "PXD040722-lungsds",
+    "PXD040722-musclesds",
+    "PXD040722-musclewhole",
+    "PXD040722-skinsds",
+    "PXD040722-skinwhole"
+   ],
+   "title": "The mouse aging proteomic atlas",
+   "organisms": [
+    "NCBITaxon:10090"
+   ],
+   "organism_names": [
+    "Mus musculus"
+   ],
+   "acquisition": "DDA",
+   "quant_method": "isobaric",
+   "labelling": "TMT",
+   "enrichment": [
+    "none"
+   ],
+   "enrichment_mixed": false,
+   "n_runs": 12,
+   "n_samples": 10,
+   "n_psms_1pct": 151979,
+   "n_peptidoforms_1pct": 78866,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 8433,
+   "n_ptm_sites": 129656,
+   "sdrf_status": "trusted",
+   "findings_by_severity": {
+    "error": 0,
+    "warning": 4,
+    "info": 2
+   },
+   "finding_codes": [
+    "cysteine_poor",
+    "isobaric_rows_ambiguous_peptides",
+    "low_core_use",
+    "occupancy_not_ingested",
+    "run_counts_missing",
+    "unplaced_ptm_sites"
+   ],
+   "summary": "PXD040722-balbcfemale is a DDA isobaric dataset (Mus musculus) with 12 runs, 10 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 151,979 PSMs and 8,433 protein groups; 78,866 peptidoforms pass 1% on its PEP q-value, and the repository holds 129,656 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD040722, which was searched in parts (split by plex). The deposit's other parts are PXD040722-aorta, PXD040722-brain, PXD040722-cb6f1male, PXD040722-heartfemale, PXD040722-heartwhole, PXD040722-kidneyfemale, PXD040722-liver, PXD040722-lungsds, PXD040722-musclesds, PXD040722-musclewhole, PXD040722-skinsds and PXD040722-skinwhole.",
+   "page": "datasets/PXD040722-balbcfemale.html",
+   "json": "datasets/PXD040722-balbcfemale.json",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD040722-balbcfemale.html",
+   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD040722-balbcfemale.json"
+  },
+  {
+   "dataset_id": "PXD040722-brain",
+   "accession": "PXD040722",
+   "split_group": "brain",
+   "split_reason": "plex",
+   "siblings": [
+    "PXD040722-aorta",
+    "PXD040722-balbcfemale",
+    "PXD040722-cb6f1male",
+    "PXD040722-heartfemale",
+    "PXD040722-heartwhole",
+    "PXD040722-kidneyfemale",
+    "PXD040722-liver",
+    "PXD040722-lungsds",
+    "PXD040722-musclesds",
+    "PXD040722-musclewhole",
+    "PXD040722-skinsds",
+    "PXD040722-skinwhole"
+   ],
+   "title": "The mouse aging proteomic atlas",
+   "organisms": [
+    "NCBITaxon:10090"
+   ],
+   "organism_names": [
+    "Mus musculus"
+   ],
+   "acquisition": "DDA",
+   "quant_method": "isobaric",
+   "labelling": "TMT",
+   "enrichment": [
+    "none"
+   ],
+   "enrichment_mixed": false,
+   "n_runs": 12,
+   "n_samples": 16,
+   "n_psms_1pct": 149735,
+   "n_peptidoforms_1pct": 76943,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 9228,
+   "n_ptm_sites": 122188,
+   "sdrf_status": "trusted",
+   "findings_by_severity": {
+    "error": 0,
+    "warning": 7,
+    "info": 4
+   },
+   "finding_codes": [
+    "cysteine_poor",
+    "isobaric_channels_not_in_sdrf",
+    "isobaric_reference_channels",
+    "isobaric_rows_ambiguous_peptides",
+    "low_core_use",
+    "no_output_sdrf",
+    "occupancy_not_ingested",
+    "output_sdrf_failed",
+    "run_counts_missing",
+    "unplaced_ptm_sites",
+    "unresolved_modifications"
+   ],
+   "summary": "PXD040722-brain is a DDA isobaric dataset (Mus musculus) with 12 runs, 16 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 149,735 PSMs and 9,228 protein groups; 76,943 peptidoforms pass 1% on its PEP q-value, and the repository holds 122,188 PTM sites for it. 7 open warnings about it are recorded. It is one part of deposit PXD040722, which was searched in parts (split by plex). The deposit's other parts are PXD040722-aorta, PXD040722-balbcfemale, PXD040722-cb6f1male, PXD040722-heartfemale, PXD040722-heartwhole, PXD040722-kidneyfemale, PXD040722-liver, PXD040722-lungsds, PXD040722-musclesds, PXD040722-musclewhole, PXD040722-skinsds and PXD040722-skinwhole.",
+   "page": "datasets/PXD040722-brain.html",
+   "json": "datasets/PXD040722-brain.json",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD040722-brain.html",
+   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD040722-brain.json"
+  },
+  {
+   "dataset_id": "PXD040722-cb6f1male",
+   "accession": "PXD040722",
+   "split_group": "cb6f1male",
+   "split_reason": "plex",
+   "siblings": [
+    "PXD040722-aorta",
+    "PXD040722-balbcfemale",
+    "PXD040722-brain",
+    "PXD040722-heartfemale",
+    "PXD040722-heartwhole",
+    "PXD040722-kidneyfemale",
+    "PXD040722-liver",
+    "PXD040722-lungsds",
+    "PXD040722-musclesds",
+    "PXD040722-musclewhole",
+    "PXD040722-skinsds",
+    "PXD040722-skinwhole"
+   ],
+   "title": "The mouse aging proteomic atlas",
+   "organisms": [
+    "NCBITaxon:10090"
+   ],
+   "organism_names": [
+    "Mus musculus"
+   ],
+   "acquisition": "DDA",
+   "quant_method": "isobaric",
+   "labelling": "TMT",
+   "enrichment": [
+    "none"
+   ],
+   "enrichment_mixed": false,
+   "n_runs": 12,
+   "n_samples": 10,
+   "n_psms_1pct": 136979,
+   "n_peptidoforms_1pct": 72355,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 8098,
+   "n_ptm_sites": 119586,
+   "sdrf_status": "trusted",
+   "findings_by_severity": {
+    "error": 0,
+    "warning": 4,
+    "info": 2
+   },
+   "finding_codes": [
+    "cysteine_poor",
+    "isobaric_rows_ambiguous_peptides",
+    "low_core_use",
+    "occupancy_not_ingested",
+    "run_counts_missing",
+    "unplaced_ptm_sites"
+   ],
+   "summary": "PXD040722-cb6f1male is a DDA isobaric dataset (Mus musculus) with 12 runs, 10 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 136,979 PSMs and 8,098 protein groups; 72,355 peptidoforms pass 1% on its PEP q-value, and the repository holds 119,586 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD040722, which was searched in parts (split by plex). The deposit's other parts are PXD040722-aorta, PXD040722-balbcfemale, PXD040722-brain, PXD040722-heartfemale, PXD040722-heartwhole, PXD040722-kidneyfemale, PXD040722-liver, PXD040722-lungsds, PXD040722-musclesds, PXD040722-musclewhole, PXD040722-skinsds and PXD040722-skinwhole.",
+   "page": "datasets/PXD040722-cb6f1male.html",
+   "json": "datasets/PXD040722-cb6f1male.json",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD040722-cb6f1male.html",
+   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD040722-cb6f1male.json"
+  },
+  {
+   "dataset_id": "PXD040722-heartfemale",
+   "accession": "PXD040722",
+   "split_group": "heartfemale",
+   "split_reason": "plex",
+   "siblings": [
+    "PXD040722-aorta",
+    "PXD040722-balbcfemale",
+    "PXD040722-brain",
+    "PXD040722-cb6f1male",
+    "PXD040722-heartwhole",
+    "PXD040722-kidneyfemale",
+    "PXD040722-liver",
+    "PXD040722-lungsds",
+    "PXD040722-musclesds",
+    "PXD040722-musclewhole",
+    "PXD040722-skinsds",
+    "PXD040722-skinwhole"
+   ],
+   "title": "The mouse aging proteomic atlas",
+   "organisms": [
+    "NCBITaxon:10090"
+   ],
+   "organism_names": [
+    "Mus musculus"
+   ],
+   "acquisition": "DDA",
+   "quant_method": "isobaric",
+   "labelling": "TMT",
+   "enrichment": [
+    "none"
+   ],
+   "enrichment_mixed": false,
+   "n_runs": 12,
+   "n_samples": 8,
+   "n_psms_1pct": 122760,
+   "n_peptidoforms_1pct": 53418,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 6069,
+   "n_ptm_sites": 92548,
+   "sdrf_status": "trusted",
+   "findings_by_severity": {
+    "error": 0,
+    "warning": 6,
+    "info": 4
+   },
+   "finding_codes": [
+    "cysteine_poor",
+    "isobaric_channels_not_in_sdrf",
+    "isobaric_reference_channels",
+    "isobaric_rows_ambiguous_peptides",
+    "low_core_use",
+    "no_output_sdrf",
+    "occupancy_not_ingested",
+    "output_sdrf_failed",
+    "run_counts_missing",
+    "unplaced_ptm_sites"
+   ],
+   "summary": "PXD040722-heartfemale is a DDA isobaric dataset (Mus musculus) with 12 runs, 8 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 122,760 PSMs and 6,069 protein groups; 53,418 peptidoforms pass 1% on its PEP q-value, and the repository holds 92,548 PTM sites for it. 6 open warnings about it are recorded. It is one part of deposit PXD040722, which was searched in parts (split by plex). The deposit's other parts are PXD040722-aorta, PXD040722-balbcfemale, PXD040722-brain, PXD040722-cb6f1male, PXD040722-heartwhole, PXD040722-kidneyfemale, PXD040722-liver, PXD040722-lungsds, PXD040722-musclesds, PXD040722-musclewhole, PXD040722-skinsds and PXD040722-skinwhole.",
+   "page": "datasets/PXD040722-heartfemale.html",
+   "json": "datasets/PXD040722-heartfemale.json",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD040722-heartfemale.html",
+   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD040722-heartfemale.json"
+  },
+  {
+   "dataset_id": "PXD040722-heartwhole",
+   "accession": "PXD040722",
+   "split_group": "heartwhole",
+   "split_reason": "plex",
+   "siblings": [
+    "PXD040722-aorta",
+    "PXD040722-balbcfemale",
+    "PXD040722-brain",
+    "PXD040722-cb6f1male",
+    "PXD040722-heartfemale",
+    "PXD040722-kidneyfemale",
+    "PXD040722-liver",
+    "PXD040722-lungsds",
+    "PXD040722-musclesds",
+    "PXD040722-musclewhole",
+    "PXD040722-skinsds",
+    "PXD040722-skinwhole"
+   ],
+   "title": "The mouse aging proteomic atlas",
+   "organisms": [
+    "NCBITaxon:10090"
+   ],
+   "organism_names": [
+    "Mus musculus"
+   ],
+   "acquisition": "DDA",
+   "quant_method": "isobaric",
+   "labelling": "TMT",
+   "enrichment": [
+    "none"
+   ],
+   "enrichment_mixed": false,
+   "n_runs": 11,
+   "n_samples": 16,
+   "n_psms_1pct": 82843,
+   "n_peptidoforms_1pct": 47873,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 6505,
+   "n_ptm_sites": 96641,
+   "sdrf_status": "trusted",
+   "findings_by_severity": {
+    "error": 0,
+    "warning": 6,
+    "info": 4
+   },
+   "finding_codes": [
+    "cysteine_poor",
+    "isobaric_channels_not_in_sdrf",
+    "isobaric_reference_channels",
+    "isobaric_rows_ambiguous_peptides",
+    "low_core_use",
+    "no_output_sdrf",
+    "occupancy_not_ingested",
+    "output_sdrf_failed",
+    "run_counts_missing",
+    "unplaced_ptm_sites"
+   ],
+   "summary": "PXD040722-heartwhole is a DDA isobaric dataset (Mus musculus) with 11 runs, 16 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 82,843 PSMs and 6,505 protein groups; 47,873 peptidoforms pass 1% on its PEP q-value, and the repository holds 96,641 PTM sites for it. 6 open warnings about it are recorded. It is one part of deposit PXD040722, which was searched in parts (split by plex). The deposit's other parts are PXD040722-aorta, PXD040722-balbcfemale, PXD040722-brain, PXD040722-cb6f1male, PXD040722-heartfemale, PXD040722-kidneyfemale, PXD040722-liver, PXD040722-lungsds, PXD040722-musclesds, PXD040722-musclewhole, PXD040722-skinsds and PXD040722-skinwhole.",
+   "page": "datasets/PXD040722-heartwhole.html",
+   "json": "datasets/PXD040722-heartwhole.json",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD040722-heartwhole.html",
+   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD040722-heartwhole.json"
+  },
+  {
+   "dataset_id": "PXD040722-kidneyfemale",
+   "accession": "PXD040722",
+   "split_group": "kidneyfemale",
+   "split_reason": "plex",
+   "siblings": [
+    "PXD040722-aorta",
+    "PXD040722-balbcfemale",
+    "PXD040722-brain",
+    "PXD040722-cb6f1male",
+    "PXD040722-heartfemale",
+    "PXD040722-heartwhole",
+    "PXD040722-liver",
+    "PXD040722-lungsds",
+    "PXD040722-musclesds",
+    "PXD040722-musclewhole",
+    "PXD040722-skinsds",
+    "PXD040722-skinwhole"
+   ],
+   "title": "The mouse aging proteomic atlas",
+   "organisms": [
+    "NCBITaxon:10090"
+   ],
+   "organism_names": [
+    "Mus musculus"
+   ],
+   "acquisition": "DDA",
+   "quant_method": "isobaric",
+   "labelling": "TMT",
+   "enrichment": [
+    "none"
+   ],
+   "enrichment_mixed": false,
+   "n_runs": 12,
+   "n_samples": 8,
+   "n_psms_1pct": 174333,
+   "n_peptidoforms_1pct": 90489,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 8849,
+   "n_ptm_sites": 150442,
+   "sdrf_status": "trusted",
+   "findings_by_severity": {
+    "error": 0,
+    "warning": 6,
+    "info": 4
+   },
+   "finding_codes": [
+    "cysteine_poor",
+    "isobaric_channels_not_in_sdrf",
+    "isobaric_reference_channels",
+    "isobaric_rows_ambiguous_peptides",
+    "low_core_use",
+    "no_output_sdrf",
+    "occupancy_not_ingested",
+    "output_sdrf_failed",
+    "run_counts_missing",
+    "unplaced_ptm_sites"
+   ],
+   "summary": "PXD040722-kidneyfemale is a DDA isobaric dataset (Mus musculus) with 12 runs, 8 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 174,333 PSMs and 8,849 protein groups; 90,489 peptidoforms pass 1% on its PEP q-value, and the repository holds 150,442 PTM sites for it. 6 open warnings about it are recorded. It is one part of deposit PXD040722, which was searched in parts (split by plex). The deposit's other parts are PXD040722-aorta, PXD040722-balbcfemale, PXD040722-brain, PXD040722-cb6f1male, PXD040722-heartfemale, PXD040722-heartwhole, PXD040722-liver, PXD040722-lungsds, PXD040722-musclesds, PXD040722-musclewhole, PXD040722-skinsds and PXD040722-skinwhole.",
+   "page": "datasets/PXD040722-kidneyfemale.html",
+   "json": "datasets/PXD040722-kidneyfemale.json",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD040722-kidneyfemale.html",
+   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD040722-kidneyfemale.json"
+  },
+  {
+   "dataset_id": "PXD040722-liver",
+   "accession": "PXD040722",
+   "split_group": "liver",
+   "split_reason": "plex",
+   "siblings": [
+    "PXD040722-aorta",
+    "PXD040722-balbcfemale",
+    "PXD040722-brain",
+    "PXD040722-cb6f1male",
+    "PXD040722-heartfemale",
+    "PXD040722-heartwhole",
+    "PXD040722-kidneyfemale",
+    "PXD040722-lungsds",
+    "PXD040722-musclesds",
+    "PXD040722-musclewhole",
+    "PXD040722-skinsds",
+    "PXD040722-skinwhole"
+   ],
+   "title": "The mouse aging proteomic atlas",
+   "organisms": [
+    "NCBITaxon:10090"
+   ],
+   "organism_names": [
+    "Mus musculus"
+   ],
+   "acquisition": "DDA",
+   "quant_method": "isobaric",
+   "labelling": "TMT",
+   "enrichment": [
+    "none"
+   ],
+   "enrichment_mixed": false,
+   "n_runs": 12,
+   "n_samples": 16,
+   "n_psms_1pct": 136606,
+   "n_peptidoforms_1pct": 66250,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 8469,
+   "n_ptm_sites": 106529,
+   "sdrf_status": "trusted",
+   "findings_by_severity": {
+    "error": 0,
+    "warning": 6,
+    "info": 4
+   },
+   "finding_codes": [
+    "cysteine_poor",
+    "isobaric_channels_not_in_sdrf",
+    "isobaric_reference_channels",
+    "isobaric_rows_ambiguous_peptides",
+    "low_core_use",
+    "no_output_sdrf",
+    "occupancy_not_ingested",
+    "output_sdrf_failed",
+    "run_counts_missing",
+    "unplaced_ptm_sites"
+   ],
+   "summary": "PXD040722-liver is a DDA isobaric dataset (Mus musculus) with 12 runs, 16 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 136,606 PSMs and 8,469 protein groups; 66,250 peptidoforms pass 1% on its PEP q-value, and the repository holds 106,529 PTM sites for it. 6 open warnings about it are recorded. It is one part of deposit PXD040722, which was searched in parts (split by plex). The deposit's other parts are PXD040722-aorta, PXD040722-balbcfemale, PXD040722-brain, PXD040722-cb6f1male, PXD040722-heartfemale, PXD040722-heartwhole, PXD040722-kidneyfemale, PXD040722-lungsds, PXD040722-musclesds, PXD040722-musclewhole, PXD040722-skinsds and PXD040722-skinwhole.",
+   "page": "datasets/PXD040722-liver.html",
+   "json": "datasets/PXD040722-liver.json",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD040722-liver.html",
+   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD040722-liver.json"
+  },
+  {
+   "dataset_id": "PXD040722-lungsds",
+   "accession": "PXD040722",
+   "split_group": "lungsds",
+   "split_reason": "plex",
+   "siblings": [
+    "PXD040722-aorta",
+    "PXD040722-balbcfemale",
+    "PXD040722-brain",
+    "PXD040722-cb6f1male",
+    "PXD040722-heartfemale",
+    "PXD040722-heartwhole",
+    "PXD040722-kidneyfemale",
+    "PXD040722-liver",
+    "PXD040722-musclesds",
+    "PXD040722-musclewhole",
+    "PXD040722-skinsds",
+    "PXD040722-skinwhole"
+   ],
+   "title": "The mouse aging proteomic atlas",
+   "organisms": [
+    "NCBITaxon:10090"
+   ],
+   "organism_names": [
+    "Mus musculus"
+   ],
+   "acquisition": "DDA",
+   "quant_method": "isobaric",
+   "labelling": "TMT",
+   "enrichment": [
+    "none"
+   ],
+   "enrichment_mixed": false,
+   "n_runs": 12,
+   "n_samples": 16,
+   "n_psms_1pct": 91582,
+   "n_peptidoforms_1pct": 50299,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 7612,
+   "n_ptm_sites": 99492,
+   "sdrf_status": "trusted",
+   "findings_by_severity": {
+    "error": 0,
+    "warning": 6,
+    "info": 4
+   },
+   "finding_codes": [
+    "cysteine_poor",
+    "isobaric_channels_not_in_sdrf",
+    "isobaric_reference_channels",
+    "isobaric_rows_ambiguous_peptides",
+    "low_core_use",
+    "no_output_sdrf",
+    "occupancy_not_ingested",
+    "output_sdrf_failed",
+    "run_counts_missing",
+    "unplaced_ptm_sites"
+   ],
+   "summary": "PXD040722-lungsds is a DDA isobaric dataset (Mus musculus) with 12 runs, 16 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 91,582 PSMs and 7,612 protein groups; 50,299 peptidoforms pass 1% on its PEP q-value, and the repository holds 99,492 PTM sites for it. 6 open warnings about it are recorded. It is one part of deposit PXD040722, which was searched in parts (split by plex). The deposit's other parts are PXD040722-aorta, PXD040722-balbcfemale, PXD040722-brain, PXD040722-cb6f1male, PXD040722-heartfemale, PXD040722-heartwhole, PXD040722-kidneyfemale, PXD040722-liver, PXD040722-musclesds, PXD040722-musclewhole, PXD040722-skinsds and PXD040722-skinwhole.",
+   "page": "datasets/PXD040722-lungsds.html",
+   "json": "datasets/PXD040722-lungsds.json",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD040722-lungsds.html",
+   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD040722-lungsds.json"
+  },
+  {
+   "dataset_id": "PXD040722-musclesds",
+   "accession": "PXD040722",
+   "split_group": "musclesds",
+   "split_reason": "plex",
+   "siblings": [
+    "PXD040722-aorta",
+    "PXD040722-balbcfemale",
+    "PXD040722-brain",
+    "PXD040722-cb6f1male",
+    "PXD040722-heartfemale",
+    "PXD040722-heartwhole",
+    "PXD040722-kidneyfemale",
+    "PXD040722-liver",
+    "PXD040722-lungsds",
+    "PXD040722-musclewhole",
+    "PXD040722-skinsds",
+    "PXD040722-skinwhole"
+   ],
+   "title": "The mouse aging proteomic atlas",
+   "organisms": [
+    "NCBITaxon:10090"
+   ],
+   "organism_names": [
+    "Mus musculus"
+   ],
+   "acquisition": "DDA",
+   "quant_method": "isobaric",
+   "labelling": "TMT",
+   "enrichment": [
+    "none"
+   ],
+   "enrichment_mixed": false,
+   "n_runs": 12,
+   "n_samples": 16,
+   "n_psms_1pct": 56884,
+   "n_peptidoforms_1pct": 25799,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 3865,
+   "n_ptm_sites": 52265,
+   "sdrf_status": "trusted",
+   "findings_by_severity": {
+    "error": 0,
+    "warning": 6,
+    "info": 4
+   },
+   "finding_codes": [
+    "cysteine_poor",
+    "isobaric_channels_not_in_sdrf",
+    "isobaric_reference_channels",
+    "isobaric_rows_ambiguous_peptides",
+    "low_core_use",
+    "no_output_sdrf",
+    "occupancy_not_ingested",
+    "output_sdrf_failed",
+    "run_counts_missing",
+    "unplaced_ptm_sites"
+   ],
+   "summary": "PXD040722-musclesds is a DDA isobaric dataset (Mus musculus) with 12 runs, 16 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 56,884 PSMs and 3,865 protein groups; 25,799 peptidoforms pass 1% on its PEP q-value, and the repository holds 52,265 PTM sites for it. 6 open warnings about it are recorded. It is one part of deposit PXD040722, which was searched in parts (split by plex). The deposit's other parts are PXD040722-aorta, PXD040722-balbcfemale, PXD040722-brain, PXD040722-cb6f1male, PXD040722-heartfemale, PXD040722-heartwhole, PXD040722-kidneyfemale, PXD040722-liver, PXD040722-lungsds, PXD040722-musclewhole, PXD040722-skinsds and PXD040722-skinwhole.",
+   "page": "datasets/PXD040722-musclesds.html",
+   "json": "datasets/PXD040722-musclesds.json",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD040722-musclesds.html",
+   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD040722-musclesds.json"
+  },
+  {
+   "dataset_id": "PXD040722-musclewhole",
+   "accession": "PXD040722",
+   "split_group": "musclewhole",
+   "split_reason": "plex",
+   "siblings": [
+    "PXD040722-aorta",
+    "PXD040722-balbcfemale",
+    "PXD040722-brain",
+    "PXD040722-cb6f1male",
+    "PXD040722-heartfemale",
+    "PXD040722-heartwhole",
+    "PXD040722-kidneyfemale",
+    "PXD040722-liver",
+    "PXD040722-lungsds",
+    "PXD040722-musclesds",
+    "PXD040722-skinsds",
+    "PXD040722-skinwhole"
+   ],
+   "title": "The mouse aging proteomic atlas",
+   "organisms": [
+    "NCBITaxon:10090"
+   ],
+   "organism_names": [
+    "Mus musculus"
+   ],
+   "acquisition": "DDA",
+   "quant_method": "isobaric",
+   "labelling": "TMT",
+   "enrichment": [
+    "none"
+   ],
+   "enrichment_mixed": false,
+   "n_runs": 12,
+   "n_samples": 16,
+   "n_psms_1pct": 61785,
+   "n_peptidoforms_1pct": 29239,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 4058,
+   "n_ptm_sites": 59263,
+   "sdrf_status": "trusted",
+   "findings_by_severity": {
+    "error": 0,
+    "warning": 6,
+    "info": 4
+   },
+   "finding_codes": [
+    "cysteine_poor",
+    "isobaric_channels_not_in_sdrf",
+    "isobaric_reference_channels",
+    "isobaric_rows_ambiguous_peptides",
+    "low_core_use",
+    "no_output_sdrf",
+    "occupancy_not_ingested",
+    "output_sdrf_failed",
+    "run_counts_missing",
+    "unplaced_ptm_sites"
+   ],
+   "summary": "PXD040722-musclewhole is a DDA isobaric dataset (Mus musculus) with 12 runs, 16 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 61,785 PSMs and 4,058 protein groups; 29,239 peptidoforms pass 1% on its PEP q-value, and the repository holds 59,263 PTM sites for it. 6 open warnings about it are recorded. It is one part of deposit PXD040722, which was searched in parts (split by plex). The deposit's other parts are PXD040722-aorta, PXD040722-balbcfemale, PXD040722-brain, PXD040722-cb6f1male, PXD040722-heartfemale, PXD040722-heartwhole, PXD040722-kidneyfemale, PXD040722-liver, PXD040722-lungsds, PXD040722-musclesds, PXD040722-skinsds and PXD040722-skinwhole.",
+   "page": "datasets/PXD040722-musclewhole.html",
+   "json": "datasets/PXD040722-musclewhole.json",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD040722-musclewhole.html",
+   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD040722-musclewhole.json"
+  },
+  {
+   "dataset_id": "PXD040722-skinsds",
+   "accession": "PXD040722",
+   "split_group": "skinsds",
+   "split_reason": "plex",
+   "siblings": [
+    "PXD040722-aorta",
+    "PXD040722-balbcfemale",
+    "PXD040722-brain",
+    "PXD040722-cb6f1male",
+    "PXD040722-heartfemale",
+    "PXD040722-heartwhole",
+    "PXD040722-kidneyfemale",
+    "PXD040722-liver",
+    "PXD040722-lungsds",
+    "PXD040722-musclesds",
+    "PXD040722-musclewhole",
+    "PXD040722-skinwhole"
+   ],
+   "title": "The mouse aging proteomic atlas",
+   "organisms": [
+    "NCBITaxon:10090"
+   ],
+   "organism_names": [
+    "Mus musculus"
+   ],
+   "acquisition": "DDA",
+   "quant_method": "isobaric",
+   "labelling": "TMT",
+   "enrichment": [
+    "none"
+   ],
+   "enrichment_mixed": false,
+   "n_runs": 12,
+   "n_samples": 16,
+   "n_psms_1pct": 62873,
+   "n_peptidoforms_1pct": 34640,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 5504,
+   "n_ptm_sites": 70293,
+   "sdrf_status": "trusted",
+   "findings_by_severity": {
+    "error": 0,
+    "warning": 6,
+    "info": 4
+   },
+   "finding_codes": [
+    "cysteine_poor",
+    "isobaric_channels_not_in_sdrf",
+    "isobaric_reference_channels",
+    "isobaric_rows_ambiguous_peptides",
+    "low_core_use",
+    "no_output_sdrf",
+    "occupancy_not_ingested",
+    "output_sdrf_failed",
+    "run_counts_missing",
+    "unplaced_ptm_sites"
+   ],
+   "summary": "PXD040722-skinsds is a DDA isobaric dataset (Mus musculus) with 12 runs, 16 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 62,873 PSMs and 5,504 protein groups; 34,640 peptidoforms pass 1% on its PEP q-value, and the repository holds 70,293 PTM sites for it. 6 open warnings about it are recorded. It is one part of deposit PXD040722, which was searched in parts (split by plex). The deposit's other parts are PXD040722-aorta, PXD040722-balbcfemale, PXD040722-brain, PXD040722-cb6f1male, PXD040722-heartfemale, PXD040722-heartwhole, PXD040722-kidneyfemale, PXD040722-liver, PXD040722-lungsds, PXD040722-musclesds, PXD040722-musclewhole and PXD040722-skinwhole.",
+   "page": "datasets/PXD040722-skinsds.html",
+   "json": "datasets/PXD040722-skinsds.json",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD040722-skinsds.html",
+   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD040722-skinsds.json"
+  },
+  {
+   "dataset_id": "PXD040722-skinwhole",
+   "accession": "PXD040722",
+   "split_group": "skinwhole",
+   "split_reason": "plex",
+   "siblings": [
+    "PXD040722-aorta",
+    "PXD040722-balbcfemale",
+    "PXD040722-brain",
+    "PXD040722-cb6f1male",
+    "PXD040722-heartfemale",
+    "PXD040722-heartwhole",
+    "PXD040722-kidneyfemale",
+    "PXD040722-liver",
+    "PXD040722-lungsds",
+    "PXD040722-musclesds",
+    "PXD040722-musclewhole",
+    "PXD040722-skinsds"
+   ],
+   "title": "The mouse aging proteomic atlas",
+   "organisms": [
+    "NCBITaxon:10090"
+   ],
+   "organism_names": [
+    "Mus musculus"
+   ],
+   "acquisition": "DDA",
+   "quant_method": "isobaric",
+   "labelling": "TMT",
+   "enrichment": [
+    "none"
+   ],
+   "enrichment_mixed": false,
+   "n_runs": 12,
+   "n_samples": 16,
+   "n_psms_1pct": 140422,
+   "n_peptidoforms_1pct": 80165,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 8580,
+   "n_ptm_sites": 142271,
+   "sdrf_status": "trusted",
+   "findings_by_severity": {
+    "error": 0,
+    "warning": 6,
+    "info": 4
+   },
+   "finding_codes": [
+    "cysteine_poor",
+    "isobaric_channels_not_in_sdrf",
+    "isobaric_reference_channels",
+    "isobaric_rows_ambiguous_peptides",
+    "low_core_use",
+    "no_output_sdrf",
+    "occupancy_not_ingested",
+    "output_sdrf_failed",
+    "run_counts_missing",
+    "unplaced_ptm_sites"
+   ],
+   "summary": "PXD040722-skinwhole is a DDA isobaric dataset (Mus musculus) with 12 runs, 16 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 140,422 PSMs and 8,580 protein groups; 80,165 peptidoforms pass 1% on its PEP q-value, and the repository holds 142,271 PTM sites for it. 6 open warnings about it are recorded. It is one part of deposit PXD040722, which was searched in parts (split by plex). The deposit's other parts are PXD040722-aorta, PXD040722-balbcfemale, PXD040722-brain, PXD040722-cb6f1male, PXD040722-heartfemale, PXD040722-heartwhole, PXD040722-kidneyfemale, PXD040722-liver, PXD040722-lungsds, PXD040722-musclesds, PXD040722-musclewhole and PXD040722-skinsds.",
+   "page": "datasets/PXD040722-skinwhole.html",
+   "json": "datasets/PXD040722-skinwhole.json",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD040722-skinwhole.html",
+   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD040722-skinwhole.json"
+  },
+  {
    "dataset_id": "PXD041139",
    "accession": "PXD041139",
    "split_group": null,
@@ -9142,32 +10316,33 @@
     "none"
    ],
    "enrichment_mixed": false,
-   "n_runs": 78,
+   "n_runs": 80,
    "n_samples": 60,
-   "n_psms_1pct": 204959,
-   "n_peptidoforms_1pct": 32040,
-   "confidence_rule": "q_value_and_notch",
-   "n_protein_groups_1pct": 3958,
-   "n_ptm_sites": 81544,
-   "sdrf_status": "partial",
+   "n_psms_1pct": 273877,
+   "n_peptidoforms_1pct": 42324,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 4148,
+   "n_ptm_sites": 103764,
+   "sdrf_status": "trusted",
    "findings_by_severity": {
     "error": 0,
     "warning": 7,
-    "info": 3
+    "info": 4
    },
    "finding_codes": [
-    "count_mismatch",
     "isobaric_channels_not_in_sdrf",
     "isobaric_reference_channels",
+    "isobaric_rows_ambiguous_peptides",
     "low_core_use",
     "low_id_rate",
+    "no_output_sdrf",
     "occupancy_not_ingested",
+    "output_sdrf_failed",
     "run_counts_missing",
-    "sdrf_partial",
     "unplaced_ptm_sites",
     "unresolved_modifications"
    ],
-   "summary": "PXD056507 is a DDA isobaric dataset (Homo sapiens) with 78 runs, 60 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.14. At 1% FDR the search reports 204,959 PSMs and 3,958 protein groups; 32,040 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 81,544 PTM sites for it. 7 open warnings about it are recorded.",
+   "summary": "PXD056507 is a DDA isobaric dataset (Homo sapiens) with 80 runs, 60 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 273,877 PSMs and 4,148 protein groups; 42,324 peptidoforms pass 1% on its PEP q-value, and the repository holds 103,764 PTM sites for it. 7 open warnings about it are recorded.",
    "page": "datasets/PXD056507.html",
    "json": "datasets/PXD056507.json",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD056507.html",
@@ -11557,7 +12732,8 @@
    "accession": "PXD018212",
    "dataset_ids": [
     "PXD018212-achillesifm",
-    "PXD018212-tibialisfm"
+    "PXD018212-tibialisfm",
+    "PXD018212-tibialisifm"
    ],
    "split_reasons": [
     "tissue"
@@ -11579,7 +12755,8 @@
   {
    "accession": "PXD020539",
    "dataset_ids": [
-    "PXD020539-aav"
+    "PXD020539-aav",
+    "PXD020539-tg"
    ],
    "split_reasons": [
     "plex"
@@ -11612,6 +12789,20 @@
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD027526.html"
   },
   {
+   "accession": "PXD027540",
+   "dataset_ids": [
+    "PXD027540-lepphospho",
+    "PXD027540-leptotal",
+    "PXD027540-mepphospho",
+    "PXD027540-meptotal"
+   ],
+   "split_reasons": [
+    "enrichment"
+   ],
+   "page": "datasets/PXD027540.html",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD027540.html"
+  },
+  {
    "accession": "PXD032900",
    "dataset_ids": [
     "PXD032900-tmt"
@@ -11633,6 +12824,29 @@
    ],
    "page": "datasets/PXD039548.html",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD039548.html"
+  },
+  {
+   "accession": "PXD040722",
+   "dataset_ids": [
+    "PXD040722-aorta",
+    "PXD040722-balbcfemale",
+    "PXD040722-brain",
+    "PXD040722-cb6f1male",
+    "PXD040722-heartfemale",
+    "PXD040722-heartwhole",
+    "PXD040722-kidneyfemale",
+    "PXD040722-liver",
+    "PXD040722-lungsds",
+    "PXD040722-musclesds",
+    "PXD040722-musclewhole",
+    "PXD040722-skinsds",
+    "PXD040722-skinwhole"
+   ],
+   "split_reasons": [
+    "plex"
+   ],
+   "page": "datasets/PXD040722.html",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD040722.html"
   },
   {
    "accession": "PXD061756",

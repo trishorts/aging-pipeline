@@ -1,0 +1,357 @@
+{
+ "catalog": {
+  "catalog_id": "a6dc224143a43cd9",
+  "catalog_version": "18",
+  "schema_version": "0.0.18",
+  "builder_version": "1.1.0",
+  "built_utc": "2026-12-10T20:51:51+00:00",
+  "instance": "aging",
+  "base_url": "https://trishorts.github.io/aging-pipeline/"
+ },
+ "dataset": {
+  "dataset_id": "PXD020539-tg",
+  "accession": "PXD020539",
+  "split_group": "tg",
+  "bundle_id": "4567e20f41087642",
+  "title": "Contribution of the Unfolded Protein Response (UPR) transcription factor XBP1 to brain aging",
+  "organisms": [
+   "NCBITaxon:10090"
+  ],
+  "acquisition": "DDA",
+  "quant_method": "isobaric",
+  "quant_scale": "reporter_ms2",
+  "labelling": "TMT",
+  "enrichment": [
+   "none"
+  ],
+  "enrichment_mixed": false,
+  "instrument_vendor": "Thermo",
+  "search_engine": "MetaMorpheus",
+  "search_engine_version": "1.1.16",
+  "unique_peptides_scope": "protein_group",
+  "n_runs": 29,
+  "n_samples": 24,
+  "n_psms_1pct": 179795,
+  "n_peptidoforms_1pct": 18158,
+  "confidence_rule": "pep_q_value",
+  "n_protein_groups_1pct": 4106,
+  "n_psms_all": 226972,
+  "n_ptm_sites": 30576,
+  "n_quant_values": 933459,
+  "n_open_findings": 4,
+  "restrictions": [],
+  "split_reason": "plex",
+  "instruments": [
+   "Q Exactive HF"
+  ],
+  "search_database": "UP000000589_all_genecentric_2026_04_agingPTM-v10.xml",
+  "sdrf_status": "partial",
+  "pipeline_repo": "https://github.com/smith-chem-wisc/PXReprise",
+  "pipeline_commit": "ee781ab1a8b9e537b6d4a53f5f58eb4dd6ea2869",
+  "organism_names": [
+   "Mus musculus"
+  ],
+  "licence": "CC-BY-4.0",
+  "credit": "NCEMS Aging Proteome Working Group",
+  "pipeline_public_repo": null,
+  "pipeline_public_commit": null,
+  "findings": [
+   {
+    "code": "isobaric_rows_ambiguous_peptides",
+    "severity": "warning",
+    "message": "8 row(s) of PeptideQuantification.tsv name several features, joined by `|`, with 153 value(s). They are not stored: storing them under one would place them on a site the search never decided. E.g. `[Multiplex Label:TMT11 on X]AGLRLGAGVGLDPGSAGSLS[UniProt:Phosphoserine on S]PQDPM[Common Variable:Oxidation on M]ALGSSAR|[Multiplex Label:TMT11 on X]AGLRLGAGVGLDPGSAGS[UniProt:Phosphoserine on S]LSPQDPM[Common Variable:Oxidation on M]ALGSSAR`, `[Multiplex Label:TMT11 on X]ITS[Common Biological:HexNAc on S]TYEVIR|[Multiplex Label:TMT11 on X]IT[Common Biological:HexNAc on T]STYEVIR`, `[Multiplex Label:TMT11 on X]LAGILGQMM[Common Variable:Oxidation on M]EC[Common Fixed:Carbamidomethyl on C]VSLDK[Multiplex Label:TMT11 on K]|[Multiplex Label:TMT11 on X]LAGILGQM[Common Variable:Oxidation on M]MEC[Common Fixed:Carbamidomethyl on C]VSLDK[Multiplex Label:TMT11 on K]` and 5 more."
+   },
+   {
+    "code": "low_core_use",
+    "severity": "warning",
+    "message": "7.33 avg cores of 32 allowed (S5)"
+   },
+   {
+    "code": "sdrf_partial",
+    "severity": "warning",
+    "message": "The SDRF was used only for the runs it names that were searched: it names 7 file(s) the search did not use, whose rows were not used: 20190303_CPS-Hetz-Tg_AAV-aged-Run2-TMT11_100C11, 20190303_CPS-Hetz-Tg_AAV-aged-Run2-TMT11_70C8, 20190303_CPS-Hetz-Tg_AAV-aged-Run2-TMT11_80C9, 20190303_CPS-Hetz-Tg_AAV-aged-Run2-TMT11_90C10, 20190303_CPS-Hetz-Tg_AAV-aged-Run2-TMT11_90C10B12, 20190304_CPS-Hetz-Tg_AAV-aged-Run1-TMT11_100C11, 20190304_CPS-Hetz-Tg_AAV-aged-Run1-TMT11_90C10B12. sdrf_status is `partial`."
+   },
+   {
+    "code": "unplaced_ptm_sites",
+    "severity": "warning",
+    "message": "Some modifications on peptides shared between proteins were not written to ptm_sites for one or more of those proteins, because the peptide could not be located in that protein's sequence and the producer's residue spans cannot be paired with its accessions. Of the (PSM, protein) pairs affected: 3602 named a protein that does not contain the stored peptide -- typically a PSM ambiguous between peptide sequences (level 4 or 5), where this protein carries a different candidate than the first, which is the one stored. Sites on the other proteins of the same PSMs are written. Counts are in bundle.json under protein_databases."
+   },
+   {
+    "code": "isobaric_reference_channels",
+    "severity": "info",
+    "message": "29 channel(s) of the search's TmtDesign.txt are not study samples: `Sample Type` reference: `PXD020539-tg:20190303_CPS-Hetz-Tg_AAV-aged-Run2-TMT11_0C1:TMT126`, `PXD020539-tg:20190303_CPS-Hetz-Tg_AAV-aged-Run2-TMT11_10C2:TMT126`, `PXD020539-tg:20190303_CPS-Hetz-Tg_AAV-aged-Run2-TMT11_20C3:TMT126`, `PXD020539-tg:20190303_CPS-Hetz-Tg_AAV-aged-Run2-TMT11_30C4:TMT126`, `PXD020539-tg:20190303_CPS-Hetz-Tg_AAV-aged-Run2-TMT11_40C5:TMT126` and 24 more. Their values measure that reference, not a sample of the question. The design is copied in `sources/`, and each assay keeps its `Sample Type` (`assays.design_sample_type`)."
+   },
+   {
+    "code": "occupancy_not_ingested",
+    "severity": "info",
+    "message": "PTM site occupancy was not stored: this is a TMT dataset, and MetaMorpheus computes intensity occupancy for label-free searches only; its count occupancy is per file, repeated on every channel (QuantProject DEF-OCC-INT). `ptm_stoichiometry` has no rows here because of that, not because no site was modified."
+   },
+   {
+    "code": "run_counts_missing",
+    "severity": "info",
+    "message": "No per-run `metrics` row from results.txt for `psms_1pct` (29 of 29 runs), `peptides` (29 of 29 runs), `protein_groups` (29 of 29 runs). These counts were not written, which is not a count of zero. The search task sets `WriteIndividualFiles = false`, and MetaMorpheus writes results.txt's per-file PSM, peptide and protein-group lines only when it is true (before 1.1.14, MetaMorpheus #2955, its per-file precursor and MS2 lines too). PXReprise's QC payload counts each run's share of the whole search's 1% set instead, a different number (the FDR is the whole search's, not recomputed on each file), under names of its own (`source = 'qc_payload.json'`): `psms_1pct_whole_search` for 29 of the 29 runs, `peptides_1pct_whole_search` for 29 of the 29 runs, `protein_groups_1pct_whole_search` for 29 of the 29 runs."
+   }
+  ],
+  "modifications": [
+   {
+    "modification_name": "TMT11 on X",
+    "modification": "UNIMOD:737",
+    "n_sites": 19994
+   },
+   {
+    "modification_name": "TMT11 on K",
+    "modification": "UNIMOD:737",
+    "n_sites": 6694
+   },
+   {
+    "modification_name": "Carbamidomethyl on C",
+    "modification": "UNIMOD:4",
+    "n_sites": 2614
+   },
+   {
+    "modification_name": "Oxidation on M",
+    "modification": "UNIMOD:35",
+    "n_sites": 291
+   },
+   {
+    "modification_name": "N-acetylalanine on A",
+    "modification": "UNIMOD:1",
+    "n_sites": 175
+   },
+   {
+    "modification_name": "Acetylation on X",
+    "modification": "UNIMOD:1",
+    "n_sites": 117
+   },
+   {
+    "modification_name": "Phosphoserine on S",
+    "modification": "UNIMOD:21",
+    "n_sites": 64
+   },
+   {
+    "modification_name": "N-acetylserine on S",
+    "modification": "UNIMOD:1",
+    "n_sites": 60
+   },
+   {
+    "modification_name": "Phosphorylation on S",
+    "modification": "UNIMOD:21",
+    "n_sites": 23
+   },
+   {
+    "modification_name": "Phosphorylation on T",
+    "modification": "UNIMOD:21",
+    "n_sites": 22
+   },
+   {
+    "modification_name": "Methylation on R",
+    "modification": "UNIMOD:34",
+    "n_sites": 19
+   },
+   {
+    "modification_name": "Phosphothreonine on T",
+    "modification": "UNIMOD:21",
+    "n_sites": 18
+   },
+   {
+    "modification_name": "N-acetylmethionine on M",
+    "modification": "UNIMOD:1",
+    "n_sites": 17
+   },
+   {
+    "modification_name": "N-acetylthreonine on T",
+    "modification": "UNIMOD:1",
+    "n_sites": 17
+   },
+   {
+    "modification_name": "N6-acetyllysine on K",
+    "modification": "UNIMOD:1",
+    "n_sites": 13
+   },
+   {
+    "modification_name": "4-hydroxyproline on P",
+    "modification": "UNIMOD:35",
+    "n_sites": 12
+   },
+   {
+    "modification_name": "N-myristoyl glycine on G",
+    "modification": "UNIMOD:45",
+    "n_sites": 12
+   },
+   {
+    "modification_name": "N6-succinyllysine on K",
+    "modification": "UNIMOD:64",
+    "n_sites": 9
+   },
+   {
+    "modification_name": "Methylation on K",
+    "modification": "UNIMOD:34",
+    "n_sites": 8
+   },
+   {
+    "modification_name": "N6-methyllysine on K",
+    "modification": "UNIMOD:34",
+    "n_sites": 7
+   },
+   {
+    "modification_name": "N-acetylglycine on G",
+    "modification": "UNIMOD:1",
+    "n_sites": 5
+   },
+   {
+    "modification_name": "Deamidated asparagine on N",
+    "modification": "UNIMOD:7",
+    "n_sites": 4
+   },
+   {
+    "modification_name": "N-acetylvaline on V",
+    "modification": "UNIMOD:1",
+    "n_sites": 4
+   },
+   {
+    "modification_name": "Dimethylation on K",
+    "modification": "UNIMOD:36",
+    "n_sites": 3
+   },
+   {
+    "modification_name": "Dimethylation on R",
+    "modification": "UNIMOD:36",
+    "n_sites": 3
+   },
+   {
+    "modification_name": "N6,N6-dimethyllysine on K",
+    "modification": "UNIMOD:36",
+    "n_sites": 3
+   },
+   {
+    "modification_name": "Phosphotyrosine on Y",
+    "modification": "UNIMOD:21",
+    "n_sites": 3
+   },
+   {
+    "modification_name": "Succinylation on K",
+    "modification": "UNIMOD:64",
+    "n_sites": 3
+   },
+   {
+    "modification_name": "Acetylation on K",
+    "modification": "UNIMOD:1",
+    "n_sites": 2
+   },
+   {
+    "modification_name": "HexNAc on T",
+    "modification": "UNIMOD:43",
+    "n_sites": 2
+   },
+   {
+    "modification_name": "Leucine methyl ester on L",
+    "modification": "UNIMOD:34",
+    "n_sites": 2
+   },
+   {
+    "modification_name": "N-acetylcysteine on C",
+    "modification": "UNIMOD:1",
+    "n_sites": 2
+   },
+   {
+    "modification_name": "Omega-N-methylarginine on R",
+    "modification": "UNIMOD:34",
+    "n_sites": 2
+   },
+   {
+    "modification_name": "Phosphorylation on Y",
+    "modification": "UNIMOD:21",
+    "n_sites": 2
+   },
+   {
+    "modification_name": "3-hydroxyproline on P",
+    "modification": "UNIMOD:35",
+    "n_sites": 1
+   },
+   {
+    "modification_name": "Butyrylation on K",
+    "modification": "UNIMOD:1289",
+    "n_sites": 1
+   },
+   {
+    "modification_name": "Deamidated glutamine on Q",
+    "modification": "UNIMOD:7",
+    "n_sites": 1
+   },
+   {
+    "modification_name": "Glutarylation on K",
+    "modification": "UNIMOD:1848",
+    "n_sites": 1
+   },
+   {
+    "modification_name": "HexNAc on S",
+    "modification": "UNIMOD:43",
+    "n_sites": 1
+   },
+   {
+    "modification_name": "N-acetylaspartate on D",
+    "modification": "UNIMOD:1",
+    "n_sites": 1
+   },
+   {
+    "modification_name": "N-acetylglutamate on E",
+    "modification": "UNIMOD:1",
+    "n_sites": 1
+   },
+   {
+    "modification_name": "N5-methylglutamine on Q",
+    "modification": "UNIMOD:34",
+    "n_sites": 1
+   },
+   {
+    "modification_name": "S-farnesyl cysteine on C",
+    "modification": "UNIMOD:44",
+    "n_sites": 1
+   },
+   {
+    "modification_name": "S-nitrosocysteine on C",
+    "modification": "UNIMOD:275",
+    "n_sites": 1
+   }
+  ],
+  "metrics": {
+   "contamination_psm_share": {
+    "value": 0.0119,
+    "definition_id": "pxreprise:DEF-CONTAM-PSM"
+   }
+  },
+  "findings_by_severity": {
+   "error": 0,
+   "warning": 4,
+   "info": 3
+  },
+  "finding_codes": [
+   "isobaric_reference_channels",
+   "isobaric_rows_ambiguous_peptides",
+   "low_core_use",
+   "occupancy_not_ingested",
+   "run_counts_missing",
+   "sdrf_partial",
+   "unplaced_ptm_sites"
+  ],
+  "siblings": [
+   "PXD020539-aav"
+  ],
+  "bundle": {
+   "bundle_id": "4567e20f41087642",
+   "written_utc": "2026-12-09T22:22:26+00:00",
+   "ingester_version": "1.1.0",
+   "reconciliation_ok": false,
+   "reconciliation_failed": [
+    "psms_target_1pct"
+   ],
+   "reconciliation_explained": []
+  },
+  "summary": "PXD020539-tg is a DDA isobaric dataset (Mus musculus) with 29 runs, 24 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 179,795 PSMs and 4,106 protein groups; 18,158 peptidoforms pass 1% on its PEP q-value, and the repository holds 30,576 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD020539, which was searched in parts (split by plex). The deposit's other part is PXD020539-aav.",
+  "page": "datasets/PXD020539-tg.html",
+  "json": "datasets/PXD020539-tg.json",
+  "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD020539-tg.html",
+  "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD020539-tg.json"
+ },
+ "organisms_are": "`organisms` is the organism of the protein DATABASE the search used, not a statement about the samples. Sample annotation, where any exists, is in the catalog's `samples` and `sample_characteristics` tables."
+}

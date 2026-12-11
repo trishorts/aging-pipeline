@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "a6dc224143a43cd9",
+  "catalog_id": "3e4078d3ec495486",
   "catalog_version": "18",
   "schema_version": "0.0.18",
   "builder_version": "1.1.0",
-  "built_utc": "2026-12-10T20:51:51+00:00",
+  "built_utc": "2026-12-11T02:47:22+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -430,8 +430,11 @@
    "PXD040722-brain",
    "PXD040722-cb6f1male",
    "PXD040722-heartfemale",
+   "PXD040722-heartsds",
    "PXD040722-heartwhole",
    "PXD040722-kidneyfemale",
+   "PXD040722-kidneysds",
+   "PXD040722-kidneywhole",
    "PXD040722-liver",
    "PXD040722-lungsds",
    "PXD040722-musclesds",
@@ -449,7 +452,7 @@
    ],
    "reconciliation_explained": []
   },
-  "summary": "PXD040722-balbcfemale is a DDA isobaric dataset (Mus musculus) with 12 runs, 10 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 151,979 PSMs and 8,433 protein groups; 78,866 peptidoforms pass 1% on its PEP q-value, and the repository holds 129,656 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD040722, which was searched in parts (split by plex). The deposit's other parts are PXD040722-aorta, PXD040722-brain, PXD040722-cb6f1male, PXD040722-heartfemale, PXD040722-heartwhole, PXD040722-kidneyfemale, PXD040722-liver, PXD040722-lungsds, PXD040722-musclesds, PXD040722-musclewhole, PXD040722-skinsds and PXD040722-skinwhole.",
+  "summary": "PXD040722-balbcfemale is a DDA isobaric dataset (Mus musculus) with 12 runs, 10 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 151,979 PSMs and 8,433 protein groups; 78,866 peptidoforms pass 1% on its PEP q-value, and the repository holds 129,656 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD040722, which was searched in parts (split by plex). The deposit's other parts are PXD040722-aorta, PXD040722-brain, PXD040722-cb6f1male, PXD040722-heartfemale, PXD040722-heartsds, PXD040722-heartwhole, PXD040722-kidneyfemale, PXD040722-kidneysds, PXD040722-kidneywhole, PXD040722-liver, PXD040722-lungsds, PXD040722-musclesds, PXD040722-musclewhole, PXD040722-skinsds and PXD040722-skinwhole.",
   "page": "datasets/PXD040722-balbcfemale.html",
   "json": "datasets/PXD040722-balbcfemale.json",
   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD040722-balbcfemale.html",

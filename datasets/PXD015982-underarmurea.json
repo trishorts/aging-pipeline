@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "a6dc224143a43cd9",
+  "catalog_id": "3e4078d3ec495486",
   "catalog_version": "18",
   "schema_version": "0.0.18",
   "builder_version": "1.1.0",
-  "built_utc": "2026-12-10T20:51:51+00:00",
+  "built_utc": "2026-12-11T02:47:22+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -490,8 +490,10 @@
   ],
   "siblings": [
    "PXD015982-forearmchaps",
+   "PXD015982-forearmurea",
    "PXD015982-hipchaps",
-   "PXD015982-hipurea"
+   "PXD015982-hipurea",
+   "PXD015982-underarmchaps"
   ],
   "bundle": {
    "bundle_id": "39c0287cc9b6c322",
@@ -503,7 +505,7 @@
    ],
    "reconciliation_explained": []
   },
-  "summary": "PXD015982-underarmurea is a DDA label-free dataset (Homo sapiens) with 6 runs, 6 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 95,189 PSMs and 1,446 protein groups; 13,979 peptidoforms pass 1% on its PEP q-value, and the repository holds 6,812 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD015982, which was searched in parts (split by tissue). The deposit's other parts are PXD015982-forearmchaps, PXD015982-hipchaps and PXD015982-hipurea.",
+  "summary": "PXD015982-underarmurea is a DDA label-free dataset (Homo sapiens) with 6 runs, 6 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 95,189 PSMs and 1,446 protein groups; 13,979 peptidoforms pass 1% on its PEP q-value, and the repository holds 6,812 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD015982, which was searched in parts (split by tissue). The deposit's other parts are PXD015982-forearmchaps, PXD015982-forearmurea, PXD015982-hipchaps, PXD015982-hipurea and PXD015982-underarmchaps.",
   "page": "datasets/PXD015982-underarmurea.html",
   "json": "datasets/PXD015982-underarmurea.json",
   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD015982-underarmurea.html",

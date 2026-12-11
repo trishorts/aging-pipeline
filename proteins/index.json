@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "3e4078d3ec495486",
+  "catalog_id": "50d4f44ed769b65e",
   "catalog_version": "18",
   "schema_version": "0.0.18",
   "builder_version": "1.1.0",
-  "built_utc": "2026-12-11T02:47:22+00:00",
+  "built_utc": "2026-12-11T08:50:15+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -60,7 +60,7 @@
   },
   "A0A075B5U": {
    "file": "proteins/A0A075B5U.json",
-   "n": 3
+   "n": 4
   },
   "A0A075B5V": {
    "file": "proteins/A0A075B5V.json",
@@ -92,7 +92,7 @@
   },
   "A0A08": {
    "file": "proteins/A0A08.json",
-   "n": 105
+   "n": 109
   },
   "A0A09": {
    "file": "proteins/A0A09.json",
@@ -106,9 +106,13 @@
    "file": "proteins/A0A0A6.json",
    "n": 68
   },
-  "A0A0B": {
-   "file": "proteins/A0A0B.json",
-   "n": 61
+  "A0A0B4J1": {
+   "file": "proteins/A0A0B4J1.json",
+   "n": 52
+  },
+  "A0A0B4J2": {
+   "file": "proteins/A0A0B4J2.json",
+   "n": 10
   },
   "A0A0C": {
    "file": "proteins/A0A0C.json",
@@ -292,7 +296,7 @@
   },
   "A0A140T8P": {
    "file": "proteins/A0A140T8P.json",
-   "n": 9
+   "n": 10
   },
   "A0A140T8Q": {
    "file": "proteins/A0A140T8Q.json",
@@ -336,11 +340,11 @@
   },
   "A0A1W": {
    "file": "proteins/A0A1W.json",
-   "n": 64
+   "n": 70
   },
   "A0A1Y": {
    "file": "proteins/A0A1Y.json",
-   "n": 23
+   "n": 24
   },
   "A0A2": {
    "file": "proteins/A0A2.json",
@@ -696,11 +700,11 @@
   },
   "A0AA": {
    "file": "proteins/A0AA.json",
-   "n": 76
+   "n": 77
   },
   "A0AB5": {
    "file": "proteins/A0AB5.json",
-   "n": 10
+   "n": 11
   },
   "A0ABA": {
    "file": "proteins/A0ABA.json",
@@ -980,7 +984,7 @@
   },
   "A0ACP0F": {
    "file": "proteins/A0ACP0F.json",
-   "n": 27
+   "n": 28
   },
   "A0ACP0G": {
    "file": "proteins/A0ACP0G.json",
@@ -996,7 +1000,7 @@
   },
   "A0ACP0J": {
    "file": "proteins/A0ACP0J.json",
-   "n": 41
+   "n": 42
   },
   "A0ACP0K": {
    "file": "proteins/A0ACP0K.json",
@@ -1012,7 +1016,7 @@
   },
   "A0ACP0N": {
    "file": "proteins/A0ACP0N.json",
-   "n": 59
+   "n": 60
   },
   "A0ACP0P": {
    "file": "proteins/A0ACP0P.json",
@@ -1032,7 +1036,7 @@
   },
   "A0J": {
    "file": "proteins/A0J.json",
-   "n": 24
+   "n": 25
   },
   "A0M": {
    "file": "proteins/A0M.json",
@@ -1048,7 +1052,7 @@
   },
   "A1": {
    "file": "proteins/A1.json",
-   "n": 68
+   "n": 69
   },
   "A2A2": {
    "file": "proteins/A2A2.json",
@@ -1104,7 +1108,7 @@
   },
   "A2AF": {
    "file": "proteins/A2AF.json",
-   "n": 10
+   "n": 11
   },
   "A2AG": {
    "file": "proteins/A2AG.json",
@@ -1276,7 +1280,7 @@
   },
   "A6NI": {
    "file": "proteins/A6NI.json",
-   "n": 17
+   "n": 18
   },
   "A6NJ": {
    "file": "proteins/A6NJ.json",
@@ -1518,9 +1522,29 @@
    "file": "proteins/B9.json",
    "n": 18
   },
-  "C0HK": {
-   "file": "proteins/C0HK.json",
-   "n": 20
+  "C0HK7": {
+   "file": "proteins/C0HK7.json",
+   "n": 1
+  },
+  "C0HK8": {
+   "file": "proteins/C0HK8.json",
+   "n": 1
+  },
+  "C0HKC": {
+   "file": "proteins/C0HKC.json",
+   "n": 2
+  },
+  "C0HKD": {
+   "file": "proteins/C0HKD.json",
+   "n": 5
+  },
+  "C0HKE": {
+   "file": "proteins/C0HKE.json",
+   "n": 9
+  },
+  "C0HKG": {
+   "file": "proteins/C0HKG.json",
+   "n": 2
   },
   "C0HL": {
    "file": "proteins/C0HL.json",
@@ -1552,7 +1576,7 @@
   },
   "C9": {
    "file": "proteins/C9.json",
-   "n": 26
+   "n": 27
   },
   "D0": {
    "file": "proteins/D0.json",
@@ -1616,7 +1640,7 @@
   },
   "D3Z5": {
    "file": "proteins/D3Z5.json",
-   "n": 12
+   "n": 13
   },
   "D3Z6": {
    "file": "proteins/D3Z6.json",
@@ -1900,7 +1924,7 @@
   },
   "E9Q2": {
    "file": "proteins/E9Q2.json",
-   "n": 25
+   "n": 26
   },
   "E9Q3": {
    "file": "proteins/E9Q3.json",
@@ -2084,7 +2108,7 @@
   },
   "F6V": {
    "file": "proteins/F6V.json",
-   "n": 50
+   "n": 51
   },
   "F6W": {
    "file": "proteins/F6W.json",
@@ -2092,11 +2116,11 @@
   },
   "F6X": {
    "file": "proteins/F6X.json",
-   "n": 43
+   "n": 44
   },
   "F6Y": {
    "file": "proteins/F6Y.json",
-   "n": 58
+   "n": 59
   },
   "F6Z": {
    "file": "proteins/F6Z.json",
@@ -2248,7 +2272,7 @@
   },
   "G3U": {
    "file": "proteins/G3U.json",
-   "n": 51
+   "n": 52
   },
   "G3V6": {
    "file": "proteins/G3V6.json",
@@ -2282,9 +2306,93 @@
    "file": "proteins/G4.json",
    "n": 1
   },
-  "G5E8": {
-   "file": "proteins/G5E8.json",
-   "n": 34
+  "G5E82": {
+   "file": "proteins/G5E82.json",
+   "n": 1
+  },
+  "G5E84": {
+   "file": "proteins/G5E84.json",
+   "n": 1
+  },
+  "G5E86": {
+   "file": "proteins/G5E86.json",
+   "n": 2
+  },
+  "G5E87": {
+   "file": "proteins/G5E87.json",
+   "n": 2
+  },
+  "G5E89": {
+   "file": "proteins/G5E89.json",
+   "n": 3
+  },
+  "G5E8A": {
+   "file": "proteins/G5E8A.json",
+   "n": 1
+  },
+  "G5E8B": {
+   "file": "proteins/G5E8B.json",
+   "n": 1
+  },
+  "G5E8C": {
+   "file": "proteins/G5E8C.json",
+   "n": 1
+  },
+  "G5E8F": {
+   "file": "proteins/G5E8F.json",
+   "n": 1
+  },
+  "G5E8G": {
+   "file": "proteins/G5E8G.json",
+   "n": 2
+  },
+  "G5E8H": {
+   "file": "proteins/G5E8H.json",
+   "n": 2
+  },
+  "G5E8I": {
+   "file": "proteins/G5E8I.json",
+   "n": 1
+  },
+  "G5E8J": {
+   "file": "proteins/G5E8J.json",
+   "n": 2
+  },
+  "G5E8K": {
+   "file": "proteins/G5E8K.json",
+   "n": 3
+  },
+  "G5E8L": {
+   "file": "proteins/G5E8L.json",
+   "n": 2
+  },
+  "G5E8P": {
+   "file": "proteins/G5E8P.json",
+   "n": 2
+  },
+  "G5E8Q": {
+   "file": "proteins/G5E8Q.json",
+   "n": 1
+  },
+  "G5E8S": {
+   "file": "proteins/G5E8S.json",
+   "n": 1
+  },
+  "G5E8V": {
+   "file": "proteins/G5E8V.json",
+   "n": 1
+  },
+  "G5E8X": {
+   "file": "proteins/G5E8X.json",
+   "n": 1
+  },
+  "G5E8Y": {
+   "file": "proteins/G5E8Y.json",
+   "n": 1
+  },
+  "G5E8Z": {
+   "file": "proteins/G5E8Z.json",
+   "n": 3
   },
   "G5E9": {
    "file": "proteins/G5E9.json",
@@ -2308,7 +2416,7 @@
   },
   "H7": {
    "file": "proteins/H7.json",
-   "n": 4
+   "n": 5
   },
   "I1": {
    "file": "proteins/I1.json",
@@ -2328,7 +2436,7 @@
   },
   "J3": {
    "file": "proteins/J3.json",
-   "n": 94
+   "n": 97
   },
   "J7": {
    "file": "proteins/J7.json",
@@ -2340,7 +2448,7 @@
   },
   "K7": {
    "file": "proteins/K7.json",
-   "n": 67
+   "n": 68
   },
   "K9": {
    "file": "proteins/K9.json",
@@ -2352,7 +2460,7 @@
   },
   "L7": {
    "file": "proteins/L7.json",
-   "n": 91
+   "n": 93
   },
   "M0Q": {
    "file": "proteins/M0Q.json",
@@ -2496,7 +2604,7 @@
   },
   "O0857": {
    "file": "proteins/O0857.json",
-   "n": 4
+   "n": 5
   },
   "O0858": {
    "file": "proteins/O0858.json",
@@ -2590,9 +2698,41 @@
    "file": "proteins/O088.json",
    "n": 29
   },
-  "O089": {
-   "file": "proteins/O089.json",
-   "n": 26
+  "O0890": {
+   "file": "proteins/O0890.json",
+   "n": 3
+  },
+  "O0891": {
+   "file": "proteins/O0891.json",
+   "n": 6
+  },
+  "O0893": {
+   "file": "proteins/O0893.json",
+   "n": 1
+  },
+  "O0894": {
+   "file": "proteins/O0894.json",
+   "n": 1
+  },
+  "O0895": {
+   "file": "proteins/O0895.json",
+   "n": 2
+  },
+  "O0896": {
+   "file": "proteins/O0896.json",
+   "n": 5
+  },
+  "O0897": {
+   "file": "proteins/O0897.json",
+   "n": 2
+  },
+  "O0898": {
+   "file": "proteins/O0898.json",
+   "n": 3
+  },
+  "O0899": {
+   "file": "proteins/O0899.json",
+   "n": 3
   },
   "O090": {
    "file": "proteins/O090.json",
@@ -3104,7 +3244,7 @@
   },
   "O602": {
    "file": "proteins/O602.json",
-   "n": 41
+   "n": 42
   },
   "O603": {
    "file": "proteins/O603.json",
@@ -3218,9 +3358,45 @@
    "file": "proteins/O7049.json",
    "n": 7
   },
-  "O705": {
-   "file": "proteins/O705.json",
-   "n": 37
+  "O7050": {
+   "file": "proteins/O7050.json",
+   "n": 2
+  },
+  "O7051": {
+   "file": "proteins/O7051.json",
+   "n": 3
+  },
+  "O7052": {
+   "file": "proteins/O7052.json",
+   "n": 1
+  },
+  "O7053": {
+   "file": "proteins/O7053.json",
+   "n": 3
+  },
+  "O7054": {
+   "file": "proteins/O7054.json",
+   "n": 2
+  },
+  "O7055": {
+   "file": "proteins/O7055.json",
+   "n": 6
+  },
+  "O7056": {
+   "file": "proteins/O7056.json",
+   "n": 3
+  },
+  "O7057": {
+   "file": "proteins/O7057.json",
+   "n": 7
+  },
+  "O7058": {
+   "file": "proteins/O7058.json",
+   "n": 5
+  },
+  "O7059": {
+   "file": "proteins/O7059.json",
+   "n": 5
   },
   "O706": {
    "file": "proteins/O706.json",
@@ -3700,7 +3876,7 @@
   },
   "P012": {
    "file": "proteins/P012.json",
-   "n": 14
+   "n": 16
   },
   "P013": {
    "file": "proteins/P013.json",
@@ -3708,7 +3884,7 @@
   },
   "P015": {
    "file": "proteins/P015.json",
-   "n": 19
+   "n": 20
   },
   "P0160": {
    "file": "proteins/P0160.json",
@@ -3900,7 +4076,7 @@
   },
   "P028": {
    "file": "proteins/P028.json",
-   "n": 10
+   "n": 11
   },
   "P033": {
    "file": "proteins/P033.json",
@@ -3910,9 +4086,45 @@
    "file": "proteins/P038.json",
    "n": 7
   },
-  "P039": {
-   "file": "proteins/P039.json",
-   "n": 28
+  "P0390": {
+   "file": "proteins/P0390.json",
+   "n": 2
+  },
+  "P0391": {
+   "file": "proteins/P0391.json",
+   "n": 2
+  },
+  "P0392": {
+   "file": "proteins/P0392.json",
+   "n": 4
+  },
+  "P0393": {
+   "file": "proteins/P0393.json",
+   "n": 1
+  },
+  "P0394": {
+   "file": "proteins/P0394.json",
+   "n": 1
+  },
+  "P0395": {
+   "file": "proteins/P0395.json",
+   "n": 6
+  },
+  "P0396": {
+   "file": "proteins/P0396.json",
+   "n": 1
+  },
+  "P0397": {
+   "file": "proteins/P0397.json",
+   "n": 5
+  },
+  "P0398": {
+   "file": "proteins/P0398.json",
+   "n": 3
+  },
+  "P0399": {
+   "file": "proteins/P0399.json",
+   "n": 3
   },
   "P040": {
    "file": "proteins/P040.json",
@@ -3920,7 +4132,7 @@
   },
   "P041": {
    "file": "proteins/P041.json",
-   "n": 23
+   "n": 24
   },
   "P042": {
    "file": "proteins/P042.json",
@@ -4048,7 +4260,7 @@
   },
   "P068": {
    "file": "proteins/P068.json",
-   "n": 17
+   "n": 18
   },
   "P069": {
    "file": "proteins/P069.json",
@@ -4064,7 +4276,7 @@
   },
   "P072": {
    "file": "proteins/P072.json",
-   "n": 7
+   "n": 8
   },
   "P073": {
    "file": "proteins/P073.json",
@@ -4276,7 +4488,7 @@
   },
   "P0DK": {
    "file": "proteins/P0DK.json",
-   "n": 4
+   "n": 5
   },
   "P0DL": {
    "file": "proteins/P0DL.json",
@@ -4294,9 +4506,77 @@
    "file": "proteins/P0DO.json",
    "n": 5
   },
-  "P0DP": {
-   "file": "proteins/P0DP.json",
-   "n": 44
+  "P0DP0": {
+   "file": "proteins/P0DP0.json",
+   "n": 8
+  },
+  "P0DP2": {
+   "file": "proteins/P0DP2.json",
+   "n": 7
+  },
+  "P0DP3": {
+   "file": "proteins/P0DP3.json",
+   "n": 2
+  },
+  "P0DP4": {
+   "file": "proteins/P0DP4.json",
+   "n": 1
+  },
+  "P0DP5": {
+   "file": "proteins/P0DP5.json",
+   "n": 2
+  },
+  "P0DP6": {
+   "file": "proteins/P0DP6.json",
+   "n": 1
+  },
+  "P0DP7": {
+   "file": "proteins/P0DP7.json",
+   "n": 1
+  },
+  "P0DP9": {
+   "file": "proteins/P0DP9.json",
+   "n": 1
+  },
+  "P0DPA": {
+   "file": "proteins/P0DPA.json",
+   "n": 1
+  },
+  "P0DPB": {
+   "file": "proteins/P0DPB.json",
+   "n": 3
+  },
+  "P0DPD": {
+   "file": "proteins/P0DPD.json",
+   "n": 5
+  },
+  "P0DPE": {
+   "file": "proteins/P0DPE.json",
+   "n": 2
+  },
+  "P0DPF": {
+   "file": "proteins/P0DPF.json",
+   "n": 2
+  },
+  "P0DPH": {
+   "file": "proteins/P0DPH.json",
+   "n": 2
+  },
+  "P0DPI": {
+   "file": "proteins/P0DPI.json",
+   "n": 2
+  },
+  "P0DPK": {
+   "file": "proteins/P0DPK.json",
+   "n": 2
+  },
+  "P0DPP": {
+   "file": "proteins/P0DPP.json",
+   "n": 1
+  },
+  "P0DPQ": {
+   "file": "proteins/P0DPQ.json",
+   "n": 1
   },
   "P0DQ": {
    "file": "proteins/P0DQ.json",
@@ -4572,7 +4852,7 @@
   },
   "P147": {
    "file": "proteins/P147.json",
-   "n": 8
+   "n": 9
   },
   "P148": {
    "file": "proteins/P148.json",
@@ -4640,7 +4920,7 @@
   },
   "P164": {
    "file": "proteins/P164.json",
-   "n": 18
+   "n": 19
   },
   "P165": {
    "file": "proteins/P165.json",
@@ -4968,7 +5248,7 @@
   },
   "P248": {
    "file": "proteins/P248.json",
-   "n": 9
+   "n": 10
   },
   "P249": {
    "file": "proteins/P249.json",
@@ -5040,7 +5320,7 @@
   },
   "P267": {
    "file": "proteins/P267.json",
-   "n": 3
+   "n": 4
   },
   "P268": {
    "file": "proteins/P268.json",
@@ -5208,7 +5488,7 @@
   },
   "P305": {
    "file": "proteins/P305.json",
-   "n": 21
+   "n": 22
   },
   "P306": {
    "file": "proteins/P306.json",
@@ -5856,7 +6136,7 @@
   },
   "P480": {
    "file": "proteins/P480.json",
-   "n": 23
+   "n": 24
   },
   "P481": {
    "file": "proteins/P481.json",
@@ -5882,13 +6162,41 @@
    "file": "proteins/P486.json",
    "n": 14
   },
-  "P487": {
-   "file": "proteins/P487.json",
-   "n": 31
+  "P4872": {
+   "file": "proteins/P4872.json",
+   "n": 6
+  },
+  "P4873": {
+   "file": "proteins/P4873.json",
+   "n": 4
+  },
+  "P4874": {
+   "file": "proteins/P4874.json",
+   "n": 4
+  },
+  "P4875": {
+   "file": "proteins/P4875.json",
+   "n": 5
+  },
+  "P4876": {
+   "file": "proteins/P4876.json",
+   "n": 5
+  },
+  "P4877": {
+   "file": "proteins/P4877.json",
+   "n": 4
+  },
+  "P4878": {
+   "file": "proteins/P4878.json",
+   "n": 2
+  },
+  "P4879": {
+   "file": "proteins/P4879.json",
+   "n": 1
   },
   "P489": {
    "file": "proteins/P489.json",
-   "n": 13
+   "n": 14
   },
   "P490": {
    "file": "proteins/P490.json",
@@ -5944,7 +6252,7 @@
   },
   "P4976": {
    "file": "proteins/P4976.json",
-   "n": 8
+   "n": 9
   },
   "P4977": {
    "file": "proteins/P4977.json",
@@ -5986,9 +6294,37 @@
    "file": "proteins/P504.json",
    "n": 27
   },
-  "P505": {
-   "file": "proteins/P505.json",
-   "n": 24
+  "P5050": {
+   "file": "proteins/P5050.json",
+   "n": 2
+  },
+  "P5051": {
+   "file": "proteins/P5051.json",
+   "n": 2
+  },
+  "P5053": {
+   "file": "proteins/P5053.json",
+   "n": 2
+  },
+  "P5054": {
+   "file": "proteins/P5054.json",
+   "n": 7
+  },
+  "P5055": {
+   "file": "proteins/P5055.json",
+   "n": 2
+  },
+  "P5057": {
+   "file": "proteins/P5057.json",
+   "n": 4
+  },
+  "P5058": {
+   "file": "proteins/P5058.json",
+   "n": 3
+  },
+  "P5059": {
+   "file": "proteins/P5059.json",
+   "n": 2
   },
   "P506": {
    "file": "proteins/P506.json",
@@ -6424,7 +6760,7 @@
   },
   "P580": {
    "file": "proteins/P580.json",
-   "n": 13
+   "n": 14
   },
   "P581": {
    "file": "proteins/P581.json",
@@ -6496,7 +6832,7 @@
   },
   "P598": {
    "file": "proteins/P598.json",
-   "n": 6
+   "n": 7
   },
   "P599": {
    "file": "proteins/P599.json",
@@ -6986,9 +7322,29 @@
    "file": "proteins/P69.json",
    "n": 14
   },
-  "P701": {
-   "file": "proteins/P701.json",
-   "n": 27
+  "P7012": {
+   "file": "proteins/P7012.json",
+   "n": 5
+  },
+  "P7015": {
+   "file": "proteins/P7015.json",
+   "n": 1
+  },
+  "P7016": {
+   "file": "proteins/P7016.json",
+   "n": 4
+  },
+  "P7017": {
+   "file": "proteins/P7017.json",
+   "n": 5
+  },
+  "P7018": {
+   "file": "proteins/P7018.json",
+   "n": 6
+  },
+  "P7019": {
+   "file": "proteins/P7019.json",
+   "n": 6
   },
   "P7020": {
    "file": "proteins/P7020.json",
@@ -7200,7 +7556,7 @@
   },
   "P81": {
    "file": "proteins/P81.json",
-   "n": 26
+   "n": 27
   },
   "P82": {
    "file": "proteins/P82.json",
@@ -7304,7 +7660,7 @@
   },
   "P86": {
    "file": "proteins/P86.json",
-   "n": 20
+   "n": 22
   },
   "P972": {
    "file": "proteins/P972.json",
@@ -8616,7 +8972,7 @@
   },
   "Q3U6": {
    "file": "proteins/Q3U6.json",
-   "n": 4
+   "n": 5
   },
   "Q3U7": {
    "file": "proteins/Q3U7.json",
@@ -9090,9 +9446,57 @@
    "file": "proteins/Q53U.json",
    "n": 1
   },
-  "Q56": {
-   "file": "proteins/Q56.json",
-   "n": 81
+  "Q561": {
+   "file": "proteins/Q561.json",
+   "n": 9
+  },
+  "Q562": {
+   "file": "proteins/Q562.json",
+   "n": 13
+  },
+  "Q566": {
+   "file": "proteins/Q566.json",
+   "n": 10
+  },
+  "Q567": {
+   "file": "proteins/Q567.json",
+   "n": 2
+  },
+  "Q568": {
+   "file": "proteins/Q568.json",
+   "n": 11
+  },
+  "Q569": {
+   "file": "proteins/Q569.json",
+   "n": 18
+  },
+  "Q56A": {
+   "file": "proteins/Q56A.json",
+   "n": 10
+  },
+  "Q56B": {
+   "file": "proteins/Q56B.json",
+   "n": 1
+  },
+  "Q56N": {
+   "file": "proteins/Q56N.json",
+   "n": 1
+  },
+  "Q56P": {
+   "file": "proteins/Q56P.json",
+   "n": 2
+  },
+  "Q56R": {
+   "file": "proteins/Q56R.json",
+   "n": 1
+  },
+  "Q56U": {
+   "file": "proteins/Q56U.json",
+   "n": 2
+  },
+  "Q56V": {
+   "file": "proteins/Q56V.json",
+   "n": 1
   },
   "Q57": {
    "file": "proteins/Q57.json",
@@ -9280,7 +9684,7 @@
   },
   "Q5SS": {
    "file": "proteins/Q5SS.json",
-   "n": 19
+   "n": 20
   },
   "Q5ST": {
    "file": "proteins/Q5ST.json",
@@ -9316,7 +9720,7 @@
   },
   "Q5T1": {
    "file": "proteins/Q5T1.json",
-   "n": 12
+   "n": 13
   },
   "Q5T2": {
    "file": "proteins/Q5T2.json",
@@ -10056,7 +10460,7 @@
   },
   "Q6157": {
    "file": "proteins/Q6157.json",
-   "n": 4
+   "n": 5
   },
   "Q6158": {
    "file": "proteins/Q6158.json",
@@ -10406,9 +10810,69 @@
    "file": "proteins/Q640.json",
    "n": 23
   },
-  "Q641": {
-   "file": "proteins/Q641.json",
-   "n": 43
+  "Q6410": {
+   "file": "proteins/Q6410.json",
+   "n": 2
+  },
+  "Q6411": {
+   "file": "proteins/Q6411.json",
+   "n": 2
+  },
+  "Q6412": {
+   "file": "proteins/Q6412.json",
+   "n": 3
+  },
+  "Q6413": {
+   "file": "proteins/Q6413.json",
+   "n": 2
+  },
+  "Q6414": {
+   "file": "proteins/Q6414.json",
+   "n": 1
+  },
+  "Q6415": {
+   "file": "proteins/Q6415.json",
+   "n": 2
+  },
+  "Q6416": {
+   "file": "proteins/Q6416.json",
+   "n": 1
+  },
+  "Q6417": {
+   "file": "proteins/Q6417.json",
+   "n": 1
+  },
+  "Q6419": {
+   "file": "proteins/Q6419.json",
+   "n": 2
+  },
+  "Q641K": {
+   "file": "proteins/Q641K.json",
+   "n": 2
+  },
+  "Q641P": {
+   "file": "proteins/Q641P.json",
+   "n": 1
+  },
+  "Q641Q": {
+   "file": "proteins/Q641Q.json",
+   "n": 2
+  },
+  "Q641W": {
+   "file": "proteins/Q641W.json",
+   "n": 3
+  },
+  "Q641X": {
+   "file": "proteins/Q641X.json",
+   "n": 4
+  },
+  "Q641Y": {
+   "file": "proteins/Q641Y.json",
+   "n": 7
+  },
+  "Q641Z": {
+   "file": "proteins/Q641Z.json",
+   "n": 8
   },
   "Q642": {
    "file": "proteins/Q642.json",
@@ -10854,9 +11318,49 @@
    "file": "proteins/Q69ZZ.json",
    "n": 1
   },
-  "Q6A0": {
-   "file": "proteins/Q6A0.json",
-   "n": 19
+  "Q6A00": {
+   "file": "proteins/Q6A00.json",
+   "n": 2
+  },
+  "Q6A02": {
+   "file": "proteins/Q6A02.json",
+   "n": 3
+  },
+  "Q6A03": {
+   "file": "proteins/Q6A03.json",
+   "n": 2
+  },
+  "Q6A04": {
+   "file": "proteins/Q6A04.json",
+   "n": 1
+  },
+  "Q6A05": {
+   "file": "proteins/Q6A05.json",
+   "n": 2
+  },
+  "Q6A06": {
+   "file": "proteins/Q6A06.json",
+   "n": 2
+  },
+  "Q6A07": {
+   "file": "proteins/Q6A07.json",
+   "n": 2
+  },
+  "Q6A08": {
+   "file": "proteins/Q6A08.json",
+   "n": 1
+  },
+  "Q6A09": {
+   "file": "proteins/Q6A09.json",
+   "n": 1
+  },
+  "Q6A0A": {
+   "file": "proteins/Q6A0A.json",
+   "n": 2
+  },
+  "Q6A0D": {
+   "file": "proteins/Q6A0D.json",
+   "n": 1
   },
   "Q6A1": {
    "file": "proteins/Q6A1.json",
@@ -10872,7 +11376,7 @@
   },
   "Q6AI": {
    "file": "proteins/Q6AI.json",
-   "n": 3
+   "n": 4
   },
   "Q6AW": {
    "file": "proteins/Q6AW.json",
@@ -11570,9 +12074,73 @@
    "file": "proteins/Q6PF.json",
    "n": 25
   },
-  "Q6PG": {
-   "file": "proteins/Q6PG.json",
-   "n": 28
+  "Q6PG0": {
+   "file": "proteins/Q6PG0.json",
+   "n": 1
+  },
+  "Q6PG1": {
+   "file": "proteins/Q6PG1.json",
+   "n": 1
+  },
+  "Q6PG3": {
+   "file": "proteins/Q6PG3.json",
+   "n": 1
+  },
+  "Q6PG9": {
+   "file": "proteins/Q6PG9.json",
+   "n": 1
+  },
+  "Q6PGA": {
+   "file": "proteins/Q6PGA.json",
+   "n": 1
+  },
+  "Q6PGB": {
+   "file": "proteins/Q6PGB.json",
+   "n": 2
+  },
+  "Q6PGC": {
+   "file": "proteins/Q6PGC.json",
+   "n": 2
+  },
+  "Q6PGD": {
+   "file": "proteins/Q6PGD.json",
+   "n": 1
+  },
+  "Q6PGE": {
+   "file": "proteins/Q6PGE.json",
+   "n": 2
+  },
+  "Q6PGF": {
+   "file": "proteins/Q6PGF.json",
+   "n": 3
+  },
+  "Q6PGG": {
+   "file": "proteins/Q6PGG.json",
+   "n": 2
+  },
+  "Q6PGH": {
+   "file": "proteins/Q6PGH.json",
+   "n": 4
+  },
+  "Q6PGK": {
+   "file": "proteins/Q6PGK.json",
+   "n": 1
+  },
+  "Q6PGL": {
+   "file": "proteins/Q6PGL.json",
+   "n": 1
+  },
+  "Q6PGN": {
+   "file": "proteins/Q6PGN.json",
+   "n": 3
+  },
+  "Q6PGP": {
+   "file": "proteins/Q6PGP.json",
+   "n": 1
+  },
+  "Q6PGQ": {
+   "file": "proteins/Q6PGQ.json",
+   "n": 1
   },
   "Q6PH": {
    "file": "proteins/Q6PH.json",
@@ -11716,7 +12284,7 @@
   },
   "Q6UY": {
    "file": "proteins/Q6UY.json",
-   "n": 6
+   "n": 7
   },
   "Q6V": {
    "file": "proteins/Q6V.json",
@@ -11924,7 +12492,7 @@
   },
   "Q6ZR": {
    "file": "proteins/Q6ZR.json",
-   "n": 18
+   "n": 19
   },
   "Q6ZS": {
    "file": "proteins/Q6ZS.json",
@@ -12056,7 +12624,7 @@
   },
   "Q76": {
    "file": "proteins/Q76.json",
-   "n": 45
+   "n": 46
   },
   "Q78D": {
    "file": "proteins/Q78D.json",
@@ -12580,7 +13148,7 @@
   },
   "Q7TQI": {
    "file": "proteins/Q7TQI.json",
-   "n": 3
+   "n": 4
   },
   "Q7TQJ": {
    "file": "proteins/Q7TQJ.json",
@@ -12640,7 +13208,7 @@
   },
   "Q7TR": {
    "file": "proteins/Q7TR.json",
-   "n": 56
+   "n": 58
   },
   "Q7TS0": {
    "file": "proteins/Q7TS0.json",
@@ -12724,7 +13292,7 @@
   },
   "Q7TSP": {
    "file": "proteins/Q7TSP.json",
-   "n": 1
+   "n": 2
   },
   "Q7TSQ": {
    "file": "proteins/Q7TSQ.json",
@@ -12776,7 +13344,7 @@
   },
   "Q7Z5": {
    "file": "proteins/Q7Z5.json",
-   "n": 33
+   "n": 34
   },
   "Q7Z6": {
    "file": "proteins/Q7Z6.json",
@@ -13872,7 +14440,7 @@
   },
   "Q8BHI": {
    "file": "proteins/Q8BHI.json",
-   "n": 2
+   "n": 3
   },
   "Q8BHJ": {
    "file": "proteins/Q8BHJ.json",
@@ -14670,9 +15238,89 @@
    "file": "proteins/Q8BRV.json",
    "n": 1
   },
-  "Q8BS": {
-   "file": "proteins/Q8BS.json",
-   "n": 32
+  "Q8BS0": {
+   "file": "proteins/Q8BS0.json",
+   "n": 1
+  },
+  "Q8BS3": {
+   "file": "proteins/Q8BS3.json",
+   "n": 2
+  },
+  "Q8BS4": {
+   "file": "proteins/Q8BS4.json",
+   "n": 2
+  },
+  "Q8BS9": {
+   "file": "proteins/Q8BS9.json",
+   "n": 2
+  },
+  "Q8BSA": {
+   "file": "proteins/Q8BSA.json",
+   "n": 1
+  },
+  "Q8BSD": {
+   "file": "proteins/Q8BSD.json",
+   "n": 2
+  },
+  "Q8BSE": {
+   "file": "proteins/Q8BSE.json",
+   "n": 1
+  },
+  "Q8BSF": {
+   "file": "proteins/Q8BSF.json",
+   "n": 2
+  },
+  "Q8BSI": {
+   "file": "proteins/Q8BSI.json",
+   "n": 1
+  },
+  "Q8BSK": {
+   "file": "proteins/Q8BSK.json",
+   "n": 1
+  },
+  "Q8BSL": {
+   "file": "proteins/Q8BSL.json",
+   "n": 2
+  },
+  "Q8BSM": {
+   "file": "proteins/Q8BSM.json",
+   "n": 2
+  },
+  "Q8BSN": {
+   "file": "proteins/Q8BSN.json",
+   "n": 3
+  },
+  "Q8BSP": {
+   "file": "proteins/Q8BSP.json",
+   "n": 1
+  },
+  "Q8BSQ": {
+   "file": "proteins/Q8BSQ.json",
+   "n": 1
+  },
+  "Q8BSS": {
+   "file": "proteins/Q8BSS.json",
+   "n": 1
+  },
+  "Q8BST": {
+   "file": "proteins/Q8BST.json",
+   "n": 1
+  },
+  "Q8BSU": {
+   "file": "proteins/Q8BSU.json",
+   "n": 2
+  },
+  "Q8BSV": {
+   "file": "proteins/Q8BSV.json",
+   "n": 1
+  },
+  "Q8BSY": {
+   "file": "proteins/Q8BSY.json",
+   "n": 2
+  },
+  "Q8BSZ": {
+   "file": "proteins/Q8BSZ.json",
+   "n": 1
   },
   "Q8BT0": {
    "file": "proteins/Q8BT0.json",
@@ -15732,7 +16380,7 @@
   },
   "Q8C5S": {
    "file": "proteins/Q8C5S.json",
-   "n": 1
+   "n": 2
   },
   "Q8C5T": {
    "file": "proteins/Q8C5T.json",
@@ -17576,7 +18224,7 @@
   },
   "Q8N4": {
    "file": "proteins/Q8N4.json",
-   "n": 55
+   "n": 56
   },
   "Q8N5": {
    "file": "proteins/Q8N5.json",
@@ -17584,7 +18232,7 @@
   },
   "Q8N6": {
    "file": "proteins/Q8N6.json",
-   "n": 47
+   "n": 48
   },
   "Q8N7": {
    "file": "proteins/Q8N7.json",
@@ -17612,7 +18260,7 @@
   },
   "Q8ND": {
    "file": "proteins/Q8ND.json",
-   "n": 46
+   "n": 47
   },
   "Q8NE": {
    "file": "proteins/Q8NE.json",
@@ -17624,7 +18272,7 @@
   },
   "Q8NG": {
    "file": "proteins/Q8NG.json",
-   "n": 46
+   "n": 47
   },
   "Q8NH": {
    "file": "proteins/Q8NH.json",
@@ -18388,7 +19036,7 @@
   },
   "Q8TD": {
    "file": "proteins/Q8TD.json",
-   "n": 66
+   "n": 67
   },
   "Q8TE": {
    "file": "proteins/Q8TE.json",
@@ -20840,11 +21488,11 @@
   },
   "Q96P": {
    "file": "proteins/Q96P.json",
-   "n": 72
+   "n": 73
   },
   "Q96Q": {
    "file": "proteins/Q96Q.json",
-   "n": 46
+   "n": 47
   },
   "Q96R": {
    "file": "proteins/Q96R.json",
@@ -20860,7 +21508,7 @@
   },
   "Q990": {
    "file": "proteins/Q990.json",
-   "n": 5
+   "n": 6
   },
   "Q991": {
    "file": "proteins/Q991.json",
@@ -24720,7 +25368,7 @@
   },
   "Q9EPC": {
    "file": "proteins/Q9EPC.json",
-   "n": 3
+   "n": 4
   },
   "Q9EPE": {
    "file": "proteins/Q9EPE.json",
@@ -25740,7 +26388,7 @@
   },
   "Q9H9P": {
    "file": "proteins/Q9H9P.json",
-   "n": 2
+   "n": 3
   },
   "Q9H9Q": {
    "file": "proteins/Q9H9Q.json",
@@ -27652,7 +28300,7 @@
   },
   "Q9P0V": {
    "file": "proteins/Q9P0V.json",
-   "n": 2
+   "n": 3
   },
   "Q9P0W": {
    "file": "proteins/Q9P0W.json",
@@ -28760,7 +29408,7 @@
   },
   "Q9UJ": {
    "file": "proteins/Q9UJ.json",
-   "n": 64
+   "n": 66
   },
   "Q9UK0": {
    "file": "proteins/Q9UK0.json",
@@ -29044,7 +29692,7 @@
   },
   "Q9UN7": {
    "file": "proteins/Q9UN7.json",
-   "n": 5
+   "n": 8
   },
   "Q9UN8": {
    "file": "proteins/Q9UN8.json",
@@ -29960,7 +30608,7 @@
   },
   "Q9Y5I": {
    "file": "proteins/Q9Y5I.json",
-   "n": 5
+   "n": 6
   },
   "Q9Y5J": {
    "file": "proteins/Q9Y5J.json",
@@ -30536,7 +31184,7 @@
   },
   "W4": {
    "file": "proteins/W4.json",
-   "n": 9
+   "n": 10
   },
   "W5": {
    "file": "proteins/W5.json",
@@ -30560,31 +31208,31 @@
   "6": 2,
   "8": 1,
   "9": 6,
-  "A": 1587,
-  "B": 419,
-  "C": 2406,
-  "D": 767,
-  "E": 734,
-  "F": 763,
-  "G": 1211,
+  "A": 1588,
+  "B": 420,
+  "C": 2407,
+  "D": 768,
+  "E": 735,
+  "F": 766,
+  "G": 1216,
   "H": 671,
   "I": 926,
   "J": 46,
-  "K": 614,
+  "K": 628,
   "L": 780,
-  "M": 1206,
+  "M": 1209,
   "N": 851,
-  "O": 726,
-  "P": 1827,
+  "O": 732,
+  "P": 1829,
   "Q": 20,
   "R": 1131,
-  "S": 2210,
-  "T": 1649,
-  "U": 359,
+  "S": 2213,
+  "T": 1652,
+  "U": 360,
   "V": 377,
   "W": 167,
   "X": 55,
   "Y": 52,
-  "Z": 1068
+  "Z": 1069
  }
 }

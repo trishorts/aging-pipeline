@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "50d4f44ed769b65e",
+  "catalog_id": "d1970374dde6b08d",
   "catalog_version": "18",
   "schema_version": "0.0.18",
   "builder_version": "1.1.0",
-  "built_utc": "2026-12-11T08:50:15+00:00",
+  "built_utc": "2026-12-11T11:27:41+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -384,7 +384,9 @@
    "run_counts_missing",
    "unplaced_ptm_sites"
   ],
-  "siblings": [],
+  "siblings": [
+   "PXD054205-total"
+  ],
   "bundle": {
    "bundle_id": "38ac889b904befea",
    "written_utc": "2026-12-11T05:03:02+00:00",
@@ -395,7 +397,7 @@
    ],
    "reconciliation_explained": []
   },
-  "summary": "PXD054205-phospho is a DDA isobaric dataset (Mus musculus) with 12 runs, 11 samples and enrichment: phospho. It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 83,099 PSMs and 5,710 protein groups; 27,838 peptidoforms pass 1% on its PEP q-value, and the repository holds 63,875 PTM sites for it. 2 open warnings about it are recorded. It is one part of deposit PXD054205, which was searched in parts (split by enrichment). No other part of it is in this repository.",
+  "summary": "PXD054205-phospho is a DDA isobaric dataset (Mus musculus) with 12 runs, 11 samples and enrichment: phospho. It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 83,099 PSMs and 5,710 protein groups; 27,838 peptidoforms pass 1% on its PEP q-value, and the repository holds 63,875 PTM sites for it. 2 open warnings about it are recorded. It is one part of deposit PXD054205, which was searched in parts (split by enrichment). The deposit's other part is PXD054205-total.",
   "page": "datasets/PXD054205-phospho.html",
   "json": "datasets/PXD054205-phospho.json",
   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD054205-phospho.html",

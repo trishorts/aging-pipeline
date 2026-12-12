@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "d1970374dde6b08d",
+  "catalog_id": "9810666209883bb6",
   "catalog_version": "18",
   "schema_version": "0.0.18",
   "builder_version": "1.1.0",
-  "built_utc": "2026-12-11T11:27:41+00:00",
+  "built_utc": "2026-12-12T11:05:17+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -1680,6 +1680,53 @@
    "json": "datasets/PXD011741-striatum.json",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD011741-striatum.html",
    "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD011741-striatum.json"
+  },
+  {
+   "dataset_id": "PXD011967-set01",
+   "accession": "PXD011967",
+   "split_group": "set01",
+   "split_reason": "plex",
+   "siblings": [],
+   "title": "Proteomics of Human Skeletal Muscle",
+   "organisms": [
+    "NCBITaxon:9606"
+   ],
+   "organism_names": [
+    "Homo sapiens"
+   ],
+   "acquisition": "DDA",
+   "quant_method": "isobaric",
+   "labelling": "TMT",
+   "enrichment": [
+    "none"
+   ],
+   "enrichment_mixed": false,
+   "n_runs": 26,
+   "n_samples": 6,
+   "n_psms_1pct": 262633,
+   "n_peptidoforms_1pct": 44068,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 5031,
+   "n_ptm_sites": 83640,
+   "sdrf_status": "trusted",
+   "findings_by_severity": {
+    "error": 0,
+    "warning": 3,
+    "info": 3
+   },
+   "finding_codes": [
+    "isobaric_reference_channels",
+    "isobaric_rows_ambiguous_peptides",
+    "low_core_use",
+    "occupancy_not_ingested",
+    "run_counts_missing",
+    "unplaced_ptm_sites"
+   ],
+   "summary": "PXD011967-set01 is a DDA isobaric dataset (Homo sapiens) with 26 runs, 6 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 262,633 PSMs and 5,031 protein groups; 44,068 peptidoforms pass 1% on its PEP q-value, and the repository holds 83,640 PTM sites for it. 3 open warnings about it are recorded. It is one part of deposit PXD011967, which was searched in parts (split by plex). No other part of it is in this repository.",
+   "page": "datasets/PXD011967-set01.html",
+   "json": "datasets/PXD011967-set01.json",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD011967-set01.html",
+   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD011967-set01.json"
   },
   {
    "dataset_id": "PXD012213",
@@ -13450,6 +13497,17 @@
    ],
    "page": "datasets/PXD011741.html",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD011741.html"
+  },
+  {
+   "accession": "PXD011967",
+   "dataset_ids": [
+    "PXD011967-set01"
+   ],
+   "split_reasons": [
+    "plex"
+   ],
+   "page": "datasets/PXD011967.html",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD011967.html"
   },
   {
    "accession": "PXD015982",

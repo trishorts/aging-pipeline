@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "e1028d50213dabdc",
+  "catalog_id": "7f261c8f1b85b829",
   "catalog_version": "18",
   "schema_version": "0.0.18",
   "builder_version": "1.1.0",
-  "built_utc": "2026-12-13T01:15:31+00:00",
+  "built_utc": "2026-12-13T14:41:58+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -2535,6 +2535,53 @@
    "json": "datasets/PXD015239.json",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD015239.html",
    "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD015239.json"
+  },
+  {
+   "dataset_id": "PXD015616",
+   "accession": "PXD015616",
+   "split_group": null,
+   "split_reason": null,
+   "title": "Deep proteome of aging skeletal muscles reveals Smoc2 as a modulator of satellite cell regenerative capacity",
+   "organisms": [
+    "NCBITaxon:10090"
+   ],
+   "organism_names": [
+    "Mus musculus"
+   ],
+   "acquisition": "DDA",
+   "quant_method": "isobaric",
+   "labelling": "TMT",
+   "enrichment": [
+    "none"
+   ],
+   "enrichment_mixed": false,
+   "n_runs": 191,
+   "n_samples": 60,
+   "n_psms_1pct": 1075291,
+   "n_peptidoforms_1pct": 66577,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 6206,
+   "n_ptm_sites": 152439,
+   "sdrf_status": "trusted",
+   "findings_by_severity": {
+    "error": 0,
+    "warning": 5,
+    "info": 2
+   },
+   "finding_codes": [
+    "isobaric_rows_ambiguous_peptides",
+    "low_core_use",
+    "occupancy_not_ingested",
+    "run_counts_missing",
+    "sdrf_uncoded",
+    "unplaced_ptm_sites",
+    "unresolved_modifications"
+   ],
+   "summary": "PXD015616 is a DDA isobaric dataset (Mus musculus) with 191 runs, 60 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 1,075,291 PSMs and 6,206 protein groups; 66,577 peptidoforms pass 1% on its PEP q-value, and the repository holds 152,439 PTM sites for it. 5 open warnings about it are recorded.",
+   "page": "datasets/PXD015616.html",
+   "json": "datasets/PXD015616.json",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD015616.html",
+   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD015616.json"
   },
   {
    "dataset_id": "PXD015729",

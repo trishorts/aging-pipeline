@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "ac8d9c8015e50e52",
+  "catalog_id": "027f7defebaed441",
   "catalog_version": "18",
   "schema_version": "0.0.18",
   "builder_version": "1.1.0",
-  "built_utc": "2026-12-14T03:05:06+00:00",
+  "built_utc": "2026-12-14T09:32:43+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -481,7 +481,8 @@
    "PXD011967-set02",
    "PXD011967-set05",
    "PXD011967-set06",
-   "PXD011967-set07"
+   "PXD011967-set07",
+   "PXD011967-set08"
   ],
   "bundle": {
    "bundle_id": "1547b20334246cc0",
@@ -493,7 +494,7 @@
    ],
    "reconciliation_explained": []
   },
-  "summary": "PXD011967-set04 is a DDA isobaric dataset (Homo sapiens) with 32 runs, 6 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 370,932 PSMs and 6,230 protein groups; 65,986 peptidoforms pass 1% on its PEP q-value, and the repository holds 123,834 PTM sites for it. 3 open warnings about it are recorded. It is one part of deposit PXD011967, which was searched in parts (split by plex). The deposit's other parts are PXD011967-set01, PXD011967-set02, PXD011967-set05, PXD011967-set06 and PXD011967-set07.",
+  "summary": "PXD011967-set04 is a DDA isobaric dataset (Homo sapiens) with 32 runs, 6 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 370,932 PSMs and 6,230 protein groups; 65,986 peptidoforms pass 1% on its PEP q-value, and the repository holds 123,834 PTM sites for it. 3 open warnings about it are recorded. It is one part of deposit PXD011967, which was searched in parts (split by plex). The deposit's other parts are PXD011967-set01, PXD011967-set02, PXD011967-set05, PXD011967-set06, PXD011967-set07 and PXD011967-set08.",
   "page": "datasets/PXD011967-set04.html",
   "json": "datasets/PXD011967-set04.json",
   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD011967-set04.html",

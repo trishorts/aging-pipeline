@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "c095f7068b85a3aa",
+  "catalog_id": "ac8d9c8015e50e52",
   "catalog_version": "18",
   "schema_version": "0.0.18",
   "builder_version": "1.1.0",
-  "built_utc": "2026-12-13T21:02:32+00:00",
+  "built_utc": "2026-12-14T03:05:06+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -1690,7 +1690,8 @@
     "PXD011967-set02",
     "PXD011967-set04",
     "PXD011967-set05",
-    "PXD011967-set06"
+    "PXD011967-set06",
+    "PXD011967-set07"
    ],
    "title": "Proteomics of Human Skeletal Muscle",
    "organisms": [
@@ -1727,7 +1728,7 @@
     "run_counts_missing",
     "unplaced_ptm_sites"
    ],
-   "summary": "PXD011967-set01 is a DDA isobaric dataset (Homo sapiens) with 26 runs, 6 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 262,633 PSMs and 5,031 protein groups; 44,068 peptidoforms pass 1% on its PEP q-value, and the repository holds 83,640 PTM sites for it. 3 open warnings about it are recorded. It is one part of deposit PXD011967, which was searched in parts (split by plex). The deposit's other parts are PXD011967-set02, PXD011967-set04, PXD011967-set05 and PXD011967-set06.",
+   "summary": "PXD011967-set01 is a DDA isobaric dataset (Homo sapiens) with 26 runs, 6 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 262,633 PSMs and 5,031 protein groups; 44,068 peptidoforms pass 1% on its PEP q-value, and the repository holds 83,640 PTM sites for it. 3 open warnings about it are recorded. It is one part of deposit PXD011967, which was searched in parts (split by plex). The deposit's other parts are PXD011967-set02, PXD011967-set04, PXD011967-set05, PXD011967-set06 and PXD011967-set07.",
    "page": "datasets/PXD011967-set01.html",
    "json": "datasets/PXD011967-set01.json",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD011967-set01.html",
@@ -1742,7 +1743,8 @@
     "PXD011967-set01",
     "PXD011967-set04",
     "PXD011967-set05",
-    "PXD011967-set06"
+    "PXD011967-set06",
+    "PXD011967-set07"
    ],
    "title": "Proteomics of Human Skeletal Muscle",
    "organisms": [
@@ -1780,7 +1782,7 @@
     "unplaced_ptm_sites",
     "unresolved_modifications"
    ],
-   "summary": "PXD011967-set02 is a DDA isobaric dataset (Homo sapiens) with 33 runs, 6 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 399,076 PSMs and 5,837 protein groups; 60,892 peptidoforms pass 1% on its PEP q-value, and the repository holds 116,024 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD011967, which was searched in parts (split by plex). The deposit's other parts are PXD011967-set01, PXD011967-set04, PXD011967-set05 and PXD011967-set06.",
+   "summary": "PXD011967-set02 is a DDA isobaric dataset (Homo sapiens) with 33 runs, 6 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 399,076 PSMs and 5,837 protein groups; 60,892 peptidoforms pass 1% on its PEP q-value, and the repository holds 116,024 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD011967, which was searched in parts (split by plex). The deposit's other parts are PXD011967-set01, PXD011967-set04, PXD011967-set05, PXD011967-set06 and PXD011967-set07.",
    "page": "datasets/PXD011967-set02.html",
    "json": "datasets/PXD011967-set02.json",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD011967-set02.html",
@@ -1795,7 +1797,8 @@
     "PXD011967-set01",
     "PXD011967-set02",
     "PXD011967-set05",
-    "PXD011967-set06"
+    "PXD011967-set06",
+    "PXD011967-set07"
    ],
    "title": "Proteomics of Human Skeletal Muscle",
    "organisms": [
@@ -1832,7 +1835,7 @@
     "run_counts_missing",
     "unplaced_ptm_sites"
    ],
-   "summary": "PXD011967-set04 is a DDA isobaric dataset (Homo sapiens) with 32 runs, 6 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 370,932 PSMs and 6,230 protein groups; 65,986 peptidoforms pass 1% on its PEP q-value, and the repository holds 123,834 PTM sites for it. 3 open warnings about it are recorded. It is one part of deposit PXD011967, which was searched in parts (split by plex). The deposit's other parts are PXD011967-set01, PXD011967-set02, PXD011967-set05 and PXD011967-set06.",
+   "summary": "PXD011967-set04 is a DDA isobaric dataset (Homo sapiens) with 32 runs, 6 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 370,932 PSMs and 6,230 protein groups; 65,986 peptidoforms pass 1% on its PEP q-value, and the repository holds 123,834 PTM sites for it. 3 open warnings about it are recorded. It is one part of deposit PXD011967, which was searched in parts (split by plex). The deposit's other parts are PXD011967-set01, PXD011967-set02, PXD011967-set05, PXD011967-set06 and PXD011967-set07.",
    "page": "datasets/PXD011967-set04.html",
    "json": "datasets/PXD011967-set04.json",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD011967-set04.html",
@@ -1847,7 +1850,8 @@
     "PXD011967-set01",
     "PXD011967-set02",
     "PXD011967-set04",
-    "PXD011967-set06"
+    "PXD011967-set06",
+    "PXD011967-set07"
    ],
    "title": "Proteomics of Human Skeletal Muscle",
    "organisms": [
@@ -1885,7 +1889,7 @@
     "unplaced_ptm_sites",
     "unresolved_modifications"
    ],
-   "summary": "PXD011967-set05 is a DDA isobaric dataset (Homo sapiens) with 33 runs, 6 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 393,361 PSMs and 6,598 protein groups; 65,230 peptidoforms pass 1% on its PEP q-value, and the repository holds 125,577 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD011967, which was searched in parts (split by plex). The deposit's other parts are PXD011967-set01, PXD011967-set02, PXD011967-set04 and PXD011967-set06.",
+   "summary": "PXD011967-set05 is a DDA isobaric dataset (Homo sapiens) with 33 runs, 6 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 393,361 PSMs and 6,598 protein groups; 65,230 peptidoforms pass 1% on its PEP q-value, and the repository holds 125,577 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD011967, which was searched in parts (split by plex). The deposit's other parts are PXD011967-set01, PXD011967-set02, PXD011967-set04, PXD011967-set06 and PXD011967-set07.",
    "page": "datasets/PXD011967-set05.html",
    "json": "datasets/PXD011967-set05.json",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD011967-set05.html",
@@ -1900,7 +1904,8 @@
     "PXD011967-set01",
     "PXD011967-set02",
     "PXD011967-set04",
-    "PXD011967-set05"
+    "PXD011967-set05",
+    "PXD011967-set07"
    ],
    "title": "Proteomics of Human Skeletal Muscle",
    "organisms": [
@@ -1938,11 +1943,65 @@
     "unplaced_ptm_sites",
     "unresolved_modifications"
    ],
-   "summary": "PXD011967-set06 is a DDA isobaric dataset (Homo sapiens) with 31 runs, 6 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 371,537 PSMs and 4,970 protein groups; 51,806 peptidoforms pass 1% on its PEP q-value, and the repository holds 102,061 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD011967, which was searched in parts (split by plex). The deposit's other parts are PXD011967-set01, PXD011967-set02, PXD011967-set04 and PXD011967-set05.",
+   "summary": "PXD011967-set06 is a DDA isobaric dataset (Homo sapiens) with 31 runs, 6 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 371,537 PSMs and 4,970 protein groups; 51,806 peptidoforms pass 1% on its PEP q-value, and the repository holds 102,061 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD011967, which was searched in parts (split by plex). The deposit's other parts are PXD011967-set01, PXD011967-set02, PXD011967-set04, PXD011967-set05 and PXD011967-set07.",
    "page": "datasets/PXD011967-set06.html",
    "json": "datasets/PXD011967-set06.json",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD011967-set06.html",
    "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD011967-set06.json"
+  },
+  {
+   "dataset_id": "PXD011967-set07",
+   "accession": "PXD011967",
+   "split_group": "set07",
+   "split_reason": "plex",
+   "siblings": [
+    "PXD011967-set01",
+    "PXD011967-set02",
+    "PXD011967-set04",
+    "PXD011967-set05",
+    "PXD011967-set06"
+   ],
+   "title": "Proteomics of Human Skeletal Muscle",
+   "organisms": [
+    "NCBITaxon:9606"
+   ],
+   "organism_names": [
+    "Homo sapiens"
+   ],
+   "acquisition": "DDA",
+   "quant_method": "isobaric",
+   "labelling": "TMT",
+   "enrichment": [
+    "none"
+   ],
+   "enrichment_mixed": false,
+   "n_runs": 33,
+   "n_samples": 6,
+   "n_psms_1pct": 446426,
+   "n_peptidoforms_1pct": 56847,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 6010,
+   "n_ptm_sites": 114948,
+   "sdrf_status": "trusted",
+   "findings_by_severity": {
+    "error": 0,
+    "warning": 4,
+    "info": 3
+   },
+   "finding_codes": [
+    "isobaric_reference_channels",
+    "isobaric_rows_ambiguous_peptides",
+    "low_core_use",
+    "occupancy_not_ingested",
+    "run_counts_missing",
+    "unplaced_ptm_sites",
+    "unresolved_modifications"
+   ],
+   "summary": "PXD011967-set07 is a DDA isobaric dataset (Homo sapiens) with 33 runs, 6 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 446,426 PSMs and 6,010 protein groups; 56,847 peptidoforms pass 1% on its PEP q-value, and the repository holds 114,948 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD011967, which was searched in parts (split by plex). The deposit's other parts are PXD011967-set01, PXD011967-set02, PXD011967-set04, PXD011967-set05 and PXD011967-set06.",
+   "page": "datasets/PXD011967-set07.html",
+   "json": "datasets/PXD011967-set07.json",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD011967-set07.html",
+   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD011967-set07.json"
   },
   {
    "dataset_id": "PXD012213",
@@ -13815,7 +13874,8 @@
     "PXD011967-set02",
     "PXD011967-set04",
     "PXD011967-set05",
-    "PXD011967-set06"
+    "PXD011967-set06",
+    "PXD011967-set07"
    ],
    "split_reasons": [
     "plex"

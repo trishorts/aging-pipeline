@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "ba088106cd72b7b9",
+  "catalog_id": "6ff1a7a72c3eb239",
   "catalog_version": "18",
   "schema_version": "0.0.18",
   "builder_version": "1.1.0",
-  "built_utc": "2026-12-15T03:15:15+00:00",
+  "built_utc": "2026-12-15T09:16:32+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -13808,7 +13808,9 @@
    "accession": "PXD067637",
    "split_group": "liverfemale",
    "split_reason": "tissue",
-   "siblings": [],
+   "siblings": [
+    "PXD067637-livermale"
+   ],
    "title": "Multiomics Study of Corylin in Modulating Longevity and Healthspan_Proteome",
    "organisms": [
     "NCBITaxon:10090"
@@ -13844,11 +13846,60 @@
     "unplaced_ptm_sites",
     "unresolved_modifications"
    ],
-   "summary": "PXD067637-liverfemale is a DDA isobaric dataset (Mus musculus) with 72 runs, 10 samples and enrichment: phospho. It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 475,830 PSMs and 10,021 protein groups; 160,398 peptidoforms pass 1% on its PEP q-value, and the repository holds 278,334 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD067637, which was searched in parts (split by tissue). No other part of it is in this repository.",
+   "summary": "PXD067637-liverfemale is a DDA isobaric dataset (Mus musculus) with 72 runs, 10 samples and enrichment: phospho. It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 475,830 PSMs and 10,021 protein groups; 160,398 peptidoforms pass 1% on its PEP q-value, and the repository holds 278,334 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD067637, which was searched in parts (split by tissue). The deposit's other part is PXD067637-livermale.",
    "page": "datasets/PXD067637-liverfemale.html",
    "json": "datasets/PXD067637-liverfemale.json",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD067637-liverfemale.html",
    "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD067637-liverfemale.json"
+  },
+  {
+   "dataset_id": "PXD067637-livermale",
+   "accession": "PXD067637",
+   "split_group": "livermale",
+   "split_reason": "tissue",
+   "siblings": [
+    "PXD067637-liverfemale"
+   ],
+   "title": "Multiomics Study of Corylin in Modulating Longevity and Healthspan_Proteome",
+   "organisms": [
+    "NCBITaxon:10090"
+   ],
+   "organism_names": [
+    "Mus musculus"
+   ],
+   "acquisition": "DDA",
+   "quant_method": "isobaric",
+   "labelling": "TMT",
+   "enrichment": [
+    "phospho"
+   ],
+   "enrichment_mixed": false,
+   "n_runs": 72,
+   "n_samples": 10,
+   "n_psms_1pct": 462503,
+   "n_peptidoforms_1pct": 159796,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 10257,
+   "n_ptm_sites": 275243,
+   "sdrf_status": "partial",
+   "findings_by_severity": {
+    "error": 0,
+    "warning": 4,
+    "info": 2
+   },
+   "finding_codes": [
+    "isobaric_rows_ambiguous_peptides",
+    "occupancy_not_ingested",
+    "run_counts_missing",
+    "sdrf_partial",
+    "unplaced_ptm_sites",
+    "unresolved_modifications"
+   ],
+   "summary": "PXD067637-livermale is a DDA isobaric dataset (Mus musculus) with 72 runs, 10 samples and enrichment: phospho. It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 462,503 PSMs and 10,257 protein groups; 159,796 peptidoforms pass 1% on its PEP q-value, and the repository holds 275,243 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD067637, which was searched in parts (split by tissue). The deposit's other part is PXD067637-liverfemale.",
+   "page": "datasets/PXD067637-livermale.html",
+   "json": "datasets/PXD067637-livermale.json",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD067637-livermale.html",
+   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD067637-livermale.json"
   },
   {
    "dataset_id": "PXD068498",
@@ -14434,7 +14485,8 @@
   {
    "accession": "PXD067637",
    "dataset_ids": [
-    "PXD067637-liverfemale"
+    "PXD067637-liverfemale",
+    "PXD067637-livermale"
    ],
    "split_reasons": [
     "tissue"

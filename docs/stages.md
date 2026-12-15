@@ -419,7 +419,8 @@ target-plus-contaminant apex intensity, per file, over the `C` and `T` rows at `
 v2 (payloads and searches before 2026-09-24) summed every `C` and `T` row; on PXD036557's worst file
 that is 18.92% under v2 and 19.1% under v3.5. `contaminant_psm_share` is
 **`aging:DEF-CONTAM-PSM-RUN v2`** over the `DEF-PSM-1PCT-INFILE` population (v1 filtered on `QValue`
-alone), a run-grain definition, and deliberately *not* `DEF-CONTAM-PSM v1`,
+alone; v3 is for searches made under another filter, such as `pep q-value`, and counts under that filter), a run-grain
+definition, and deliberately *not* `DEF-CONTAM-PSM v1`,
 which this project defines at dataset grain: a per-file share is a different quantity, not the dataset
 one pushed down. A not-quantified protein intensity cell is **blank**, not `0`, at MetaMorpheus 1.1.9
 and later, so a blank contributes nothing to either side of the ratio rather than reading as a zero.

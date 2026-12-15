@@ -7,6 +7,10 @@ formats. The provenance schema carries its own version (`aging-provenance/N`).
 ## [Unreleased]
 
 ### Added
+- **v3 of `aging:DEF-CONTAM-PSM-RUN`** (`docs/provenance.md`). From MetaMorpheus 1.1.15 a search can filter its identifications
+  by PEP q-value, and v2's rule (the q-value and the notch q-value) then describes another set of PSMs than the rest of a
+  file's quality report. v3 counts the contaminant share under the search's own filter and names the filter. v2 still holds for
+  searches up to 1.1.14 and for searches under the notch filter. This pipeline's own `bin/qc_payload.py` still writes v2.
 - **v2 of `aging:DEF-PSM-1PCT`, `DEF-PEPTIDE-1PCT` and `DEF-PROTEINGROUP-1PCT`** (`docs/provenance.md`, the definition
   register). From MetaMorpheus 1.1.15, `results.txt` names the search's identification filter in each 1% line
   (`with pep q-value <= 0.01`, `with q-value notch <= 0.01`), and v1's text describes none of them. v2 keeps the ids

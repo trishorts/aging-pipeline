@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "89d39938907f89e9",
+  "catalog_id": "070502dfd600e14a",
   "catalog_version": "18",
   "schema_version": "0.0.18",
   "builder_version": "1.1.0",
-  "built_utc": "2026-12-16T10:23:00+00:00",
+  "built_utc": "2026-12-16T19:03:41+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -14056,6 +14056,53 @@
    "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD067637-livermale.json"
   },
   {
+   "dataset_id": "PXD067643-kidneymale",
+   "accession": "PXD067643",
+   "split_group": "kidneymale",
+   "split_reason": "tissue",
+   "siblings": [],
+   "title": "Multiomics Study of Corylin in Modulating Longevity and Healthspan_Phosphoproteome",
+   "organisms": [
+    "NCBITaxon:10090"
+   ],
+   "organism_names": [
+    "Mus musculus"
+   ],
+   "acquisition": "DDA",
+   "quant_method": "isobaric",
+   "labelling": "TMT",
+   "enrichment": [
+    "phospho"
+   ],
+   "enrichment_mixed": false,
+   "n_runs": 36,
+   "n_samples": 10,
+   "n_psms_1pct": 65491,
+   "n_peptidoforms_1pct": 29674,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 6223,
+   "n_ptm_sites": 72567,
+   "sdrf_status": "partial",
+   "findings_by_severity": {
+    "error": 0,
+    "warning": 4,
+    "info": 2
+   },
+   "finding_codes": [
+    "isobaric_rows_ambiguous_peptides",
+    "low_id_rate",
+    "occupancy_not_ingested",
+    "run_counts_missing",
+    "sdrf_partial",
+    "unplaced_ptm_sites"
+   ],
+   "summary": "PXD067643-kidneymale is a DDA isobaric dataset (Mus musculus) with 36 runs, 10 samples and enrichment: phospho. It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 65,491 PSMs and 6,223 protein groups; 29,674 peptidoforms pass 1% on its PEP q-value, and the repository holds 72,567 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD067643, which was searched in parts (split by tissue). No other part of it is in this repository.",
+   "page": "datasets/PXD067643-kidneymale.html",
+   "json": "datasets/PXD067643-kidneymale.json",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD067643-kidneymale.html",
+   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD067643-kidneymale.json"
+  },
+  {
    "dataset_id": "PXD068498",
    "accession": "PXD068498",
    "split_group": null,
@@ -14660,6 +14707,17 @@
    ],
    "page": "datasets/PXD067637.html",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD067637.html"
+  },
+  {
+   "accession": "PXD067643",
+   "dataset_ids": [
+    "PXD067643-kidneymale"
+   ],
+   "split_reasons": [
+    "tissue"
+   ],
+   "page": "datasets/PXD067643.html",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD067643.html"
   }
  ]
 }

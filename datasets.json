@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "096d6d18bcc7afd1",
+  "catalog_id": "84f574d63907c1a8",
   "catalog_version": "18",
   "schema_version": "0.0.18",
   "builder_version": "1.1.0",
-  "built_utc": "2026-12-17T06:21:52+00:00",
+  "built_utc": "2026-12-17T12:31:56+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -14220,7 +14220,9 @@
    "accession": "PXD067643",
    "split_group": "kidneymale",
    "split_reason": "tissue",
-   "siblings": [],
+   "siblings": [
+    "PXD067643-quadricepsfemale"
+   ],
    "title": "Multiomics Study of Corylin in Modulating Longevity and Healthspan_Phosphoproteome",
    "organisms": [
     "NCBITaxon:10090"
@@ -14256,11 +14258,63 @@
     "sdrf_partial",
     "unplaced_ptm_sites"
    ],
-   "summary": "PXD067643-kidneymale is a DDA isobaric dataset (Mus musculus) with 36 runs, 10 samples and enrichment: phospho. It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 65,491 PSMs and 6,223 protein groups; 29,674 peptidoforms pass 1% on its PEP q-value, and the repository holds 72,567 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD067643, which was searched in parts (split by tissue). No other part of it is in this repository.",
+   "summary": "PXD067643-kidneymale is a DDA isobaric dataset (Mus musculus) with 36 runs, 10 samples and enrichment: phospho. It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 65,491 PSMs and 6,223 protein groups; 29,674 peptidoforms pass 1% on its PEP q-value, and the repository holds 72,567 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD067643, which was searched in parts (split by tissue). The deposit's other part is PXD067643-quadricepsfemale.",
    "page": "datasets/PXD067643-kidneymale.html",
    "json": "datasets/PXD067643-kidneymale.json",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD067643-kidneymale.html",
    "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD067643-kidneymale.json"
+  },
+  {
+   "dataset_id": "PXD067643-quadricepsfemale",
+   "accession": "PXD067643",
+   "split_group": "quadricepsfemale",
+   "split_reason": "tissue",
+   "siblings": [
+    "PXD067643-kidneymale"
+   ],
+   "title": "Multiomics Study of Corylin in Modulating Longevity and Healthspan_Phosphoproteome",
+   "organisms": [
+    "NCBITaxon:10090"
+   ],
+   "organism_names": [
+    "Mus musculus"
+   ],
+   "acquisition": "DDA",
+   "quant_method": "isobaric",
+   "labelling": "TMT",
+   "enrichment": [
+    "phospho"
+   ],
+   "enrichment_mixed": false,
+   "n_runs": 36,
+   "n_samples": 10,
+   "n_psms_1pct": 40111,
+   "n_peptidoforms_1pct": 14698,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 2621,
+   "n_ptm_sites": 37617,
+   "sdrf_status": "partial",
+   "findings_by_severity": {
+    "error": 0,
+    "warning": 6,
+    "info": 3
+   },
+   "finding_codes": [
+    "calibration_failed",
+    "isobaric_files_uncalibrated",
+    "isobaric_rows_ambiguous_peptides",
+    "low_id_rate",
+    "occupancy_not_ingested",
+    "run_counts_missing",
+    "sdrf_partial",
+    "unplaced_ptm_sites",
+    "unresolved_modifications"
+   ],
+   "summary": "PXD067643-quadricepsfemale is a DDA isobaric dataset (Mus musculus) with 36 runs, 10 samples and enrichment: phospho. It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 40,111 PSMs and 2,621 protein groups; 14,698 peptidoforms pass 1% on its PEP q-value, and the repository holds 37,617 PTM sites for it. 6 open warnings about it are recorded. It is one part of deposit PXD067643, which was searched in parts (split by tissue). The deposit's other part is PXD067643-kidneymale.",
+   "page": "datasets/PXD067643-quadricepsfemale.html",
+   "json": "datasets/PXD067643-quadricepsfemale.json",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD067643-quadricepsfemale.html",
+   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD067643-quadricepsfemale.json"
   },
   {
    "dataset_id": "PXD068498",
@@ -14874,7 +14928,8 @@
   {
    "accession": "PXD067643",
    "dataset_ids": [
-    "PXD067643-kidneymale"
+    "PXD067643-kidneymale",
+    "PXD067643-quadricepsfemale"
    ],
    "split_reasons": [
     "tissue"

@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "a60b800a4ae23170",
+  "catalog_id": "096d6d18bcc7afd1",
   "catalog_version": "18",
   "schema_version": "0.0.18",
   "builder_version": "1.1.0",
-  "built_utc": "2026-12-17T01:05:14+00:00",
+  "built_utc": "2026-12-17T06:21:52+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -527,7 +527,8 @@
   "siblings": [
    "PXD067637-kidneymale",
    "PXD067637-liverfemale",
-   "PXD067637-livermale"
+   "PXD067637-livermale",
+   "PXD067637-quadricepsmale"
   ],
   "bundle": {
    "bundle_id": "d78a6f961d2e5a60",
@@ -539,7 +540,7 @@
    ],
    "reconciliation_explained": []
   },
-  "summary": "PXD067637-kidneyfemale is a DDA isobaric dataset (Mus musculus) with 72 runs, 10 samples and enrichment: phospho. It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 533,253 PSMs and 11,366 protein groups; 190,679 peptidoforms pass 1% on its PEP q-value, and the repository holds 332,613 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD067637, which was searched in parts (split by tissue). The deposit's other parts are PXD067637-kidneymale, PXD067637-liverfemale and PXD067637-livermale.",
+  "summary": "PXD067637-kidneyfemale is a DDA isobaric dataset (Mus musculus) with 72 runs, 10 samples and enrichment: phospho. It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 533,253 PSMs and 11,366 protein groups; 190,679 peptidoforms pass 1% on its PEP q-value, and the repository holds 332,613 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD067637, which was searched in parts (split by tissue). The deposit's other parts are PXD067637-kidneymale, PXD067637-liverfemale, PXD067637-livermale and PXD067637-quadricepsmale.",
   "page": "datasets/PXD067637-kidneyfemale.html",
   "json": "datasets/PXD067637-kidneyfemale.json",
   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD067637-kidneyfemale.html",

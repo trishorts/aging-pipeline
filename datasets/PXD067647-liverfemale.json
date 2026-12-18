@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "7d6f442e1086e3eb",
+  "catalog_id": "a476f1d5e7714128",
   "catalog_version": "18",
   "schema_version": "0.0.18",
   "builder_version": "1.1.0",
-  "built_utc": "2026-12-17T18:48:16+00:00",
+  "built_utc": "2026-12-18T01:02:29+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -12,7 +12,7 @@
   "dataset_id": "PXD067647-liverfemale",
   "accession": "PXD067647",
   "split_group": "liverfemale",
-  "bundle_id": "97a9c2e9281b8164",
+  "bundle_id": "d0486abfd014d83a",
   "title": "Multiomics Study of Corylin in Modulating Longevity and Healthspan_Lysine acetylome",
   "organisms": [
    "NCBITaxon:10090"
@@ -22,7 +22,7 @@
   "quant_scale": "reporter_ms2",
   "labelling": "TMT",
   "enrichment": [
-   "phospho"
+   "acetyl"
   ],
   "enrichment_mixed": false,
   "instrument_vendor": null,
@@ -43,7 +43,7 @@
    "age_analysis",
    "occupancy"
   ],
-  "split_reason": "tissue",
+  "split_reason": null,
   "instruments": null,
   "search_database": "UP000000589_all_genecentric_2026_04_agingPTM-v10.xml",
   "sdrf_status": "partial",
@@ -383,10 +383,14 @@
    "sdrf_partial",
    "unplaced_ptm_sites"
   ],
-  "siblings": [],
+  "siblings": [
+   "PXD067647-kidneyfemale",
+   "PXD067647-livermale",
+   "PXD067647-quadricepsmale"
+  ],
   "bundle": {
-   "bundle_id": "97a9c2e9281b8164",
-   "written_utc": "2026-12-17T13:24:54+00:00",
+   "bundle_id": "d0486abfd014d83a",
+   "written_utc": "2026-12-17T20:56:18+00:00",
    "ingester_version": "1.1.0",
    "reconciliation_ok": false,
    "reconciliation_failed": [
@@ -394,7 +398,7 @@
    ],
    "reconciliation_explained": []
   },
-  "summary": "PXD067647-liverfemale is a DDA isobaric dataset (Mus musculus) with 24 runs, 10 samples and enrichment: phospho. It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 52,697 PSMs and 2,262 protein groups; 13,527 peptidoforms pass 1% on its PEP q-value, and the repository holds 26,596 PTM sites for it. 3 open warnings about it are recorded. It is one part of deposit PXD067647, which was searched in parts (split by tissue). No other part of it is in this repository.",
+  "summary": "PXD067647-liverfemale is a DDA isobaric dataset (Mus musculus) with 24 runs, 10 samples and enrichment: acetyl. It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 52,697 PSMs and 2,262 protein groups; 13,527 peptidoforms pass 1% on its PEP q-value, and the repository holds 26,596 PTM sites for it. 3 open warnings about it are recorded. It is one part of deposit PXD067647, which was searched in parts (split). The deposit's other parts are PXD067647-kidneyfemale, PXD067647-livermale and PXD067647-quadricepsmale.",
   "page": "datasets/PXD067647-liverfemale.html",
   "json": "datasets/PXD067647-liverfemale.json",
   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD067647-liverfemale.html",

@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "7d6f442e1086e3eb",
+  "catalog_id": "a476f1d5e7714128",
   "catalog_version": "18",
   "schema_version": "0.0.18",
   "builder_version": "1.1.0",
-  "built_utc": "2026-12-17T18:48:16+00:00",
+  "built_utc": "2026-12-18T01:02:29+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -12,7 +12,7 @@
   "dataset_id": "PXD027540-meptotal",
   "accession": "PXD027540",
   "split_group": "meptotal",
-  "bundle_id": "cea2c582fa17a96b",
+  "bundle_id": "2c2058efeb4d0b7b",
   "title": "Proteomic and phosphoproteomic profiling of aging human mammary myoepithelial and luminal epithelial cells",
   "organisms": [
    "NCBITaxon:9606"
@@ -22,7 +22,7 @@
   "quant_scale": "reporter_ms2",
   "labelling": "TMT",
   "enrichment": [
-   "phospho"
+   "none"
   ],
   "enrichment_mixed": false,
   "instrument_vendor": "Thermo",
@@ -40,8 +40,7 @@
   "n_quant_values": 1528059,
   "n_open_findings": 3,
   "restrictions": [
-   "age_analysis",
-   "occupancy"
+   "age_analysis"
   ],
   "split_reason": "enrichment",
   "instruments": [
@@ -436,8 +435,8 @@
    "PXD027540-mepphospho"
   ],
   "bundle": {
-   "bundle_id": "cea2c582fa17a96b",
-   "written_utc": "2026-12-10T16:11:05+00:00",
+   "bundle_id": "2c2058efeb4d0b7b",
+   "written_utc": "2026-12-17T20:29:13+00:00",
    "ingester_version": "1.1.0",
    "reconciliation_ok": false,
    "reconciliation_failed": [
@@ -445,7 +444,7 @@
    ],
    "reconciliation_explained": []
   },
-  "summary": "PXD027540-meptotal is a DDA isobaric dataset (Homo sapiens) with 17 runs, 10 samples and enrichment: phospho. It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 184,637 PSMs and 8,868 protein groups; 79,614 peptidoforms pass 1% on its PEP q-value, and the repository holds 144,482 PTM sites for it. 3 open warnings about it are recorded. It is one part of deposit PXD027540, which was searched in parts (split by enrichment). The deposit's other parts are PXD027540-lepphospho, PXD027540-leptotal and PXD027540-mepphospho.",
+  "summary": "PXD027540-meptotal is a DDA isobaric dataset (Homo sapiens) with 17 runs, 10 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 184,637 PSMs and 8,868 protein groups; 79,614 peptidoforms pass 1% on its PEP q-value, and the repository holds 144,482 PTM sites for it. 3 open warnings about it are recorded. It is one part of deposit PXD027540, which was searched in parts (split by enrichment). The deposit's other parts are PXD027540-lepphospho, PXD027540-leptotal and PXD027540-mepphospho.",
   "page": "datasets/PXD027540-meptotal.html",
   "json": "datasets/PXD027540-meptotal.json",
   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD027540-meptotal.html",

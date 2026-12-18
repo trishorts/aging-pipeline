@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "dd728aa5b678d1fa",
+  "catalog_id": "4071f33c9973da53",
   "catalog_version": "18",
   "schema_version": "0.0.18",
   "builder_version": "1.1.0",
-  "built_utc": "2026-12-18T12:11:04+00:00",
+  "built_utc": "2026-12-18T18:25:03+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -427,7 +427,9 @@
    "unplaced_ptm_sites",
    "unresolved_modifications"
   ],
-  "siblings": [],
+  "siblings": [
+   "PXD051378-lung"
+  ],
   "bundle": {
    "bundle_id": "6654604c366b23fc",
    "written_utc": "2026-12-18T11:23:06+00:00",
@@ -438,7 +440,7 @@
    ],
    "reconciliation_explained": []
   },
-  "summary": "PXD051378-liver is a DDA isobaric dataset (Mus musculus) with 24 runs, 12 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 133,891 PSMs and 6,239 protein groups; 75,454 peptidoforms pass 1% on its PEP q-value, and the repository holds 134,168 PTM sites for it. 6 open warnings about it are recorded. It is one part of deposit PXD051378, which was searched in parts (split by plex). No other part of it is in this repository.",
+  "summary": "PXD051378-liver is a DDA isobaric dataset (Mus musculus) with 24 runs, 12 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 133,891 PSMs and 6,239 protein groups; 75,454 peptidoforms pass 1% on its PEP q-value, and the repository holds 134,168 PTM sites for it. 6 open warnings about it are recorded. It is one part of deposit PXD051378, which was searched in parts (split by plex). The deposit's other part is PXD051378-lung.",
   "page": "datasets/PXD051378-liver.html",
   "json": "datasets/PXD051378-liver.json",
   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD051378-liver.html",

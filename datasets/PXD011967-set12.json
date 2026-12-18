@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "a476f1d5e7714128",
+  "catalog_id": "1a3bbde84dae0060",
   "catalog_version": "18",
   "schema_version": "0.0.18",
   "builder_version": "1.1.0",
-  "built_utc": "2026-12-18T01:02:29+00:00",
+  "built_utc": "2026-12-18T06:03:24+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -508,6 +508,7 @@
   "siblings": [
    "PXD011967-set01",
    "PXD011967-set02",
+   "PXD011967-set03",
    "PXD011967-set04",
    "PXD011967-set05",
    "PXD011967-set06",
@@ -527,7 +528,7 @@
    ],
    "reconciliation_explained": []
   },
-  "summary": "PXD011967-set12 is a DDA isobaric dataset (Homo sapiens) with 33 runs, 5 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 497,878 PSMs and 6,937 protein groups; 65,324 peptidoforms pass 1% on its PEP q-value, and the repository holds 129,414 PTM sites for it. 6 open warnings about it are recorded. It is one part of deposit PXD011967, which was searched in parts (split by plex). The deposit's other parts are PXD011967-set01, PXD011967-set02, PXD011967-set04, PXD011967-set05, PXD011967-set06, PXD011967-set07, PXD011967-set08, PXD011967-set09, PXD011967-set10 and PXD011967-set11.",
+  "summary": "PXD011967-set12 is a DDA isobaric dataset (Homo sapiens) with 33 runs, 5 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 497,878 PSMs and 6,937 protein groups; 65,324 peptidoforms pass 1% on its PEP q-value, and the repository holds 129,414 PTM sites for it. 6 open warnings about it are recorded. It is one part of deposit PXD011967, which was searched in parts (split by plex). The deposit's other parts are PXD011967-set01, PXD011967-set02, PXD011967-set03, PXD011967-set04, PXD011967-set05, PXD011967-set06, PXD011967-set07, PXD011967-set08, PXD011967-set09, PXD011967-set10 and PXD011967-set11.",
   "page": "datasets/PXD011967-set12.html",
   "json": "datasets/PXD011967-set12.json",
   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD011967-set12.html",

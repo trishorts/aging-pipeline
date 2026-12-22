@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "390105ef13b8d951",
-  "catalog_version": "18",
-  "schema_version": "0.0.18",
-  "builder_version": "1.1.0",
-  "built_utc": "2026-12-19T06:36:41+00:00",
+  "catalog_id": "2f51e714880145f0",
+  "catalog_version": "19",
+  "schema_version": "0.0.19",
+  "builder_version": "1.2.0",
+  "built_utc": "2026-12-22T00:12:39+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -34,11 +34,12 @@
   "n_psms_1pct": 208222,
   "n_peptidoforms_1pct": 15575,
   "confidence_rule": "pep_q_value",
+  "n_precursors_1pct": null,
   "n_protein_groups_1pct": 1959,
   "n_psms_all": 273445,
   "n_ptm_sites": 8712,
   "n_quant_values": 341600,
-  "n_open_findings": 4,
+  "n_open_findings": 3,
   "restrictions": [],
   "split_reason": null,
   "instruments": [
@@ -548,6 +549,11 @@
    "contamination_psm_share": {
     "value": 0.0211,
     "definition_id": "pxreprise:DEF-CONTAM-PSM"
+   },
+   "id_rate": {
+    "value": 0.2788,
+    "definition_id": "pxreprise:DEF-ID-RATE",
+    "definition_version": "v2"
    }
   },
   "findings_by_severity": {
@@ -567,10 +573,8 @@
    "bundle_id": "c4ca6e4bd975e4aa",
    "written_utc": "2026-12-09T11:31:02+00:00",
    "ingester_version": "1.1.0",
-   "reconciliation_ok": false,
-   "reconciliation_failed": [
-    "psms_target_1pct"
-   ],
+   "reconciliation_ok": true,
+   "reconciliation_failed": [],
    "reconciliation_explained": []
   },
   "summary": "PXD053698 is a DDA label-free dataset (Mus musculus) with 19 runs, 19 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 208,222 PSMs and 1,959 protein groups; 15,575 peptidoforms pass 1% on its PEP q-value, and the repository holds 8,712 PTM sites for it. 4 open warnings about it are recorded.",

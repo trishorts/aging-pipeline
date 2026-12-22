@@ -21,7 +21,7 @@
   "PXD032932",
   "datarepo:bundle:42c0ad8e82a5ee24"
  ],
- "description": "PXD032932 is a DDA isobaric dataset (Homo sapiens) with 27 runs, 12 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 100,734 PSMs and 1,323 protein groups; 9,502 peptidoforms pass 1% on its PEP q-value, and the repository holds 19,268 PTM sites for it. 6 open warnings about it are recorded.",
+ "description": "PXD032932 is a DDA isobaric dataset (Homo sapiens) with 27 runs, 12 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 100,734 PSMs and 1,323 protein groups; 9,502 peptidoforms pass 1% on its PEP q-value, and the repository holds 19,268 PTM sites for it. 5 open warnings about it are recorded.",
  "version": "42c0ad8e82a5ee24",
  "dateModified": "2026-11-28T23:10:04+00:00",
  "keywords": [
@@ -47,7 +47,7 @@
  },
  "includedInDataCatalog": {
   "@type": "DataCatalog",
-  "name": "datarepo catalog 390105ef13b8d951",
+  "name": "datarepo catalog 2f51e714880145f0",
   "url": "https://trishorts.github.io/aging-pipeline/index.html"
  }
 }
@@ -61,12 +61,11 @@
 </header>
 <main>
 <div class="generated"><span class="label">Generated summary</span>
-PXD032932 is a DDA isobaric dataset (Homo sapiens) with 27 runs, 12 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 100,734 PSMs and 1,323 protein groups; 9,502 peptidoforms pass 1% on its PEP q-value, and the repository holds 19,268 PTM sites for it. 6 open warnings about it are recorded.
+PXD032932 is a DDA isobaric dataset (Homo sapiens) with 27 runs, 12 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 100,734 PSMs and 1,323 protein groups; 9,502 peptidoforms pass 1% on its PEP q-value, and the repository holds 19,268 PTM sites for it. 5 open warnings about it are recorded.
 <br><span class="note">Written from catalog fields only (D17), with no model involved. It says nothing the tables below do not.</span></div>
 
 <h2>Open findings</h2>
-<p><strong>Recorded against this dataset: 0 errors, 6 warnings and 4 for information</strong></p>
-<div class="finding warning"><span class="code">isobaric_channels_not_in_sdrf</span> <span class="note">warning</span><br>54 of the 162 channels of the search&#x27;s TmtDesign.txt have no row of the SDRF naming their file and label, so their assays sit on the design&#x27;s own sample (its `Sample Name`), with nothing known about it. E.g. `PXD032932:S9703TQ01_01:TMT126`, `PXD032932:S9703TQ01_01:TMT127`, `PXD032932:S9703TQ01_01:TMT128` and 159 more.</div>
+<p><strong>Recorded against this dataset: 0 errors, 5 warnings and 4 for information</strong></p>
 <div class="finding warning"><span class="code">isobaric_rows_ambiguous_peptides</span> <span class="note">warning</span><br>27 row(s) of PeptideQuantification.tsv name several features, joined by `|`, with 308 value(s). They are not stored: storing them under one would place them on a site the search never decided. E.g. `[Multiplex Label:TMT6-plex on X]ADGESC[Common Fixed:Carbamidomethyl on C]SASMM[Common Variable:Oxidation on M]YQEGK[Multiplex Label:TMT6-plex on K]|[Multiplex Label:TMT6-plex on X]ADGESC[Common Fixed:Carbamidomethyl on C]SASM[Common Variable:Oxidation on M]MYQEGK[Multiplex Label:TMT6-plex on K]`, `[Multiplex Label:TMT6-plex on X]AFVVDMM[Common Variable:Oxidation on M]ER|[Multiplex Label:TMT6-plex on X]AFVVDM[Common Variable:Oxidation on M]MER`, `[Multiplex Label:TMT6-plex on X]ALESDMAPVLIM[Common Variable:Oxidation on M]ATNR|[Multiplex Label:TMT6-plex on X]ALESDM[Common Variable:Oxidation on M]APVLIMATNR` and 24 more.</div>
 <div class="finding warning"><span class="code">low_core_use</span> <span class="note">warning</span><br>12.19 avg cores of 32 allowed (S5)</div>
 <div class="finding warning"><span class="code">low_id_rate</span> <span class="note">warning</span><br>The search identified an unusually small fraction of the MS2 spectra. Treat absence of a protein in this dataset as weak evidence. Producer&#x27;s note: 100734/716333 = 14.06% of MS2 identified (S3, pep q-value)</div>
@@ -85,6 +84,7 @@ PXD032932 is a DDA isobaric dataset (Homo sapiens) with 27 runs, 12 samples and 
 <tr><td>PTM sites</td><td class="num">19,268</td></tr>
 <tr><td>Quantitative values</td><td class="num">194,553</td></tr>
 <tr><td>PSMs, all (including decoys and sub-threshold)</td><td class="num">284,630</td></tr>
+<tr><td>MS2 identification rate <span class="note">(pxreprise:DEF-ID-RATE v2)</span></td><td class="num">14.1%</td></tr>
 <tr><td>Contaminant share of PSMs <span class="note">(pxreprise:DEF-CONTAM-PSM)</span></td><td class="num">0.9%</td></tr>
 </tbody></table></div>
 
@@ -156,15 +156,15 @@ unknown. One chemistry can appear under two names (UniProt's and MetaMorpheus's)
 <p>The Parquet files for this dataset are not published yet.</p>
 <dl>
 <dt>Bundle</dt><dd><code>42c0ad8e82a5ee24</code>, written 2026-11-28T23:10:04+00:00 by ingester 1.0.3</dd>
-<dt>Reconciliation</dt><dd>failed: psms_target_1pct <span class="note">(the bundle disagrees with the producer's own count here)</span></dd>
+<dt>Reconciliation</dt><dd>every check agreed with the producer's own counts</dd>
 <dt>Licence</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/">CC-BY-4.0</a></dd>
 <dt>Credit</dt><dd>NCEMS Aging Proteome Working Group</dd>
 </dl>
 </main>
 <footer>
-Generated by <a href="https://github.com/smith-chem-wisc/dataRepo">datarepo</a> 1.1.0 from catalog
-<code>390105ef13b8d951</code>, built 2026-12-19T06:36:41+00:00 by datarepo
-1.1.0 (schema 0.0.18).
+Generated by <a href="https://github.com/smith-chem-wisc/dataRepo">datarepo</a> 1.2.0 from catalog
+<code>2f51e714880145f0</code>, built 2026-12-22T00:12:39+00:00 by datarepo
+1.2.0 (schema 0.0.19).
 Every number on this site is read from that catalog; cite its id with any number you reuse.
 </footer>
 </body>

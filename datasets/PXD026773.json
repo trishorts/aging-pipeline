@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "390105ef13b8d951",
-  "catalog_version": "18",
-  "schema_version": "0.0.18",
-  "builder_version": "1.1.0",
-  "built_utc": "2026-12-19T06:36:41+00:00",
+  "catalog_id": "2f51e714880145f0",
+  "catalog_version": "19",
+  "schema_version": "0.0.19",
+  "builder_version": "1.2.0",
+  "built_utc": "2026-12-22T00:12:39+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -34,11 +34,12 @@
   "n_psms_1pct": 171428,
   "n_peptidoforms_1pct": 50827,
   "confidence_rule": "q_value_and_notch",
+  "n_precursors_1pct": null,
   "n_protein_groups_1pct": 5123,
   "n_psms_all": 411914,
   "n_ptm_sites": 100870,
   "n_quant_values": 1422495,
-  "n_open_findings": 5,
+  "n_open_findings": 4,
   "restrictions": [
    "quantitation"
   ],

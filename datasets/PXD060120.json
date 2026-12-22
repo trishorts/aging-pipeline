@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "390105ef13b8d951",
-  "catalog_version": "18",
-  "schema_version": "0.0.18",
-  "builder_version": "1.1.0",
-  "built_utc": "2026-12-19T06:36:41+00:00",
+  "catalog_id": "2f51e714880145f0",
+  "catalog_version": "19",
+  "schema_version": "0.0.19",
+  "builder_version": "1.2.0",
+  "built_utc": "2026-12-22T00:12:39+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -34,11 +34,12 @@
   "n_psms_1pct": 20976,
   "n_peptidoforms_1pct": 15486,
   "confidence_rule": "q_value_and_notch",
+  "n_precursors_1pct": null,
   "n_protein_groups_1pct": 2642,
   "n_psms_all": 27383,
   "n_ptm_sites": 29990,
   "n_quant_values": 250162,
-  "n_open_findings": 4,
+  "n_open_findings": 2,
   "restrictions": [],
   "split_reason": null,
   "instruments": [
@@ -56,11 +57,6 @@
   "pipeline_public_repo": null,
   "pipeline_public_commit": null,
   "findings": [
-   {
-    "code": "isobaric_channels_not_in_sdrf",
-    "severity": "warning",
-    "message": "6 of the 18 channels of the search's TmtDesign.txt have no row of the SDRF naming their file and label, so their assays sit on the design's own sample (its `Sample Name`), with nothing known about it. E.g. `PXD060120:20220827_HF2_01_PK_1_TMT12:TMT126`, `PXD060120:20220827_HF2_01_PK_1_TMT12:TMT127C`, `PXD060120:20220827_HF2_01_PK_1_TMT12:TMT127N` and 15 more."
-   },
    {
     "code": "low_core_use",
     "severity": "warning",
@@ -321,11 +317,10 @@
   },
   "findings_by_severity": {
    "error": 0,
-   "warning": 4,
+   "warning": 3,
    "info": 3
   },
   "finding_codes": [
-   "isobaric_channels_not_in_sdrf",
    "isobaric_reference_channels",
    "low_core_use",
    "occupancy_not_ingested",
@@ -341,7 +336,7 @@
    "reconciliation_failed": [],
    "reconciliation_explained": []
   },
-  "summary": "PXD060120 is a DDA isobaric dataset (Homo sapiens) with 1 run, 12 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.14. At 1% FDR the search reports 20,976 PSMs and 2,642 protein groups; 15,486 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 29,990 PTM sites for it. 4 open warnings about it are recorded.",
+  "summary": "PXD060120 is a DDA isobaric dataset (Homo sapiens) with 1 run, 12 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.14. At 1% FDR the search reports 20,976 PSMs and 2,642 protein groups; 15,486 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 29,990 PTM sites for it. 3 open warnings about it are recorded.",
   "page": "datasets/PXD060120.html",
   "json": "datasets/PXD060120.json",
   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD060120.html",

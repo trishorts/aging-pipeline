@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "390105ef13b8d951",
-  "catalog_version": "18",
-  "schema_version": "0.0.18",
-  "builder_version": "1.1.0",
-  "built_utc": "2026-12-19T06:36:41+00:00",
+  "catalog_id": "2f51e714880145f0",
+  "catalog_version": "19",
+  "schema_version": "0.0.19",
+  "builder_version": "1.2.0",
+  "built_utc": "2026-12-22T00:12:39+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -34,11 +34,12 @@
   "n_psms_1pct": 262602,
   "n_peptidoforms_1pct": 46376,
   "confidence_rule": "pep_q_value",
+  "n_precursors_1pct": null,
   "n_protein_groups_1pct": 5145,
   "n_psms_all": 520802,
   "n_ptm_sites": 92844,
   "n_quant_values": 1094261,
-  "n_open_findings": 6,
+  "n_open_findings": 4,
   "restrictions": [
    "age_analysis"
   ],
@@ -58,11 +59,6 @@
   "pipeline_public_repo": null,
   "pipeline_public_commit": null,
   "findings": [
-   {
-    "code": "isobaric_channels_not_in_sdrf",
-    "severity": "warning",
-    "message": "18 of the 36 channels of the search's TmtDesign.txt have no row of the SDRF naming their file and label, so their assays sit on the design's own sample (its `Sample Name`), with nothing known about it. E.g. `PXD046246:UTH_1_a:TMT126`, `PXD046246:UTH_1_a:TMT127`, `PXD046246:UTH_1_a:TMT128` and 33 more."
-   },
    {
     "code": "isobaric_rows_ambiguous_peptides",
     "severity": "warning",
@@ -410,15 +406,19 @@
    "contamination_psm_share": {
     "value": 0.0235,
     "definition_id": "pxreprise:DEF-CONTAM-PSM"
+   },
+   "id_rate": {
+    "value": 0.6487,
+    "definition_id": "pxreprise:DEF-ID-RATE",
+    "definition_version": "v2"
    }
   },
   "findings_by_severity": {
    "error": 0,
-   "warning": 6,
+   "warning": 5,
    "info": 4
   },
   "finding_codes": [
-   "isobaric_channels_not_in_sdrf",
    "isobaric_reference_channels",
    "isobaric_rows_ambiguous_peptides",
    "low_core_use",
@@ -433,13 +433,11 @@
    "bundle_id": "ac464fac0c92d867",
    "written_utc": "2026-12-17T20:04:31+00:00",
    "ingester_version": "1.1.0",
-   "reconciliation_ok": false,
-   "reconciliation_failed": [
-    "psms_target_1pct"
-   ],
+   "reconciliation_ok": true,
+   "reconciliation_failed": [],
    "reconciliation_explained": []
   },
-  "summary": "PXD046246 is a DDA isobaric dataset (Mus musculus) with 6 runs, 6 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 262,602 PSMs and 5,145 protein groups; 46,376 peptidoforms pass 1% on its PEP q-value, and the repository holds 92,844 PTM sites for it. 6 open warnings about it are recorded.",
+  "summary": "PXD046246 is a DDA isobaric dataset (Mus musculus) with 6 runs, 6 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 262,602 PSMs and 5,145 protein groups; 46,376 peptidoforms pass 1% on its PEP q-value, and the repository holds 92,844 PTM sites for it. 5 open warnings about it are recorded.",
   "page": "datasets/PXD046246.html",
   "json": "datasets/PXD046246.json",
   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD046246.html",

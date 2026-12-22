@@ -21,7 +21,7 @@
   "PXD056507",
   "datarepo:bundle:2bf9b2a1fcf168f2"
  ],
- "description": "PXD056507 is a DDA isobaric dataset (Homo sapiens) with 80 runs, 60 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 273,877 PSMs and 4,148 protein groups; 42,324 peptidoforms pass 1% on its PEP q-value, and the repository holds 103,764 PTM sites for it. 7 open warnings about it are recorded.",
+ "description": "PXD056507 is a DDA isobaric dataset (Homo sapiens) with 80 runs, 60 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 273,877 PSMs and 4,148 protein groups; 42,324 peptidoforms pass 1% on its PEP q-value, and the repository holds 103,764 PTM sites for it. 6 open warnings about it are recorded.",
  "version": "2bf9b2a1fcf168f2",
  "dateModified": "2026-12-09T19:36:58+00:00",
  "keywords": [
@@ -47,7 +47,7 @@
  },
  "includedInDataCatalog": {
   "@type": "DataCatalog",
-  "name": "datarepo catalog 390105ef13b8d951",
+  "name": "datarepo catalog 2f51e714880145f0",
   "url": "https://trishorts.github.io/aging-pipeline/index.html"
  }
 }
@@ -61,12 +61,11 @@
 </header>
 <main>
 <div class="generated"><span class="label">Generated summary</span>
-PXD056507 is a DDA isobaric dataset (Homo sapiens) with 80 runs, 60 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 273,877 PSMs and 4,148 protein groups; 42,324 peptidoforms pass 1% on its PEP q-value, and the repository holds 103,764 PTM sites for it. 7 open warnings about it are recorded.
+PXD056507 is a DDA isobaric dataset (Homo sapiens) with 80 runs, 60 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 273,877 PSMs and 4,148 protein groups; 42,324 peptidoforms pass 1% on its PEP q-value, and the repository holds 103,764 PTM sites for it. 6 open warnings about it are recorded.
 <br><span class="note">Written from catalog fields only (D17), with no model involved. It says nothing the tables below do not.</span></div>
 
 <h2>Open findings</h2>
-<p><strong>Recorded against this dataset: 0 errors, 7 warnings and 4 for information</strong></p>
-<div class="finding warning"><span class="code">isobaric_channels_not_in_sdrf</span> <span class="note">warning</span><br>240 of the 1440 channels of the search&#x27;s TmtDesign.txt have no row of the SDRF naming their file and label, so their assays sit on the design&#x27;s own sample (its `Sample Name`), with nothing known about it. E.g. `PXD056507:270623_Exp1_Fraction_10:TMT126`, `PXD056507:270623_Exp1_Fraction_10:TMT127C`, `PXD056507:270623_Exp1_Fraction_10:TMT127N` and 1437 more.</div>
+<p><strong>Recorded against this dataset: 0 errors, 6 warnings and 4 for information</strong></p>
 <div class="finding warning"><span class="code">isobaric_rows_ambiguous_peptides</span> <span class="note">warning</span><br>26 row(s) of PeptideQuantification.tsv name several features, joined by `|`, with 1343 value(s). They are not stored: storing them under one would place them on a site the search never decided. E.g. `[Common Biological:Acetylation on X]AQK[Multiplex Label:TMT18 on K]EEAAVATEAASQNGEDLENLDDPEK[Multiplex Label:TMT18 on K]LK[Multiplex Label:TMT18 on K]|[Multiplex Label:TMT18 on X]AQK[Common Biological:Acetylation on K]EEAAVATEAASQNGEDLENLDDPEK[Multiplex Label:TMT18 on K]LK[Multiplex Label:TMT18 on K]`, `[Common Biological:Acetylation on X]MM[Common Variable:Oxidation on M]NNSGYSDAGLGLGDETDEMPSTEK[Multiplex Label:TMT18 on K]|[Common Biological:Acetylation on X]M[Common Variable:Oxidation on M]MNNSGYSDAGLGLGDETDEMPSTEK[Multiplex Label:TMT18 on K]`, `[Multiplex Label:TMT18 on X]AGC[Common Fixed:Carbamidomethyl on C]QVVAPSDMM[Common Variable:Oxidation on M]DGR|[Multiplex Label:TMT18 on X]AGC[Common Fixed:Carbamidomethyl on C]QVVAPSDM[Common Variable:Oxidation on M]MDGR` and 23 more.</div>
 <div class="finding warning"><span class="code">low_core_use</span> <span class="note">warning</span><br>2.04 avg cores of 32 allowed (S5)</div>
 <div class="finding warning"><span class="code">low_id_rate</span> <span class="note">warning</span><br>The search identified an unusually small fraction of the MS2 spectra. Treat absence of a protein in this dataset as weak evidence. Producer&#x27;s note: 273877/2301698 = 11.90% of MS2 identified (S3, pep q-value)</div>
@@ -86,6 +85,7 @@ PXD056507 is a DDA isobaric dataset (Homo sapiens) with 80 runs, 60 samples and 
 <tr><td>PTM sites</td><td class="num">103,764</td></tr>
 <tr><td>Quantitative values</td><td class="num">4,364,327</td></tr>
 <tr><td>PSMs, all (including decoys and sub-threshold)</td><td class="num">2,683,652</td></tr>
+<tr><td>MS2 identification rate <span class="note">(pxreprise:DEF-ID-RATE v2)</span></td><td class="num">11.9%</td></tr>
 <tr><td>Contaminant share of PSMs <span class="note">(pxreprise:DEF-CONTAM-PSM)</span></td><td class="num">0.1%</td></tr>
 </tbody></table></div>
 
@@ -187,15 +187,15 @@ unknown. One chemistry can appear under two names (UniProt's and MetaMorpheus's)
 <p>The Parquet files for this dataset are not published yet.</p>
 <dl>
 <dt>Bundle</dt><dd><code>2bf9b2a1fcf168f2</code>, written 2026-12-09T19:36:58+00:00 by ingester 1.1.0</dd>
-<dt>Reconciliation</dt><dd>failed: psms_target_1pct <span class="note">(the bundle disagrees with the producer's own count here)</span></dd>
+<dt>Reconciliation</dt><dd>every check agreed with the producer's own counts</dd>
 <dt>Licence</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/">CC-BY-4.0</a></dd>
 <dt>Credit</dt><dd>NCEMS Aging Proteome Working Group</dd>
 </dl>
 </main>
 <footer>
-Generated by <a href="https://github.com/smith-chem-wisc/dataRepo">datarepo</a> 1.1.0 from catalog
-<code>390105ef13b8d951</code>, built 2026-12-19T06:36:41+00:00 by datarepo
-1.1.0 (schema 0.0.18).
+Generated by <a href="https://github.com/smith-chem-wisc/dataRepo">datarepo</a> 1.2.0 from catalog
+<code>2f51e714880145f0</code>, built 2026-12-22T00:12:39+00:00 by datarepo
+1.2.0 (schema 0.0.19).
 Every number on this site is read from that catalog; cite its id with any number you reuse.
 </footer>
 </body>

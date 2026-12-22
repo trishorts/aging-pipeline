@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "390105ef13b8d951",
-  "catalog_version": "18",
-  "schema_version": "0.0.18",
-  "builder_version": "1.1.0",
-  "built_utc": "2026-12-19T06:36:41+00:00",
+  "catalog_id": "2f51e714880145f0",
+  "catalog_version": "19",
+  "schema_version": "0.0.19",
+  "builder_version": "1.2.0",
+  "built_utc": "2026-12-22T00:12:39+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -34,11 +34,12 @@
   "n_psms_1pct": 77237,
   "n_peptidoforms_1pct": 45909,
   "confidence_rule": "q_value_and_notch",
+  "n_precursors_1pct": null,
   "n_protein_groups_1pct": 6180,
   "n_psms_all": 710544,
   "n_ptm_sites": 94503,
   "n_quant_values": 1690824,
-  "n_open_findings": 6,
+  "n_open_findings": 4,
   "restrictions": [],
   "split_reason": null,
   "instruments": null,
@@ -58,11 +59,6 @@
     "code": "count_mismatch",
     "severity": "warning",
     "message": "The bundle holds 77237 where the producer reported 77240 (results.txt: All target PSMs with q-value <= 0.01 (pxreprise:DEF-PSM-1PCT v1)). Both numbers are kept; treat the producer's as canonical until the difference is explained."
-   },
-   {
-    "code": "isobaric_channels_not_in_sdrf",
-    "severity": "warning",
-    "message": "40 of the 360 channels of the search's TmtDesign.txt have no row of the SDRF naming their file and label, so their assays sit on the design's own sample (its `Sample Name`), with nothing known about it. E.g. `PXD060735:201221_Fraction_10:TMT126`, `PXD060735:201221_Fraction_10:TMT127C`, `PXD060735:201221_Fraction_10:TMT127N` and 357 more."
    },
    {
     "code": "low_core_use",
@@ -409,12 +405,11 @@
   },
   "findings_by_severity": {
    "error": 0,
-   "warning": 6,
+   "warning": 5,
    "info": 3
   },
   "finding_codes": [
    "count_mismatch",
-   "isobaric_channels_not_in_sdrf",
    "isobaric_reference_channels",
    "low_core_use",
    "low_id_rate",
@@ -433,7 +428,7 @@
     "psms_target_1pct"
    ]
   },
-  "summary": "PXD060735 is a DDA isobaric dataset (Mus musculus) with 20 runs, 16 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.14. At 1% FDR the search reports 77,237 PSMs and 6,180 protein groups; 45,909 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 94,503 PTM sites for it. 6 open warnings about it are recorded.",
+  "summary": "PXD060735 is a DDA isobaric dataset (Mus musculus) with 20 runs, 16 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.14. At 1% FDR the search reports 77,237 PSMs and 6,180 protein groups; 45,909 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 94,503 PTM sites for it. 5 open warnings about it are recorded.",
   "page": "datasets/PXD060735.html",
   "json": "datasets/PXD060735.json",
   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD060735.html",

@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "390105ef13b8d951",
-  "catalog_version": "18",
-  "schema_version": "0.0.18",
-  "builder_version": "1.1.0",
-  "built_utc": "2026-12-19T06:36:41+00:00",
+  "catalog_id": "2f51e714880145f0",
+  "catalog_version": "19",
+  "schema_version": "0.0.19",
+  "builder_version": "1.2.0",
+  "built_utc": "2026-12-22T00:12:39+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -34,11 +34,12 @@
   "n_psms_1pct": 75914,
   "n_peptidoforms_1pct": 13410,
   "confidence_rule": "pep_q_value",
+  "n_precursors_1pct": null,
   "n_protein_groups_1pct": 3303,
   "n_psms_all": 96286,
   "n_ptm_sites": 22426,
   "n_quant_values": 372602,
-  "n_open_findings": 3,
+  "n_open_findings": 2,
   "restrictions": [],
   "split_reason": "plex",
   "instruments": [
@@ -303,6 +304,11 @@
    "contamination_psm_share": {
     "value": 0.0209,
     "definition_id": "pxreprise:DEF-CONTAM-PSM"
+   },
+   "id_rate": {
+    "value": 0.2545,
+    "definition_id": "pxreprise:DEF-ID-RATE",
+    "definition_version": "v2"
    }
   },
   "findings_by_severity": {
@@ -325,10 +331,8 @@
    "bundle_id": "a46671870545923d",
    "written_utc": "2026-12-09T09:11:55+00:00",
    "ingester_version": "1.1.0",
-   "reconciliation_ok": false,
-   "reconciliation_failed": [
-    "psms_target_1pct"
-   ],
+   "reconciliation_ok": true,
+   "reconciliation_failed": [],
    "reconciliation_explained": []
   },
   "summary": "PXD020539-aav is a DDA isobaric dataset (Mus musculus) with 12 runs, 11 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 75,914 PSMs and 3,303 protein groups; 13,410 peptidoforms pass 1% on its PEP q-value, and the repository holds 22,426 PTM sites for it. 3 open warnings about it are recorded. It is one part of deposit PXD020539, which was searched in parts (split by plex). The deposit's other part is PXD020539-tg.",

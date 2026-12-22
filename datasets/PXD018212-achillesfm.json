@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "390105ef13b8d951",
-  "catalog_version": "18",
-  "schema_version": "0.0.18",
-  "builder_version": "1.1.0",
-  "built_utc": "2026-12-19T06:36:41+00:00",
+  "catalog_id": "2f51e714880145f0",
+  "catalog_version": "19",
+  "schema_version": "0.0.19",
+  "builder_version": "1.2.0",
+  "built_utc": "2026-12-22T00:12:39+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -34,11 +34,12 @@
   "n_psms_1pct": 14762,
   "n_peptidoforms_1pct": 2355,
   "confidence_rule": "pep_q_value",
+  "n_precursors_1pct": null,
   "n_protein_groups_1pct": 237,
   "n_psms_all": 27018,
   "n_ptm_sites": 1421,
   "n_quant_values": 24047,
-  "n_open_findings": 4,
+  "n_open_findings": 3,
   "restrictions": [],
   "split_reason": "tissue",
   "instruments": [
@@ -348,6 +349,11 @@
    "contamination_psm_share": {
     "value": 0.0077,
     "definition_id": "pxreprise:DEF-CONTAM-PSM"
+   },
+   "id_rate": {
+    "value": 0.2823,
+    "definition_id": "pxreprise:DEF-ID-RATE",
+    "definition_version": "v2"
    }
   },
   "findings_by_severity": {
@@ -372,10 +378,8 @@
    "bundle_id": "de1a267c5af22107",
    "written_utc": "2026-12-11T03:50:07+00:00",
    "ingester_version": "1.1.0",
-   "reconciliation_ok": false,
-   "reconciliation_failed": [
-    "psms_target_1pct"
-   ],
+   "reconciliation_ok": true,
+   "reconciliation_failed": [],
    "reconciliation_explained": []
   },
   "summary": "PXD018212-achillesfm is a DDA label-free dataset (Homo sapiens) with 10 runs, 10 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 14,762 PSMs and 237 protein groups; 2,355 peptidoforms pass 1% on its PEP q-value, and the repository holds 1,421 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD018212, which was searched in parts (split by tissue). The deposit's other parts are PXD018212-achillesifm, PXD018212-tibialisfm and PXD018212-tibialisifm.",

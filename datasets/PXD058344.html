@@ -21,7 +21,7 @@
   "PXD058344",
   "datarepo:bundle:6200ebd26e4c78eb"
  ],
- "description": "PXD058344 is a DDA isobaric dataset (Mus musculus) with 9 runs, 8 samples and an enrichment step outside the controlled list (recorded as `other`). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 66,947 PSMs and 2,708 protein groups; 18,737 peptidoforms pass 1% on its PEP q-value, and the repository holds 31,561 PTM sites for it. 5 open warnings about it are recorded.",
+ "description": "PXD058344 is a DDA isobaric dataset (Mus musculus) with 9 runs, 8 samples and an enrichment step outside the controlled list (recorded as `other`). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 66,947 PSMs and 2,708 protein groups; 18,737 peptidoforms pass 1% on its PEP q-value, and the repository holds 31,561 PTM sites for it. 4 open warnings about it are recorded.",
  "version": "6200ebd26e4c78eb",
  "dateModified": "2026-12-01T19:29:54+00:00",
  "keywords": [
@@ -47,7 +47,7 @@
  },
  "includedInDataCatalog": {
   "@type": "DataCatalog",
-  "name": "datarepo catalog 390105ef13b8d951",
+  "name": "datarepo catalog 2f51e714880145f0",
   "url": "https://trishorts.github.io/aging-pipeline/index.html"
  }
 }
@@ -61,12 +61,11 @@
 </header>
 <main>
 <div class="generated"><span class="label">Generated summary</span>
-PXD058344 is a DDA isobaric dataset (Mus musculus) with 9 runs, 8 samples and an enrichment step outside the controlled list (recorded as `other`). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 66,947 PSMs and 2,708 protein groups; 18,737 peptidoforms pass 1% on its PEP q-value, and the repository holds 31,561 PTM sites for it. 5 open warnings about it are recorded.
+PXD058344 is a DDA isobaric dataset (Mus musculus) with 9 runs, 8 samples and an enrichment step outside the controlled list (recorded as `other`). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 66,947 PSMs and 2,708 protein groups; 18,737 peptidoforms pass 1% on its PEP q-value, and the repository holds 31,561 PTM sites for it. 4 open warnings about it are recorded.
 <br><span class="note">Written from catalog fields only (D17), with no model involved. It says nothing the tables below do not.</span></div>
 
 <h2>Open findings</h2>
-<p><strong>Recorded against this dataset: 0 errors, 5 warnings and 4 for information</strong></p>
-<div class="finding warning"><span class="code">isobaric_channels_not_in_sdrf</span> <span class="note">warning</span><br>90 of the 162 channels of the search&#x27;s TmtDesign.txt have no row of the SDRF naming their file and label, so their assays sit on the design&#x27;s own sample (its `Sample Name`), with nothing known about it. E.g. `PXD058344:20240702_NB_TMT_MS2_fr1:TMT126`, `PXD058344:20240702_NB_TMT_MS2_fr1:TMT127C`, `PXD058344:20240702_NB_TMT_MS2_fr1:TMT127N` and 159 more.</div>
+<p><strong>Recorded against this dataset: 0 errors, 4 warnings and 4 for information</strong></p>
 <div class="finding warning"><span class="code">isobaric_rows_ambiguous_peptides</span> <span class="note">warning</span><br>47 row(s) of PeptideQuantification.tsv name several features, joined by `|`, with 488 value(s). They are not stored: storing them under one would place them on a site the search never decided. E.g. `[Multiplex Label:TMT18 on X]ADNLATQMLM[Common Variable:Oxidation on M]R|[Multiplex Label:TMT18 on X]ADNLATQM[Common Variable:Oxidation on M]LMR`, `[Multiplex Label:TMT18 on X]AFVEVNEEGTEAAAATAGMM[Common Variable:Oxidation on M]TVR|[Multiplex Label:TMT18 on X]AFVEVNEEGTEAAAATAGM[Common Variable:Oxidation on M]MTVR`, `[Multiplex Label:TMT18 on X]ALDIAENEMPGLM[Common Variable:Oxidation on M]R|[Multiplex Label:TMT18 on X]ALDIAENEM[Common Variable:Oxidation on M]PGLMR` and 44 more.</div>
 <div class="finding warning"><span class="code">low_core_use</span> <span class="note">warning</span><br>8.41 avg cores of 32 allowed (S5)</div>
 <div class="finding warning"><span class="code">output_sdrf_failed</span> <span class="note">warning</span><br>MetaMorpheus could not write the search&#x27;s SDRF; the results stand (mm\Task2SearchTask\SdrfWriter_crash.txt)</div>
@@ -84,6 +83,7 @@ PXD058344 is a DDA isobaric dataset (Mus musculus) with 9 runs, 8 samples and an
 <tr><td>PTM sites</td><td class="num">31,561</td></tr>
 <tr><td>Quantitative values</td><td class="num">294,853</td></tr>
 <tr><td>PSMs, all (including decoys and sub-threshold)</td><td class="num">95,780</td></tr>
+<tr><td>MS2 identification rate <span class="note">(pxreprise:DEF-ID-RATE v2)</span></td><td class="num">25.9%</td></tr>
 <tr><td>Contaminant share of PSMs <span class="note">(pxreprise:DEF-CONTAM-PSM)</span></td><td class="num">1.2%</td></tr>
 </tbody></table></div>
 
@@ -160,15 +160,15 @@ unknown. One chemistry can appear under two names (UniProt's and MetaMorpheus's)
 <p>The Parquet files for this dataset are not published yet.</p>
 <dl>
 <dt>Bundle</dt><dd><code>6200ebd26e4c78eb</code>, written 2026-12-01T19:29:54+00:00 by ingester 1.0.3</dd>
-<dt>Reconciliation</dt><dd>failed: psms_target_1pct <span class="note">(the bundle disagrees with the producer's own count here)</span></dd>
+<dt>Reconciliation</dt><dd>every check agreed with the producer's own counts</dd>
 <dt>Licence</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/">CC-BY-4.0</a></dd>
 <dt>Credit</dt><dd>NCEMS Aging Proteome Working Group</dd>
 </dl>
 </main>
 <footer>
-Generated by <a href="https://github.com/smith-chem-wisc/dataRepo">datarepo</a> 1.1.0 from catalog
-<code>390105ef13b8d951</code>, built 2026-12-19T06:36:41+00:00 by datarepo
-1.1.0 (schema 0.0.18).
+Generated by <a href="https://github.com/smith-chem-wisc/dataRepo">datarepo</a> 1.2.0 from catalog
+<code>2f51e714880145f0</code>, built 2026-12-22T00:12:39+00:00 by datarepo
+1.2.0 (schema 0.0.19).
 Every number on this site is read from that catalog; cite its id with any number you reuse.
 </footer>
 </body>

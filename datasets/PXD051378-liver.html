@@ -21,7 +21,7 @@
   "PXD051378-liver",
   "datarepo:bundle:6654604c366b23fc"
  ],
- "description": "PXD051378-liver is a DDA isobaric dataset (Mus musculus) with 24 runs, 12 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 133,891 PSMs and 6,239 protein groups; 75,454 peptidoforms pass 1% on its PEP q-value, and the repository holds 134,168 PTM sites for it. 6 open warnings about it are recorded. It is one part of deposit PXD051378, which was searched in parts (split by plex). The deposit's other part is PXD051378-lung.",
+ "description": "PXD051378-liver is a DDA isobaric dataset (Mus musculus) with 24 runs, 12 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 133,891 PSMs and 6,239 protein groups; 75,454 peptidoforms pass 1% on its PEP q-value, and the repository holds 134,168 PTM sites for it. 5 open warnings about it are recorded. It is one part of deposit PXD051378, which was searched in parts (split by plex). The deposit's other part is PXD051378-lung.",
  "version": "6654604c366b23fc",
  "dateModified": "2026-12-18T11:23:06+00:00",
  "keywords": [
@@ -52,7 +52,7 @@
  },
  "includedInDataCatalog": {
   "@type": "DataCatalog",
-  "name": "datarepo catalog 390105ef13b8d951",
+  "name": "datarepo catalog 2f51e714880145f0",
   "url": "https://trishorts.github.io/aging-pipeline/index.html"
  }
 }
@@ -67,12 +67,11 @@
 </header>
 <main>
 <div class="generated"><span class="label">Generated summary</span>
-PXD051378-liver is a DDA isobaric dataset (Mus musculus) with 24 runs, 12 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 133,891 PSMs and 6,239 protein groups; 75,454 peptidoforms pass 1% on its PEP q-value, and the repository holds 134,168 PTM sites for it. 6 open warnings about it are recorded. It is one part of deposit PXD051378, which was searched in parts (split by plex). The deposit&#x27;s other part is PXD051378-lung.
+PXD051378-liver is a DDA isobaric dataset (Mus musculus) with 24 runs, 12 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 133,891 PSMs and 6,239 protein groups; 75,454 peptidoforms pass 1% on its PEP q-value, and the repository holds 134,168 PTM sites for it. 5 open warnings about it are recorded. It is one part of deposit PXD051378, which was searched in parts (split by plex). The deposit&#x27;s other part is PXD051378-lung.
 <br><span class="note">Written from catalog fields only (D17), with no model involved. It says nothing the tables below do not.</span></div>
 
 <h2>Open findings</h2>
-<p><strong>Recorded against this dataset: 0 errors, 6 warnings and 4 for information</strong></p>
-<div class="finding warning"><span class="code">isobaric_channels_not_in_sdrf</span> <span class="note">warning</span><br>144 of the 432 channels of the search&#x27;s TmtDesign.txt have no row of the SDRF naming their file and label, so their assays sit on the design&#x27;s own sample (its `Sample Name`), with nothing known about it. E.g. `PXD051378-liver:20220701_LU_LC2_RR_IT_SPRTN_MEOH_F01:TMT126`, `PXD051378-liver:20220701_LU_LC2_RR_IT_SPRTN_MEOH_F01:TMT127C`, `PXD051378-liver:20220701_LU_LC2_RR_IT_SPRTN_MEOH_F01:TMT127N` and 429 more.</div>
+<p><strong>Recorded against this dataset: 0 errors, 5 warnings and 4 for information</strong></p>
 <div class="finding warning"><span class="code">isobaric_rows_ambiguous_peptides</span> <span class="note">warning</span><br>35 row(s) of PeptideQuantification.tsv name several features, joined by `|`, with 729 value(s). They are not stored: storing them under one would place them on a site the search never decided. E.g. `[Common Biological:Acetylation on X]MM[Common Variable:Oxidation on M]NGRPGHEPLK[Multiplex Label:TMT18 on K]|[Common Biological:Acetylation on X]M[Common Variable:Oxidation on M]MNGRPGHEPLK[Multiplex Label:TMT18 on K]`, `[Multiplex Label:TMT18 on X]AAPPQEDSQAT[Common Biological:HexNAc on T]ETPDTGLYYHR|[Multiplex Label:TMT18 on X]AAPPQEDS[Common Biological:HexNAc on S]QATETPDTGLYYHR`, `[Multiplex Label:TMT18 on X]ADTPGEAT[Common Biological:HexNAc on T]PPPRK[Multiplex Label:TMT18 on K]|[Multiplex Label:TMT18 on X]ADT[Common Biological:HexNAc on T]PGEATPPPRK[Multiplex Label:TMT18 on K]` and 32 more.</div>
 <div class="finding warning"><span class="code">low_core_use</span> <span class="note">warning</span><br>6.4 avg cores of 32 allowed (S5)</div>
 <div class="finding warning"><span class="code">output_sdrf_failed</span> <span class="note">warning</span><br>MetaMorpheus could not write the search&#x27;s SDRF; the results stand (mm\Task2SearchTask\SdrfWriter_crash.txt)</div>
@@ -91,6 +90,7 @@ PXD051378-liver is a DDA isobaric dataset (Mus musculus) with 24 runs, 12 sample
 <tr><td>PTM sites</td><td class="num">134,168</td></tr>
 <tr><td>Quantitative values</td><td class="num">1,857,085</td></tr>
 <tr><td>PSMs, all (including decoys and sub-threshold)</td><td class="num">573,906</td></tr>
+<tr><td>MS2 identification rate <span class="note">(pxreprise:DEF-ID-RATE v2)</span></td><td class="num">26.9%</td></tr>
 <tr><td>Contaminant share of PSMs <span class="note">(pxreprise:DEF-CONTAM-PSM)</span></td><td class="num">0.1%</td></tr>
 </tbody></table></div>
 
@@ -182,15 +182,15 @@ unknown. One chemistry can appear under two names (UniProt's and MetaMorpheus's)
 <p>The Parquet files for this dataset are not published yet.</p>
 <dl>
 <dt>Bundle</dt><dd><code>6654604c366b23fc</code>, written 2026-12-18T11:23:06+00:00 by ingester 1.1.0</dd>
-<dt>Reconciliation</dt><dd>failed: psms_target_1pct <span class="note">(the bundle disagrees with the producer's own count here)</span></dd>
+<dt>Reconciliation</dt><dd>every check agreed with the producer's own counts</dd>
 <dt>Licence</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/">CC-BY-4.0</a></dd>
 <dt>Credit</dt><dd>NCEMS Aging Proteome Working Group</dd>
 </dl>
 </main>
 <footer>
-Generated by <a href="https://github.com/smith-chem-wisc/dataRepo">datarepo</a> 1.1.0 from catalog
-<code>390105ef13b8d951</code>, built 2026-12-19T06:36:41+00:00 by datarepo
-1.1.0 (schema 0.0.18).
+Generated by <a href="https://github.com/smith-chem-wisc/dataRepo">datarepo</a> 1.2.0 from catalog
+<code>2f51e714880145f0</code>, built 2026-12-22T00:12:39+00:00 by datarepo
+1.2.0 (schema 0.0.19).
 Every number on this site is read from that catalog; cite its id with any number you reuse.
 </footer>
 </body>

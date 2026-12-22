@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "390105ef13b8d951",
-  "catalog_version": "18",
-  "schema_version": "0.0.18",
-  "builder_version": "1.1.0",
-  "built_utc": "2026-12-19T06:36:41+00:00",
+  "catalog_id": "2f51e714880145f0",
+  "catalog_version": "19",
+  "schema_version": "0.0.19",
+  "builder_version": "1.2.0",
+  "built_utc": "2026-12-22T00:12:39+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -34,11 +34,12 @@
   "n_psms_1pct": 179976,
   "n_peptidoforms_1pct": 93749,
   "confidence_rule": "q_value_and_notch",
+  "n_precursors_1pct": null,
   "n_protein_groups_1pct": 8645,
   "n_psms_all": 1367754,
   "n_ptm_sites": 190635,
   "n_quant_values": 3344658,
-  "n_open_findings": 6,
+  "n_open_findings": 4,
   "restrictions": [],
   "split_reason": null,
   "instruments": null,
@@ -58,11 +59,6 @@
     "code": "count_mismatch",
     "severity": "warning",
     "message": "The bundle holds 179976 where the producer reported 179977 (results.txt: All target PSMs with q-value <= 0.01 (pxreprise:DEF-PSM-1PCT v1)). Both numbers are kept; treat the producer's as canonical until the difference is explained."
-   },
-   {
-    "code": "isobaric_channels_not_in_sdrf",
-    "severity": "warning",
-    "message": "240 of the 432 channels of the search's TmtDesign.txt have no row of the SDRF naming their file and label, so their assays sit on the design's own sample (its `Sample Name`), with nothing known about it. E.g. `PXD077152:20231115_AS_LC4_GT_BG_miP100_WCP_400ng_F01:TMT126`, `PXD077152:20231115_AS_LC4_GT_BG_miP100_WCP_400ng_F01:TMT127C`, `PXD077152:20231115_AS_LC4_GT_BG_miP100_WCP_400ng_F01:TMT127N` and 429 more."
    },
    {
     "code": "low_core_use",
@@ -424,12 +420,11 @@
   },
   "findings_by_severity": {
    "error": 0,
-   "warning": 6,
+   "warning": 5,
    "info": 3
   },
   "finding_codes": [
    "count_mismatch",
-   "isobaric_channels_not_in_sdrf",
    "isobaric_reference_channels",
    "low_core_use",
    "occupancy_not_ingested",
@@ -448,7 +443,7 @@
     "psms_target_1pct"
    ]
   },
-  "summary": "PXD077152 is a DDA isobaric dataset (Homo sapiens) with 24 runs, 8 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.14. At 1% FDR the search reports 179,976 PSMs and 8,645 protein groups; 93,749 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 190,635 PTM sites for it. 6 open warnings about it are recorded.",
+  "summary": "PXD077152 is a DDA isobaric dataset (Homo sapiens) with 24 runs, 8 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.14. At 1% FDR the search reports 179,976 PSMs and 8,645 protein groups; 93,749 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 190,635 PTM sites for it. 5 open warnings about it are recorded.",
   "page": "datasets/PXD077152.html",
   "json": "datasets/PXD077152.json",
   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD077152.html",

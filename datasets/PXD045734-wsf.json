@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "390105ef13b8d951",
-  "catalog_version": "18",
-  "schema_version": "0.0.18",
-  "builder_version": "1.1.0",
-  "built_utc": "2026-12-19T06:36:41+00:00",
+  "catalog_id": "2f51e714880145f0",
+  "catalog_version": "19",
+  "schema_version": "0.0.19",
+  "builder_version": "1.2.0",
+  "built_utc": "2026-12-22T00:12:39+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -34,11 +34,12 @@
   "n_psms_1pct": 553216,
   "n_peptidoforms_1pct": 12036,
   "confidence_rule": "pep_q_value",
+  "n_precursors_1pct": null,
   "n_protein_groups_1pct": 513,
   "n_psms_all": 1018196,
   "n_ptm_sites": 8169,
   "n_quant_values": 458291,
-  "n_open_findings": 5,
+  "n_open_findings": 4,
   "restrictions": [
    "age_analysis"
   ],
@@ -616,6 +617,11 @@
    "contamination_psm_share": {
     "value": 0.0048,
     "definition_id": "pxreprise:DEF-CONTAM-PSM"
+   },
+   "id_rate": {
+    "value": 0.3233,
+    "definition_id": "pxreprise:DEF-ID-RATE",
+    "definition_version": "v2"
    }
   },
   "findings_by_severity": {
@@ -640,10 +646,8 @@
    "bundle_id": "f41059b8c1245ecb",
    "written_utc": "2026-12-16T05:40:31+00:00",
    "ingester_version": "1.1.0",
-   "reconciliation_ok": false,
-   "reconciliation_failed": [
-    "psms_target_1pct"
-   ],
+   "reconciliation_ok": true,
+   "reconciliation_failed": [],
    "reconciliation_explained": []
   },
   "summary": "PXD045734-wsf is a DDA label-free dataset (Homo sapiens) with 57 runs, 57 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 553,216 PSMs and 513 protein groups; 12,036 peptidoforms pass 1% on its PEP q-value, and the repository holds 8,169 PTM sites for it. 5 open warnings about it are recorded. It is one part of deposit PXD045734, which was searched in parts (split by chemistry). The deposit's other parts are PXD045734-uif and PXD045734-usf.",

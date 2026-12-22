@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "390105ef13b8d951",
-  "catalog_version": "18",
-  "schema_version": "0.0.18",
-  "builder_version": "1.1.0",
-  "built_utc": "2026-12-19T06:36:41+00:00",
+  "catalog_id": "2f51e714880145f0",
+  "catalog_version": "19",
+  "schema_version": "0.0.19",
+  "builder_version": "1.2.0",
+  "built_utc": "2026-12-22T00:12:39+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -34,6 +34,7 @@
   "n_psms_1pct": 63081,
   "n_peptidoforms_1pct": 28874,
   "confidence_rule": "pep_q_value",
+  "n_precursors_1pct": null,
   "n_protein_groups_1pct": 6050,
   "n_psms_all": 300901,
   "n_ptm_sites": 69757,
@@ -369,6 +370,11 @@
    "contamination_psm_share": {
     "value": 0.002,
     "definition_id": "pxreprise:DEF-CONTAM-PSM"
+   },
+   "id_rate": {
+    "value": 0.1356,
+    "definition_id": "pxreprise:DEF-ID-RATE",
+    "definition_version": "v2"
    }
   },
   "findings_by_severity": {
@@ -396,10 +402,8 @@
    "bundle_id": "bc7bca205b6264ed",
    "written_utc": "2026-12-18T21:53:05+00:00",
    "ingester_version": "1.1.0",
-   "reconciliation_ok": false,
-   "reconciliation_failed": [
-    "psms_target_1pct"
-   ],
+   "reconciliation_ok": true,
+   "reconciliation_failed": [],
    "reconciliation_explained": []
   },
   "summary": "PXD067643-liverfemale is a DDA isobaric dataset (Mus musculus) with 36 runs, 10 samples and enrichment: phospho. It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 63,081 PSMs and 6,050 protein groups; 28,874 peptidoforms pass 1% on its PEP q-value, and the repository holds 69,757 PTM sites for it. 5 open warnings about it are recorded. It is one part of deposit PXD067643, which was searched in parts (split by tissue). The deposit's other parts are PXD067643-kidneyfemale, PXD067643-kidneymale, PXD067643-livermale, PXD067643-quadricepsfemale and PXD067643-quadricepsmale.",

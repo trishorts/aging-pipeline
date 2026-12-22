@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "390105ef13b8d951",
-  "catalog_version": "18",
-  "schema_version": "0.0.18",
-  "builder_version": "1.1.0",
-  "built_utc": "2026-12-19T06:36:41+00:00",
+  "catalog_id": "2f51e714880145f0",
+  "catalog_version": "19",
+  "schema_version": "0.0.19",
+  "builder_version": "1.2.0",
+  "built_utc": "2026-12-22T00:12:39+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -34,11 +34,12 @@
   "n_psms_1pct": 133891,
   "n_peptidoforms_1pct": 75454,
   "confidence_rule": "pep_q_value",
+  "n_precursors_1pct": null,
   "n_protein_groups_1pct": 6239,
   "n_psms_all": 573906,
   "n_ptm_sites": 134168,
   "n_quant_values": 1857085,
-  "n_open_findings": 6,
+  "n_open_findings": 4,
   "restrictions": [],
   "split_reason": "plex",
   "instruments": [
@@ -56,11 +57,6 @@
   "pipeline_public_repo": null,
   "pipeline_public_commit": null,
   "findings": [
-   {
-    "code": "isobaric_channels_not_in_sdrf",
-    "severity": "warning",
-    "message": "144 of the 432 channels of the search's TmtDesign.txt have no row of the SDRF naming their file and label, so their assays sit on the design's own sample (its `Sample Name`), with nothing known about it. E.g. `PXD051378-liver:20220701_LU_LC2_RR_IT_SPRTN_MEOH_F01:TMT126`, `PXD051378-liver:20220701_LU_LC2_RR_IT_SPRTN_MEOH_F01:TMT127C`, `PXD051378-liver:20220701_LU_LC2_RR_IT_SPRTN_MEOH_F01:TMT127N` and 429 more."
-   },
    {
     "code": "isobaric_rows_ambiguous_peptides",
     "severity": "warning",
@@ -408,15 +404,19 @@
    "contamination_psm_share": {
     "value": 0.0014,
     "definition_id": "pxreprise:DEF-CONTAM-PSM"
+   },
+   "id_rate": {
+    "value": 0.2692,
+    "definition_id": "pxreprise:DEF-ID-RATE",
+    "definition_version": "v2"
    }
   },
   "findings_by_severity": {
    "error": 0,
-   "warning": 6,
+   "warning": 5,
    "info": 4
   },
   "finding_codes": [
-   "isobaric_channels_not_in_sdrf",
    "isobaric_reference_channels",
    "isobaric_rows_ambiguous_peptides",
    "low_core_use",
@@ -434,13 +434,11 @@
    "bundle_id": "6654604c366b23fc",
    "written_utc": "2026-12-18T11:23:06+00:00",
    "ingester_version": "1.1.0",
-   "reconciliation_ok": false,
-   "reconciliation_failed": [
-    "psms_target_1pct"
-   ],
+   "reconciliation_ok": true,
+   "reconciliation_failed": [],
    "reconciliation_explained": []
   },
-  "summary": "PXD051378-liver is a DDA isobaric dataset (Mus musculus) with 24 runs, 12 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 133,891 PSMs and 6,239 protein groups; 75,454 peptidoforms pass 1% on its PEP q-value, and the repository holds 134,168 PTM sites for it. 6 open warnings about it are recorded. It is one part of deposit PXD051378, which was searched in parts (split by plex). The deposit's other part is PXD051378-lung.",
+  "summary": "PXD051378-liver is a DDA isobaric dataset (Mus musculus) with 24 runs, 12 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 133,891 PSMs and 6,239 protein groups; 75,454 peptidoforms pass 1% on its PEP q-value, and the repository holds 134,168 PTM sites for it. 5 open warnings about it are recorded. It is one part of deposit PXD051378, which was searched in parts (split by plex). The deposit's other part is PXD051378-lung.",
   "page": "datasets/PXD051378-liver.html",
   "json": "datasets/PXD051378-liver.json",
   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD051378-liver.html",

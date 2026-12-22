@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "390105ef13b8d951",
-  "catalog_version": "18",
-  "schema_version": "0.0.18",
-  "builder_version": "1.1.0",
-  "built_utc": "2026-12-19T06:36:41+00:00",
+  "catalog_id": "2f51e714880145f0",
+  "catalog_version": "19",
+  "schema_version": "0.0.19",
+  "builder_version": "1.2.0",
+  "built_utc": "2026-12-22T00:12:39+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -34,11 +34,12 @@
   "n_psms_1pct": 100734,
   "n_peptidoforms_1pct": 9502,
   "confidence_rule": "pep_q_value",
+  "n_precursors_1pct": null,
   "n_protein_groups_1pct": 1323,
   "n_psms_all": 284630,
   "n_ptm_sites": 19268,
   "n_quant_values": 194553,
-  "n_open_findings": 6,
+  "n_open_findings": 4,
   "restrictions": [],
   "split_reason": null,
   "instruments": null,
@@ -54,11 +55,6 @@
   "pipeline_public_repo": null,
   "pipeline_public_commit": null,
   "findings": [
-   {
-    "code": "isobaric_channels_not_in_sdrf",
-    "severity": "warning",
-    "message": "54 of the 162 channels of the search's TmtDesign.txt have no row of the SDRF naming their file and label, so their assays sit on the design's own sample (its `Sample Name`), with nothing known about it. E.g. `PXD032932:S9703TQ01_01:TMT126`, `PXD032932:S9703TQ01_01:TMT127`, `PXD032932:S9703TQ01_01:TMT128` and 159 more."
-   },
    {
     "code": "isobaric_rows_ambiguous_peptides",
     "severity": "warning",
@@ -306,15 +302,19 @@
    "contamination_psm_share": {
     "value": 0.0093,
     "definition_id": "pxreprise:DEF-CONTAM-PSM"
+   },
+   "id_rate": {
+    "value": 0.1406,
+    "definition_id": "pxreprise:DEF-ID-RATE",
+    "definition_version": "v2"
    }
   },
   "findings_by_severity": {
    "error": 0,
-   "warning": 6,
+   "warning": 5,
    "info": 4
   },
   "finding_codes": [
-   "isobaric_channels_not_in_sdrf",
    "isobaric_reference_channels",
    "isobaric_rows_ambiguous_peptides",
    "low_core_use",
@@ -329,13 +329,11 @@
    "bundle_id": "42c0ad8e82a5ee24",
    "written_utc": "2026-11-28T23:10:04+00:00",
    "ingester_version": "1.0.3",
-   "reconciliation_ok": false,
-   "reconciliation_failed": [
-    "psms_target_1pct"
-   ],
+   "reconciliation_ok": true,
+   "reconciliation_failed": [],
    "reconciliation_explained": []
   },
-  "summary": "PXD032932 is a DDA isobaric dataset (Homo sapiens) with 27 runs, 12 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 100,734 PSMs and 1,323 protein groups; 9,502 peptidoforms pass 1% on its PEP q-value, and the repository holds 19,268 PTM sites for it. 6 open warnings about it are recorded.",
+  "summary": "PXD032932 is a DDA isobaric dataset (Homo sapiens) with 27 runs, 12 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 100,734 PSMs and 1,323 protein groups; 9,502 peptidoforms pass 1% on its PEP q-value, and the repository holds 19,268 PTM sites for it. 5 open warnings about it are recorded.",
   "page": "datasets/PXD032932.html",
   "json": "datasets/PXD032932.json",
   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD032932.html",

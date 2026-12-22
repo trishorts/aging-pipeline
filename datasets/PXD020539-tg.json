@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "b6f23186d79fb9ba",
+  "catalog_id": "f10066d4faf9ecb2",
   "catalog_version": "19",
   "schema_version": "0.0.19",
   "builder_version": "1.2.0",
-  "built_utc": "2026-12-22T03:16:20+00:00",
+  "built_utc": "2026-12-22T17:08:58+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -12,7 +12,7 @@
   "dataset_id": "PXD020539-tg",
   "accession": "PXD020539",
   "split_group": "tg",
-  "bundle_id": "4567e20f41087642",
+  "bundle_id": "00dd9b402e233dfa",
   "title": "Contribution of the Unfolded Protein Response (UPR) transcription factor XBP1 to brain aging",
   "organisms": [
    "NCBITaxon:10090"
@@ -30,7 +30,7 @@
   "search_engine_version": "1.1.16",
   "unique_peptides_scope": "protein_group",
   "n_runs": 29,
-  "n_samples": 24,
+  "n_samples": 31,
   "n_psms_1pct": 179795,
   "n_peptidoforms_1pct": 18158,
   "confidence_rule": "pep_q_value",
@@ -344,14 +344,14 @@
    "PXD020539-aav"
   ],
   "bundle": {
-   "bundle_id": "4567e20f41087642",
-   "written_utc": "2026-12-09T22:22:26+00:00",
-   "ingester_version": "1.1.0",
+   "bundle_id": "00dd9b402e233dfa",
+   "written_utc": "2026-12-22T16:08:10+00:00",
+   "ingester_version": "1.2.0",
    "reconciliation_ok": true,
    "reconciliation_failed": [],
    "reconciliation_explained": []
   },
-  "summary": "PXD020539-tg is a DDA isobaric dataset (Mus musculus) with 29 runs, 24 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 179,795 PSMs and 4,106 protein groups; 18,158 peptidoforms pass 1% on its PEP q-value, and the repository holds 30,576 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD020539, which was searched in parts (split by plex). The deposit's other part is PXD020539-aav.",
+  "summary": "PXD020539-tg is a DDA isobaric dataset (Mus musculus) with 29 runs, 31 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 179,795 PSMs and 4,106 protein groups; 18,158 peptidoforms pass 1% on its PEP q-value, and the repository holds 30,576 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD020539, which was searched in parts (split by plex). The deposit's other part is PXD020539-aav.",
   "page": "datasets/PXD020539-tg.html",
   "json": "datasets/PXD020539-tg.json",
   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD020539-tg.html",

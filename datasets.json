@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "2f51e714880145f0",
+  "catalog_id": "b6f23186d79fb9ba",
   "catalog_version": "19",
   "schema_version": "0.0.19",
   "builder_version": "1.2.0",
-  "built_utc": "2026-12-22T00:12:39+00:00",
+  "built_utc": "2026-12-22T03:16:20+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -11310,11 +11310,65 @@
    "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD051203.json"
   },
   {
+   "dataset_id": "PXD051378-human",
+   "accession": "PXD051378",
+   "split_group": "human",
+   "split_reason": "species",
+   "siblings": [
+    "PXD051378-liver",
+    "PXD051378-lung"
+   ],
+   "title": "DNA-Protein Crosslinks Promote cGAS-STING-driven Premature Aging and Embryonic Lethality",
+   "organisms": [
+    "NCBITaxon:9606"
+   ],
+   "organism_names": [
+    "Homo sapiens"
+   ],
+   "acquisition": "DDA",
+   "quant_method": "label_free",
+   "labelling": "none",
+   "enrichment": [
+    "proximity_labelling"
+   ],
+   "enrichment_mixed": false,
+   "n_runs": 47,
+   "n_samples": 12,
+   "n_psms_1pct": 963825,
+   "n_peptidoforms_1pct": 110484,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 7214,
+   "n_ptm_sites": 38782,
+   "sdrf_status": "partial",
+   "findings_by_severity": {
+    "error": 0,
+    "warning": 7,
+    "info": 2
+   },
+   "finding_codes": [
+    "low_core_use",
+    "occupancy_decoy_groups",
+    "occupancy_not_stored",
+    "peptide_rows_localization_ambiguous",
+    "qc_payload_definition_unknown",
+    "run_counts_missing",
+    "sdrf_partial",
+    "unplaced_ptm_sites",
+    "unresolved_modifications"
+   ],
+   "summary": "PXD051378-human is a DDA label-free dataset (Homo sapiens) with 47 runs, 12 samples and enrichment: proximity_labelling. It was reanalysed with MetaMorpheus 1.1.17. At 1% FDR the search reports 963,825 PSMs and 7,214 protein groups; 110,484 peptidoforms pass 1% on its PEP q-value, and the repository holds 38,782 PTM sites for it. 7 open warnings about it are recorded. It is one part of deposit PXD051378, which was searched in parts (split by species). The deposit's other parts are PXD051378-liver and PXD051378-lung.",
+   "page": "datasets/PXD051378-human.html",
+   "json": "datasets/PXD051378-human.json",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD051378-human.html",
+   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD051378-human.json"
+  },
+  {
    "dataset_id": "PXD051378-liver",
    "accession": "PXD051378",
    "split_group": "liver",
    "split_reason": "plex",
    "siblings": [
+    "PXD051378-human",
     "PXD051378-lung"
    ],
    "title": "DNA-Protein Crosslinks Promote cGAS-STING-driven Premature Aging and Embryonic Lethality",
@@ -11355,7 +11409,7 @@
     "unplaced_ptm_sites",
     "unresolved_modifications"
    ],
-   "summary": "PXD051378-liver is a DDA isobaric dataset (Mus musculus) with 24 runs, 12 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 133,891 PSMs and 6,239 protein groups; 75,454 peptidoforms pass 1% on its PEP q-value, and the repository holds 134,168 PTM sites for it. 5 open warnings about it are recorded. It is one part of deposit PXD051378, which was searched in parts (split by plex). The deposit's other part is PXD051378-lung.",
+   "summary": "PXD051378-liver is a DDA isobaric dataset (Mus musculus) with 24 runs, 12 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 133,891 PSMs and 6,239 protein groups; 75,454 peptidoforms pass 1% on its PEP q-value, and the repository holds 134,168 PTM sites for it. 5 open warnings about it are recorded. It is one part of deposit PXD051378, which was searched in parts (split by plex). The deposit's other parts are PXD051378-human and PXD051378-lung.",
    "page": "datasets/PXD051378-liver.html",
    "json": "datasets/PXD051378-liver.json",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD051378-liver.html",
@@ -11367,6 +11421,7 @@
    "split_group": "lung",
    "split_reason": "plex",
    "siblings": [
+    "PXD051378-human",
     "PXD051378-liver"
    ],
    "title": "DNA-Protein Crosslinks Promote cGAS-STING-driven Premature Aging and Embryonic Lethality",
@@ -11407,7 +11462,7 @@
     "unplaced_ptm_sites",
     "unresolved_modifications"
    ],
-   "summary": "PXD051378-lung is a DDA isobaric dataset (Mus musculus) with 24 runs, 16 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 143,589 PSMs and 7,917 protein groups; 83,872 peptidoforms pass 1% on its PEP q-value, and the repository holds 148,882 PTM sites for it. 5 open warnings about it are recorded. It is one part of deposit PXD051378, which was searched in parts (split by plex). The deposit's other part is PXD051378-liver.",
+   "summary": "PXD051378-lung is a DDA isobaric dataset (Mus musculus) with 24 runs, 16 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 143,589 PSMs and 7,917 protein groups; 83,872 peptidoforms pass 1% on its PEP q-value, and the repository holds 148,882 PTM sites for it. 5 open warnings about it are recorded. It is one part of deposit PXD051378, which was searched in parts (split by plex). The deposit's other parts are PXD051378-human and PXD051378-liver.",
    "page": "datasets/PXD051378-lung.html",
    "json": "datasets/PXD051378-lung.json",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD051378-lung.html",
@@ -15763,11 +15818,13 @@
   {
    "accession": "PXD051378",
    "dataset_ids": [
+    "PXD051378-human",
     "PXD051378-liver",
     "PXD051378-lung"
    ],
    "split_reasons": [
-    "plex"
+    "plex",
+    "species"
    ],
    "page": "datasets/PXD051378.html",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD051378.html"

@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "aab786d9b4146248",
+  "catalog_id": "0a7abe476c6aabbe",
   "catalog_version": "19",
   "schema_version": "0.0.19",
   "builder_version": "1.2.0",
-  "built_utc": "2026-12-23T03:21:49+00:00",
+  "built_utc": "2026-12-23T09:31:23+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -992,28 +992,31 @@
    "enrichment_mixed": false,
    "n_runs": 12,
    "n_samples": 12,
-   "n_psms_1pct": 22417,
-   "n_peptidoforms_1pct": 3745,
-   "confidence_rule": "q_value_and_notch",
-   "n_protein_groups_1pct": 781,
-   "n_ptm_sites": 1827,
-   "sdrf_status": "absent",
+   "n_psms_1pct": 28004,
+   "n_peptidoforms_1pct": 5291,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 1138,
+   "n_ptm_sites": 1428,
+   "sdrf_status": "trusted",
    "findings_by_severity": {
     "error": 0,
-    "warning": 7,
-    "info": 1
+    "warning": 9,
+    "info": 2
    },
    "finding_codes": [
-    "count_mismatch",
     "cysteine_poor",
     "high_contamination",
     "low_core_use",
-    "no_sdrf",
     "occupancy_decoy_groups",
     "occupancy_not_stored",
-    "unplaced_ptm_sites"
+    "peptide_rows_localization_ambiguous",
+    "qc_payload_definition_unknown",
+    "run_counts_missing",
+    "sdrf_skeleton",
+    "unplaced_ptm_sites",
+    "unresolved_modifications"
    ],
-   "summary": "PXD007049 is a DDA label-free dataset (Homo sapiens) with 12 runs, 12 samples and enrichment: affinity_purification. It was reanalysed with MetaMorpheus 1.1.12. At 1% FDR the search reports 22,417 PSMs and 781 protein groups; 3,745 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 1,827 PTM sites for it. 7 open warnings about it are recorded.",
+   "summary": "PXD007049 is a DDA label-free dataset (Homo sapiens) with 12 runs, 12 samples and enrichment: affinity_purification. It was reanalysed with MetaMorpheus 1.1.17. At 1% FDR the search reports 28,004 PSMs and 1,138 protein groups; 5,291 peptidoforms pass 1% on its PEP q-value, and the repository holds 1,428 PTM sites for it. 9 open warnings about it are recorded.",
    "page": "datasets/PXD007049.html",
    "json": "datasets/PXD007049.json",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD007049.html",

@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "0a7abe476c6aabbe",
+  "catalog_id": "b1e71e8ea706b47e",
   "catalog_version": "19",
   "schema_version": "0.0.19",
-  "builder_version": "1.2.0",
-  "built_utc": "2026-12-23T09:31:23+00:00",
+  "builder_version": "1.4.0",
+  "built_utc": "2026-12-24T02:57:40+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -40,9 +40,7 @@
   "n_ptm_sites": 28863,
   "n_quant_values": 633152,
   "n_open_findings": 4,
-  "restrictions": [
-   "quantitation"
-  ],
+  "restrictions": [],
   "split_reason": null,
   "instruments": null,
   "search_database": "UP000000589_all_genecentric_2026_03_agingPTM-v8.xml",

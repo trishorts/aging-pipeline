@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "15366f1dc4f0d16e",
+  "catalog_id": "2895ad2025f60429",
   "catalog_version": "21",
   "schema_version": "0.0.19",
   "builder_version": "1.5.0",
-  "built_utc": "2026-12-25T10:25:30+00:00",
+  "built_utc": "2026-12-25T16:24:10+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -736,100 +736,6 @@
    "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD006576.json"
   },
   {
-   "dataset_id": "PXD006578",
-   "accession": "PXD006578",
-   "split_group": null,
-   "split_reason": null,
-   "title": "Aging-related proteome alterations in B cells may predispose for chronic lymphocytic leukemia - cytoplasmic proteins of CLL cells",
-   "organisms": [
-    "NCBITaxon:9606"
-   ],
-   "organism_names": [
-    "Homo sapiens"
-   ],
-   "acquisition": "DDA",
-   "quant_method": "label_free",
-   "labelling": "none",
-   "enrichment": [
-    "none"
-   ],
-   "enrichment_mixed": false,
-   "n_runs": 18,
-   "n_samples": 18,
-   "n_psms_1pct": 671443,
-   "n_peptidoforms_1pct": 69065,
-   "confidence_rule": "q_value_and_notch",
-   "n_protein_groups_1pct": 6127,
-   "n_ptm_sites": 33985,
-   "sdrf_status": "absent",
-   "findings_by_severity": {
-    "error": 0,
-    "warning": 6,
-    "info": 1
-   },
-   "finding_codes": [
-    "count_mismatch",
-    "high_contamination",
-    "no_sdrf",
-    "occupancy_decoy_groups",
-    "occupancy_not_stored",
-    "peptide_rows_localization_ambiguous",
-    "unplaced_ptm_sites"
-   ],
-   "summary": "PXD006578 is a DDA label-free dataset (Homo sapiens) with 18 runs, 18 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.13. At 1% FDR the search reports 671,443 PSMs and 6,127 protein groups; 69,065 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 33,985 PTM sites for it. 6 open warnings about it are recorded.",
-   "page": "datasets/PXD006578.html",
-   "json": "datasets/PXD006578.json",
-   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD006578.html",
-   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD006578.json"
-  },
-  {
-   "dataset_id": "PXD006589",
-   "accession": "PXD006589",
-   "split_group": null,
-   "split_reason": null,
-   "title": "Aging-related proteome alterations in B cells may predispose for chronic lymphocytic leukemia - nuclear proteins of CLL cells",
-   "organisms": [
-    "NCBITaxon:9606"
-   ],
-   "organism_names": [
-    "Homo sapiens"
-   ],
-   "acquisition": "DDA",
-   "quant_method": "label_free",
-   "labelling": "none",
-   "enrichment": [
-    "none"
-   ],
-   "enrichment_mixed": false,
-   "n_runs": 18,
-   "n_samples": 18,
-   "n_psms_1pct": 546673,
-   "n_peptidoforms_1pct": 54505,
-   "confidence_rule": "q_value_and_notch",
-   "n_protein_groups_1pct": 5244,
-   "n_ptm_sites": 27252,
-   "sdrf_status": "absent",
-   "findings_by_severity": {
-    "error": 0,
-    "warning": 6,
-    "info": 1
-   },
-   "finding_codes": [
-    "count_mismatch",
-    "low_core_use",
-    "no_sdrf",
-    "occupancy_decoy_groups",
-    "occupancy_not_stored",
-    "peptide_rows_localization_ambiguous",
-    "unplaced_ptm_sites"
-   ],
-   "summary": "PXD006589 is a DDA label-free dataset (Homo sapiens) with 18 runs, 18 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.13. At 1% FDR the search reports 546,673 PSMs and 5,244 protein groups; 54,505 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 27,252 PTM sites for it. 6 open warnings about it are recorded.",
-   "page": "datasets/PXD006589.html",
-   "json": "datasets/PXD006589.json",
-   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD006589.html",
-   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD006589.json"
-  },
-  {
    "dataset_id": "PXD006743",
    "accession": "PXD006743",
    "split_group": null,
@@ -1188,27 +1094,29 @@
    ],
    "enrichment_mixed": false,
    "n_runs": 18,
-   "n_samples": 18,
-   "n_psms_1pct": 937570,
-   "n_peptidoforms_1pct": 63990,
-   "confidence_rule": "q_value_and_notch",
-   "n_protein_groups_1pct": 5614,
-   "n_ptm_sites": 40949,
-   "sdrf_status": "absent",
+   "n_samples": 9,
+   "n_psms_1pct": 1095148,
+   "n_peptidoforms_1pct": 78979,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 7792,
+   "n_ptm_sites": 36385,
+   "sdrf_status": "trusted",
    "findings_by_severity": {
     "error": 0,
-    "warning": 4,
+    "warning": 6,
     "info": 2
    },
    "finding_codes": [
-    "collapsed_duplicate_rows",
-    "count_mismatch",
-    "no_sdrf",
     "occupancy_decoy_groups",
     "occupancy_not_stored",
-    "unplaced_ptm_sites"
+    "peptide_rows_localization_ambiguous",
+    "qc_payload_definition_unknown",
+    "run_counts_missing",
+    "sdrf_uncoded",
+    "unplaced_ptm_sites",
+    "unresolved_modifications"
    ],
-   "summary": "PXD008050 is a DDA label-free dataset (Homo sapiens) with 18 runs, 18 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.12. At 1% FDR the search reports 937,570 PSMs and 5,614 protein groups; 63,990 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 40,949 PTM sites for it. 4 open warnings about it are recorded.",
+   "summary": "PXD008050 is a DDA label-free dataset (Homo sapiens) with 18 runs, 9 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.18. At 1% FDR the search reports 1,095,148 PSMs and 7,792 protein groups; 78,979 peptidoforms pass 1% on its PEP q-value, and the repository holds 36,385 PTM sites for it. 6 open warnings about it are recorded.",
    "page": "datasets/PXD008050.html",
    "json": "datasets/PXD008050.json",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD008050.html",
@@ -1378,29 +1286,30 @@
    ],
    "enrichment_mixed": false,
    "n_runs": 57,
-   "n_samples": 57,
-   "n_psms_1pct": 195142,
-   "n_peptidoforms_1pct": 12844,
-   "confidence_rule": "q_value_and_notch",
-   "n_protein_groups_1pct": 1711,
-   "n_ptm_sites": 5753,
-   "sdrf_status": "absent",
+   "n_samples": 12,
+   "n_psms_1pct": 208126,
+   "n_peptidoforms_1pct": 19014,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 2559,
+   "n_ptm_sites": 5611,
+   "sdrf_status": "trusted",
    "findings_by_severity": {
     "error": 0,
     "warning": 7,
-    "info": 1
+    "info": 2
    },
    "finding_codes": [
-    "high_contamination",
     "low_core_use",
     "low_id_rate",
     "mbr_kept_exceeds_msms",
-    "no_sdrf",
     "occupancy_decoy_groups",
     "occupancy_not_stored",
+    "peptide_rows_localization_ambiguous",
+    "qc_payload_definition_unknown",
+    "run_counts_missing",
     "unplaced_ptm_sites"
    ],
-   "summary": "PXD009212 is a DDA label-free dataset (Rattus norvegicus) with 57 runs, 57 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.12. At 1% FDR the search reports 195,142 PSMs and 1,711 protein groups; 12,844 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 5,753 PTM sites for it. 7 open warnings about it are recorded.",
+   "summary": "PXD009212 is a DDA label-free dataset (Rattus norvegicus) with 57 runs, 12 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.18. At 1% FDR the search reports 208,126 PSMs and 2,559 protein groups; 19,014 peptidoforms pass 1% on its PEP q-value, and the repository holds 5,611 PTM sites for it. 7 open warnings about it are recorded.",
    "page": "datasets/PXD009212.html",
    "json": "datasets/PXD009212.json",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD009212.html",
@@ -1472,28 +1381,29 @@
    "enrichment_mixed": false,
    "n_runs": 17,
    "n_samples": 17,
-   "n_psms_1pct": 4868,
-   "n_peptidoforms_1pct": 391,
-   "confidence_rule": "q_value_and_notch",
-   "n_protein_groups_1pct": 57,
-   "n_ptm_sites": 580,
+   "n_psms_1pct": 6017,
+   "n_peptidoforms_1pct": 733,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 107,
+   "n_ptm_sites": 463,
    "sdrf_status": "trusted",
    "findings_by_severity": {
     "error": 0,
-    "warning": 7,
+    "warning": 8,
     "info": 1
    },
    "finding_codes": [
     "calibration_failed",
     "high_contamination",
-    "low_core_use",
     "low_id_rate",
-    "occupancy_decoy_groups",
     "occupancy_not_stored",
+    "peptide_rows_localization_ambiguous",
+    "qc_payload_definition_unknown",
+    "run_counts_missing",
     "sdrf_uncoded",
     "unplaced_ptm_sites"
    ],
-   "summary": "PXD011314 is a DDA label-free dataset (Homo sapiens) with 17 runs, 17 samples and enrichment: chemical_probe. It was reanalysed with MetaMorpheus 1.1.12. At 1% FDR the search reports 4,868 PSMs and 57 protein groups; 391 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 580 PTM sites for it. 7 open warnings about it are recorded.",
+   "summary": "PXD011314 is a DDA label-free dataset (Homo sapiens) with 17 runs, 17 samples and enrichment: chemical_probe. It was reanalysed with MetaMorpheus 1.1.18. At 1% FDR the search reports 6,017 PSMs and 107 protein groups; 733 peptidoforms pass 1% on its PEP q-value, and the repository holds 463 PTM sites for it. 8 open warnings about it are recorded.",
    "page": "datasets/PXD011314.html",
    "json": "datasets/PXD011314.json",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD011314.html",
@@ -6100,56 +6010,6 @@
    "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD027464.json"
   },
   {
-   "dataset_id": "PXD027490",
-   "accession": "PXD027490",
-   "split_group": null,
-   "split_reason": null,
-   "title": "Induction of muscle atrophy by tumor and dexamethasone regulates a distinct set of proteins from atrophy caused by aging",
-   "organisms": [
-    "NCBITaxon:10090"
-   ],
-   "organism_names": [
-    "Mus musculus"
-   ],
-   "acquisition": "DDA",
-   "quant_method": "isobaric",
-   "labelling": "TMT",
-   "enrichment": [
-    "none"
-   ],
-   "enrichment_mixed": false,
-   "n_runs": 49,
-   "n_samples": 784,
-   "n_psms_1pct": 191859,
-   "n_peptidoforms_1pct": 47527,
-   "confidence_rule": "q_value_and_notch",
-   "n_protein_groups_1pct": 5238,
-   "n_ptm_sites": 88633,
-   "sdrf_status": "absent",
-   "findings_by_severity": {
-    "error": 0,
-    "warning": 7,
-    "info": 3
-   },
-   "finding_codes": [
-    "count_mismatch",
-    "isobaric_reference_channels",
-    "low_core_use",
-    "low_id_rate",
-    "no_channel_design",
-    "no_sdrf",
-    "occupancy_not_ingested",
-    "run_counts_missing",
-    "unplaced_ptm_sites",
-    "unresolved_modifications"
-   ],
-   "summary": "PXD027490 is a DDA isobaric dataset (Mus musculus) with 49 runs, 784 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.14. At 1% FDR the search reports 191,859 PSMs and 5,238 protein groups; 47,527 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 88,633 PTM sites for it. 7 open warnings about it are recorded.",
-   "page": "datasets/PXD027490.html",
-   "json": "datasets/PXD027490.json",
-   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD027490.html",
-   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD027490.json"
-  },
-  {
    "dataset_id": "PXD027526-human",
    "accession": "PXD027526",
    "split_group": "human",
@@ -6635,54 +6495,6 @@
    "json": "datasets/PXD028157.json",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD028157.html",
    "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD028157.json"
-  },
-  {
-   "dataset_id": "PXD028531",
-   "accession": "PXD028531",
-   "split_group": null,
-   "split_reason": null,
-   "title": "Trans cohorts metabolic reprograming towards glutaminolysis in long-term successfully treated HIV-Infection: potential role in accelerated aging and latency reversal",
-   "organisms": [
-    "NCBITaxon:9606"
-   ],
-   "organism_names": [
-    "Homo sapiens"
-   ],
-   "acquisition": "DDA",
-   "quant_method": "isobaric",
-   "labelling": "TMT",
-   "enrichment": [
-    "none"
-   ],
-   "enrichment_mixed": false,
-   "n_runs": 36,
-   "n_samples": 27,
-   "n_psms_1pct": 501939,
-   "n_peptidoforms_1pct": 102987,
-   "confidence_rule": "q_value_and_notch",
-   "n_protein_groups_1pct": 7481,
-   "n_ptm_sites": 195448,
-   "sdrf_status": "trusted",
-   "findings_by_severity": {
-    "error": 0,
-    "warning": 5,
-    "info": 3
-   },
-   "finding_codes": [
-    "count_mismatch",
-    "isobaric_reference_channels",
-    "low_core_use",
-    "no_channel_design",
-    "occupancy_not_ingested",
-    "run_counts_missing",
-    "sdrf_uncoded",
-    "unplaced_ptm_sites"
-   ],
-   "summary": "PXD028531 is a DDA isobaric dataset (Homo sapiens) with 36 runs, 27 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.14. At 1% FDR the search reports 501,939 PSMs and 7,481 protein groups; 102,987 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 195,448 PTM sites for it. 5 open warnings about it are recorded.",
-   "page": "datasets/PXD028531.html",
-   "json": "datasets/PXD028531.json",
-   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD028531.html",
-   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD028531.json"
   },
   {
    "dataset_id": "PXD028590",
@@ -7475,26 +7287,29 @@
    "enrichment_mixed": false,
    "n_runs": 9,
    "n_samples": 9,
-   "n_psms_1pct": 29476,
-   "n_peptidoforms_1pct": 3084,
-   "confidence_rule": "q_value_and_notch",
-   "n_protein_groups_1pct": 1318,
-   "n_ptm_sites": 2817,
-   "sdrf_status": "absent",
+   "n_psms_1pct": 56226,
+   "n_peptidoforms_1pct": 5071,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 1697,
+   "n_ptm_sites": 5259,
+   "sdrf_status": "trusted",
    "findings_by_severity": {
     "error": 0,
-    "warning": 5,
-    "info": 1
+    "warning": 7,
+    "info": 2
    },
    "finding_codes": [
     "low_core_use",
-    "low_id_rate",
-    "no_sdrf",
     "occupancy_decoy_groups",
     "occupancy_not_stored",
-    "unplaced_ptm_sites"
+    "peptide_rows_localization_ambiguous",
+    "qc_payload_definition_unknown",
+    "run_counts_missing",
+    "sdrf_uncoded",
+    "unplaced_ptm_sites",
+    "unresolved_modifications"
    ],
-   "summary": "PXD033430 is a DDA label-free dataset (Mus musculus) with 9 runs, 9 samples and enrichment: acetyl. It was reanalysed with MetaMorpheus 1.1.12. At 1% FDR the search reports 29,476 PSMs and 1,318 protein groups; 3,084 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 2,817 PTM sites for it. 5 open warnings about it are recorded.",
+   "summary": "PXD033430 is a DDA label-free dataset (Mus musculus) with 9 runs, 9 samples and enrichment: acetyl. It was reanalysed with MetaMorpheus 1.1.17. At 1% FDR the search reports 56,226 PSMs and 1,697 protein groups; 5,071 peptidoforms pass 1% on its PEP q-value, and the repository holds 5,259 PTM sites for it. 7 open warnings about it are recorded.",
    "page": "datasets/PXD033430.html",
    "json": "datasets/PXD033430.json",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD033430.html",
@@ -7854,28 +7669,27 @@
    "enrichment_mixed": false,
    "n_runs": 14,
    "n_samples": 14,
-   "n_psms_1pct": 223143,
-   "n_peptidoforms_1pct": 23287,
-   "confidence_rule": "q_value_and_notch",
-   "n_protein_groups_1pct": 1887,
-   "n_ptm_sites": 16884,
-   "sdrf_status": "absent",
+   "n_psms_1pct": 235349,
+   "n_peptidoforms_1pct": 24639,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 2362,
+   "n_ptm_sites": 13885,
+   "sdrf_status": "trusted",
    "findings_by_severity": {
     "error": 0,
-    "warning": 6,
+    "warning": 5,
     "info": 2
    },
    "finding_codes": [
-    "collapsed_duplicate_rows",
-    "count_mismatch",
     "cysteine_poor",
-    "low_core_use",
-    "no_sdrf",
     "occupancy_decoy_groups",
     "occupancy_not_stored",
+    "peptide_rows_localization_ambiguous",
+    "qc_payload_definition_unknown",
+    "run_counts_missing",
     "unplaced_ptm_sites"
    ],
-   "summary": "PXD035171 is a DDA label-free dataset (Mus musculus) with 14 runs, 14 samples and enrichment: phospho. It was reanalysed with MetaMorpheus 1.1.12. At 1% FDR the search reports 223,143 PSMs and 1,887 protein groups; 23,287 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 16,884 PTM sites for it. 6 open warnings about it are recorded.",
+   "summary": "PXD035171 is a DDA label-free dataset (Mus musculus) with 14 runs, 14 samples and enrichment: phospho. It was reanalysed with MetaMorpheus 1.1.18. At 1% FDR the search reports 235,349 PSMs and 2,362 protein groups; 24,639 peptidoforms pass 1% on its PEP q-value, and the repository holds 13,885 PTM sites for it. 5 open warnings about it are recorded.",
    "page": "datasets/PXD035171.html",
    "json": "datasets/PXD035171.json",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD035171.html",
@@ -8283,26 +8097,28 @@
    "enrichment_mixed": false,
    "n_runs": 12,
    "n_samples": 12,
-   "n_psms_1pct": 303336,
-   "n_peptidoforms_1pct": 15627,
-   "confidence_rule": "q_value_and_notch",
-   "n_protein_groups_1pct": 2283,
-   "n_ptm_sites": 9419,
-   "sdrf_status": "absent",
+   "n_psms_1pct": 448042,
+   "n_peptidoforms_1pct": 27816,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 2804,
+   "n_ptm_sites": 10925,
+   "sdrf_status": "trusted",
    "findings_by_severity": {
     "error": 0,
-    "warning": 5,
-    "info": 1
+    "warning": 6,
+    "info": 2
    },
    "finding_codes": [
-    "count_mismatch",
     "low_core_use",
-    "no_sdrf",
     "occupancy_decoy_groups",
     "occupancy_not_stored",
-    "unplaced_ptm_sites"
+    "peptide_rows_localization_ambiguous",
+    "qc_payload_definition_unknown",
+    "run_counts_missing",
+    "unplaced_ptm_sites",
+    "unresolved_modifications"
    ],
-   "summary": "PXD037230 is a DDA label-free dataset (Mus musculus) with 12 runs, 12 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.12. At 1% FDR the search reports 303,336 PSMs and 2,283 protein groups; 15,627 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 9,419 PTM sites for it. 5 open warnings about it are recorded.",
+   "summary": "PXD037230 is a DDA label-free dataset (Mus musculus) with 12 runs, 12 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.17. At 1% FDR the search reports 448,042 PSMs and 2,804 protein groups; 27,816 peptidoforms pass 1% on its PEP q-value, and the repository holds 10,925 PTM sites for it. 6 open warnings about it are recorded.",
    "page": "datasets/PXD037230.html",
    "json": "datasets/PXD037230.json",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD037230.html",
@@ -10366,12 +10182,12 @@
    "enrichment_mixed": false,
    "n_runs": 25,
    "n_samples": 25,
-   "n_psms_1pct": 285043,
-   "n_peptidoforms_1pct": 37623,
-   "confidence_rule": "q_value_and_notch",
-   "n_protein_groups_1pct": 4166,
-   "n_ptm_sites": 17804,
-   "sdrf_status": "absent",
+   "n_psms_1pct": 376610,
+   "n_peptidoforms_1pct": 56305,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 6006,
+   "n_ptm_sites": 17846,
+   "sdrf_status": "trusted",
    "findings_by_severity": {
     "error": 0,
     "warning": 9,
@@ -10379,18 +10195,18 @@
    },
    "finding_codes": [
     "calibration_failed",
-    "collapsed_duplicate_rows",
-    "count_mismatch",
     "high_contamination",
     "low_core_use",
-    "low_id_rate",
     "mbr_kept_exceeds_msms",
-    "no_sdrf",
     "occupancy_decoy_groups",
     "occupancy_not_stored",
+    "peptide_rows_localization_ambiguous",
+    "qc_payload_definition_unknown",
+    "run_counts_missing",
+    "spectral_library",
     "unplaced_ptm_sites"
    ],
-   "summary": "PXD044996 is a DDA label-free dataset (Mus musculus) with 25 runs, 25 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.12. At 1% FDR the search reports 285,043 PSMs and 4,166 protein groups; 37,623 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 17,804 PTM sites for it. 9 open warnings about it are recorded.",
+   "summary": "PXD044996 is a DDA label-free dataset (Mus musculus) with 25 runs, 25 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.18. At 1% FDR the search reports 376,610 PSMs and 6,006 protein groups; 56,305 peptidoforms pass 1% on its PEP q-value, and the repository holds 17,846 PTM sites for it. 9 open warnings about it are recorded.",
    "page": "datasets/PXD044996.html",
    "json": "datasets/PXD044996.json",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD044996.html",
@@ -10644,56 +10460,6 @@
    "json": "datasets/PXD045821.json",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD045821.html",
    "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD045821.json"
-  },
-  {
-   "dataset_id": "PXD045861",
-   "accession": "PXD045861",
-   "split_group": null,
-   "split_reason": null,
-   "title": "Myelin-axon interface disruption uncovered by subcellular proteomics and imaging of Alzheimer’s human brain",
-   "organisms": [
-    "NCBITaxon:9606"
-   ],
-   "organism_names": [
-    "Homo sapiens"
-   ],
-   "acquisition": "DDA",
-   "quant_method": "label_free",
-   "labelling": "none",
-   "enrichment": [
-    "proximity_labelling"
-   ],
-   "enrichment_mixed": false,
-   "n_runs": 20,
-   "n_samples": 1,
-   "n_psms_1pct": 312904,
-   "n_peptidoforms_1pct": 10572,
-   "confidence_rule": "q_value_and_notch",
-   "n_protein_groups_1pct": 2682,
-   "n_ptm_sites": 10588,
-   "sdrf_status": "partial",
-   "findings_by_severity": {
-    "error": 0,
-    "warning": 9,
-    "info": 1
-   },
-   "finding_codes": [
-    "count_mismatch",
-    "high_contamination",
-    "low_core_use",
-    "low_id_rate",
-    "occupancy_decoy_groups",
-    "occupancy_not_stored",
-    "peptide_rows_localization_ambiguous",
-    "sdrf_partial",
-    "sdrf_skeleton",
-    "unplaced_ptm_sites"
-   ],
-   "summary": "PXD045861 is a DDA label-free dataset (Homo sapiens) with 20 runs, 1 sample and enrichment: proximity_labelling. It was reanalysed with MetaMorpheus 1.1.13. At 1% FDR the search reports 312,904 PSMs and 2,682 protein groups; 10,572 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 10,588 PTM sites for it. 9 open warnings about it are recorded.",
-   "page": "datasets/PXD045861.html",
-   "json": "datasets/PXD045861.json",
-   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD045861.html",
-   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD045861.json"
   },
   {
    "dataset_id": "PXD045887",
@@ -11803,56 +11569,6 @@
    "json": "datasets/PXD053288.json",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD053288.html",
    "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD053288.json"
-  },
-  {
-   "dataset_id": "PXD053611",
-   "accession": "PXD053611",
-   "split_group": null,
-   "split_reason": null,
-   "title": "Targeting Senescent Stem-Like Subpopulations in Philadelphia Chromosome-Like Acute Lymphoblastic Leukemia",
-   "organisms": [
-    "NCBITaxon:10090"
-   ],
-   "organism_names": [
-    "Mus musculus"
-   ],
-   "acquisition": "DDA",
-   "quant_method": "isobaric",
-   "labelling": "TMT",
-   "enrichment": [
-    "phospho"
-   ],
-   "enrichment_mixed": false,
-   "n_runs": 26,
-   "n_samples": 416,
-   "n_psms_1pct": 119179,
-   "n_peptidoforms_1pct": 18751,
-   "confidence_rule": "q_value_and_notch",
-   "n_protein_groups_1pct": 3737,
-   "n_ptm_sites": 40937,
-   "sdrf_status": "absent",
-   "findings_by_severity": {
-    "error": 0,
-    "warning": 6,
-    "info": 4
-   },
-   "finding_codes": [
-    "calibration_failed",
-    "isobaric_files_uncalibrated",
-    "isobaric_reference_channels",
-    "low_id_rate",
-    "no_channel_design",
-    "no_sdrf",
-    "occupancy_not_ingested",
-    "run_counts_missing",
-    "unplaced_ptm_sites",
-    "unresolved_modifications"
-   ],
-   "summary": "PXD053611 is a DDA isobaric dataset (Mus musculus) with 26 runs, 416 samples and enrichment: phospho. It was reanalysed with MetaMorpheus 1.1.14. At 1% FDR the search reports 119,179 PSMs and 3,737 protein groups; 18,751 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 40,937 PTM sites for it. 6 open warnings about it are recorded.",
-   "page": "datasets/PXD053611.html",
-   "json": "datasets/PXD053611.json",
-   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD053611.html",
-   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD053611.json"
   },
   {
    "dataset_id": "PXD053698",
@@ -14222,27 +13938,29 @@
    "enrichment_mixed": false,
    "n_runs": 12,
    "n_samples": 12,
-   "n_psms_1pct": 1510240,
-   "n_peptidoforms_1pct": 48026,
-   "confidence_rule": "q_value_and_notch",
-   "n_protein_groups_1pct": 5016,
-   "n_ptm_sites": 45258,
+   "n_psms_1pct": 2122886,
+   "n_peptidoforms_1pct": 80405,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 7347,
+   "n_ptm_sites": 43585,
    "sdrf_status": "trusted",
    "findings_by_severity": {
     "error": 0,
-    "warning": 6,
+    "warning": 7,
     "info": 2
    },
    "finding_codes": [
-    "collapsed_duplicate_rows",
-    "count_mismatch",
     "high_contamination",
     "occupancy_decoy_groups",
     "occupancy_not_stored",
+    "peptide_rows_localization_ambiguous",
+    "qc_payload_definition_unknown",
+    "run_counts_missing",
     "sdrf_uncoded",
-    "unplaced_ptm_sites"
+    "unplaced_ptm_sites",
+    "unresolved_modifications"
    ],
-   "summary": "PXD067102 is a DDA label-free dataset (Mus musculus) with 12 runs, 12 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.12. At 1% FDR the search reports 1,510,240 PSMs and 5,016 protein groups; 48,026 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 45,258 PTM sites for it. 6 open warnings about it are recorded.",
+   "summary": "PXD067102 is a DDA label-free dataset (Mus musculus) with 12 runs, 12 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.18. At 1% FDR the search reports 2,122,886 PSMs and 7,347 protein groups; 80,405 peptidoforms pass 1% on its PEP q-value, and the repository holds 43,585 PTM sites for it. 7 open warnings about it are recorded.",
    "page": "datasets/PXD067102.html",
    "json": "datasets/PXD067102.json",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD067102.html",

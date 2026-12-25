@@ -19,11 +19,11 @@
  "name": "PXD033430 reanalysis: Dysregulated cellular redox status during hyperammonemia causes mitochondrial dysfunction by inhibiting sirtuin mediated",
  "identifier": [
   "PXD033430",
-  "datarepo:bundle:c50648e60e976bc3"
+  "datarepo:bundle:43e40c032272fa7e"
  ],
- "description": "PXD033430 is a DDA label-free dataset (Mus musculus) with 9 runs, 9 samples and enrichment: acetyl. It was reanalysed with MetaMorpheus 1.1.12. At 1% FDR the search reports 29,476 PSMs and 1,318 protein groups; 3,084 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 2,817 PTM sites for it. 5 open warnings about it are recorded.",
- "version": "c50648e60e976bc3",
- "dateModified": "2026-11-27T00:59:03+00:00",
+ "description": "PXD033430 is a DDA label-free dataset (Mus musculus) with 9 runs, 9 samples and enrichment: acetyl. It was reanalysed with MetaMorpheus 1.1.17. At 1% FDR the search reports 56,226 PSMs and 1,697 protein groups; 5,071 peptidoforms pass 1% on its PEP q-value, and the repository holds 5,259 PTM sites for it. 7 open warnings about it are recorded.",
+ "version": "43e40c032272fa7e",
+ "dateModified": "2026-12-25T12:23:11+00:00",
  "keywords": [
   "proteomics",
   "mass spectrometry",
@@ -47,7 +47,7 @@
  },
  "includedInDataCatalog": {
   "@type": "DataCatalog",
-  "name": "datarepo catalog 15366f1dc4f0d16e",
+  "name": "datarepo catalog 2895ad2025f60429",
   "url": "https://trishorts.github.io/aging-pipeline/index.html"
  }
 }
@@ -61,27 +61,30 @@
 </header>
 <main>
 <div class="generated"><span class="label">Generated summary</span>
-PXD033430 is a DDA label-free dataset (Mus musculus) with 9 runs, 9 samples and enrichment: acetyl. It was reanalysed with MetaMorpheus 1.1.12. At 1% FDR the search reports 29,476 PSMs and 1,318 protein groups; 3,084 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 2,817 PTM sites for it. 5 open warnings about it are recorded.
+PXD033430 is a DDA label-free dataset (Mus musculus) with 9 runs, 9 samples and enrichment: acetyl. It was reanalysed with MetaMorpheus 1.1.17. At 1% FDR the search reports 56,226 PSMs and 1,697 protein groups; 5,071 peptidoforms pass 1% on its PEP q-value, and the repository holds 5,259 PTM sites for it. 7 open warnings about it are recorded.
 <br><span class="note">Written from catalog fields only (D17), with no model involved. It says nothing the tables below do not.</span></div>
 
 <h2>Open findings</h2>
-<p><strong>Recorded against this dataset: 0 errors, 5 warnings and 1 for information</strong></p>
-<div class="finding warning"><span class="code">low_core_use</span> <span class="note">warning</span><br>8.48 avg cores of 32 allowed (S5)</div>
-<div class="finding warning"><span class="code">low_id_rate</span> <span class="note">warning</span><br>The search identified an unusually small fraction of the MS2 spectra. Treat absence of a protein in this dataset as weak evidence. Producer&#x27;s note: 29476/232385 = 12.68% of MS2 identified (S3)</div>
-<div class="finding warning"><span class="code">no_sdrf</span> <span class="note">warning</span><br>No SDRF was found for this dataset, so each run was given a synthetic sample of its own. There is no sample metadata: treat every sample as unannotated.</div>
-<div class="finding warning"><span class="code">occupancy_not_stored</span> <span class="note">warning</span><br>Of 5281 occupancy entries MetaMorpheus wrote, some are not in ptm_stoichiometry: 473 site not in ptm_sites. &#x27;site not in ptm_sites&#x27; means the entry&#x27;s site has no ptm_sites row to key on; &#x27;not determinable&#x27; means a cell&#x27;s segments could not be assigned to its accessions from the sequences (QuantProject DEF-OCC-ACCESSION), which is never guessed. Absence of a row for these sites is therefore not NA. A &#x27;duplicate&#x27; is a second entry for a (site, run) that already has a row: one with identical values loses nothing; one with DIFFERENT values means MetaMorpheus wrote two answers and the first in file order was stored (examples in bundle.json occupancy.differing_duplicates; which one should be stored is QuantProject&#x27;s to define).</div>
-<div class="finding warning"><span class="code">unplaced_ptm_sites</span> <span class="note">warning</span><br>Some modifications on peptides shared between proteins were not written to ptm_sites for one or more of those proteins, because the peptide could not be located in that protein&#x27;s sequence and the producer&#x27;s residue spans cannot be paired with its accessions. Of the (PSM, protein) pairs affected: 127 named a protein that does not contain the stored peptide -- typically a PSM ambiguous between peptide sequences (level 4 or 5), where this protein carries a different candidate than the first, which is the one stored. Sites on the other proteins of the same PSMs are written. Counts are in bundle.json under protein_databases.</div>
-<div class="finding info"><span class="code">occupancy_decoy_groups</span> <span class="note">info</span><br>14 occupancy entries on decoy protein groups were not stored: MetaMorpheus computes them, and they are FDR machinery, not biology.</div>
+<p><strong>Recorded against this dataset: 0 errors, 7 warnings and 2 for information</strong></p>
+<div class="finding warning"><span class="code">low_core_use</span> <span class="note">warning</span><br>15.49 avg cores of 32 allowed (S5)</div>
+<div class="finding warning"><span class="code">occupancy_not_stored</span> <span class="note">warning</span><br>Of 8183 occupancy entries MetaMorpheus wrote, some are not in ptm_stoichiometry: 441 site not in ptm_sites. &#x27;site not in ptm_sites&#x27; means the entry&#x27;s site has no ptm_sites row to key on; &#x27;not determinable&#x27; means a cell&#x27;s segments could not be assigned to its accessions from the sequences (QuantProject DEF-OCC-ACCESSION), which is never guessed. Absence of a row for these sites is therefore not NA. A &#x27;duplicate&#x27; is a second entry for a (site, run) that already has a row: one with identical values loses nothing; one with DIFFERENT values means MetaMorpheus wrote two answers and the first in file order was stored (examples in bundle.json occupancy.differing_duplicates; which one should be stored is QuantProject&#x27;s to define).</div>
+<div class="finding warning"><span class="code">peptide_rows_localization_ambiguous</span> <span class="note">warning</span><br>3 row(s) of AllQuantifiedPeptides.tsv name several full sequences, joined by `|`: a peptide whose modification site the search did not settle (MetaMorpheus #2917). Their 20 value(s) are not stored, since storing them under one of the sequences would place them on a site the search never decided. The PSMs behind them are in `psms`. E.g. `KK[Common Biological:Acetylation on K]WNLDELPKFEK|K[Common Biological:Acetylation on K]KWNLDELPKFEK`, `NRLDYHISVQNMM[Common Variable:Oxidation on M]R|NRLDYHISVQNM[Common Variable:Oxidation on M]MR`, `SPS[UniProt:Phosphoserine on S]WEPFRDWYPAHSR|S[UniProt:Phosphoserine on S]PSWEPFRDWYPAHSR`.</div>
+<div class="finding warning"><span class="code">qc_payload_definition_unknown</span> <span class="note">warning</span><br>The QC payload in `05_qc` counts `psms` under `pxreprise:DEF-PSM-1PCT-RUN v2`, `peptides` under `pxreprise:DEF-PEPTIDE-1PCT-RUN v2`, `protein_groups` under `pxreprise:DEF-PROTEINGROUP-1PCT-RUN v2`. This ingester carries no text for that definition at that version, so those counts are not stored: a number is stored only beside its owner&#x27;s definition.</div>
+<div class="finding warning"><span class="code">sdrf_uncoded</span> <span class="note">warning</span><br>The deposited SDRF describes its samples only as text with no ontology term, so the curated organism part, cell type, disease and individual columns are empty. The text is in sample_characteristics: cell type: myotube. Match on it as text; it has not been mapped to a term.</div>
+<div class="finding warning"><span class="code">unplaced_ptm_sites</span> <span class="note">warning</span><br>Some modifications on peptides shared between proteins were not written to ptm_sites for one or more of those proteins, because the peptide could not be located in that protein&#x27;s sequence and the producer&#x27;s residue spans cannot be paired with its accessions. Of the (PSM, protein) pairs affected: 471 named a protein that does not contain the stored peptide -- typically a PSM ambiguous between peptide sequences (level 4 or 5), where this protein carries a different candidate than the first, which is the one stored. Sites on the other proteins of the same PSMs are written. Counts are in bundle.json under protein_databases.</div>
+<div class="finding warning"><span class="code">unresolved_modifications</span> <span class="note">warning</span><br>2 modification(s) could not be mapped to a UNIMOD accession or a mass, and are carried in ProForma as [Info:...] tags: UniProt:N,N,N-trimethylglycine on G, UniProt:Omega-hydroxyceramide glutamate ester on Q. Their ptm_sites rows exist and carry modification_name, with modification null, so a query by name finds them and a query by UNIMOD accession will not.</div>
+<div class="finding info"><span class="code">occupancy_decoy_groups</span> <span class="note">info</span><br>276 occupancy entries on decoy protein groups were not stored: MetaMorpheus computes them, and they are FDR machinery, not biology.</div>
+<div class="finding info"><span class="code">run_counts_missing</span> <span class="note">info</span><br>No per-run `metrics` row from results.txt for `psms_1pct` (9 of 9 runs), `peptides` (9 of 9 runs), `protein_groups` (9 of 9 runs). These counts were not written, which is not a count of zero. The search task sets `WriteIndividualFiles = false`, and MetaMorpheus writes results.txt&#x27;s per-file PSM, peptide and protein-group lines only when it is true (before 1.1.14, MetaMorpheus #2955, its per-file precursor and MS2 lines too). No QC payload of this search gives these runs a whole-search count either.</div>
 
 <h2>What was found</h2>
 <div class="scroll"><table><tbody>
-<tr><td>PSMs at 1% FDR</td><td class="num">29,476</td></tr>
-<tr><td>Peptidoforms at 1% (q-value and notch q-value)</td><td class="num">3,084</td></tr>
-<tr><td>Protein groups at 1% FDR</td><td class="num">1,318</td></tr>
-<tr><td>PTM sites</td><td class="num">2,817</td></tr>
-<tr><td>Quantitative values</td><td class="num">48,127</td></tr>
-<tr><td>PSMs, all (including decoys and sub-threshold)</td><td class="num">514,154</td></tr>
-<tr><td>MS2 identification rate <span class="note">(pxreprise:DEF-ID-RATE)</span></td><td class="num">12.7%</td></tr>
+<tr><td>PSMs at 1% FDR</td><td class="num">56,226</td></tr>
+<tr><td>Peptidoforms at 1% (PEP q-value)</td><td class="num">5,071</td></tr>
+<tr><td>Protein groups at 1% FDR</td><td class="num">1,697</td></tr>
+<tr><td>PTM sites</td><td class="num">5,259</td></tr>
+<tr><td>Quantitative values</td><td class="num">79,027</td></tr>
+<tr><td>PSMs, all (including decoys and sub-threshold)</td><td class="num">517,017</td></tr>
+<tr><td>MS2 identification rate <span class="note">(pxreprise:DEF-ID-RATE v2)</span></td><td class="num">24.2%</td></tr>
 <tr><td>Contaminant share of PSMs <span class="note">(pxreprise:DEF-CONTAM-PSM)</span></td><td class="num">0.5%</td></tr>
 </tbody></table></div>
 
@@ -94,57 +97,57 @@ PXD033430 is a DDA label-free dataset (Mus musculus) with 9 runs, 9 samples and 
 <dt>Enrichment</dt><dd>acetyl</dd>
 <dt>Instrument vendor</dt><dd>not recorded</dd>
 <dt>Runs / samples</dt><dd>9 / 9</dd>
-<dt>Sample metadata</dt><dd>absent</dd>
-<dt>Search engine</dt><dd>MetaMorpheus 1.1.12</dd>
+<dt>Sample metadata</dt><dd>trusted</dd>
+<dt>Search engine</dt><dd>MetaMorpheus 1.1.17</dd>
 <dt>Protein database</dt><dd>UP000000589_all_genecentric_2026_03_agingPTM-v3.xml</dd>
-<dt>Pipeline commit</dt><dd><a href="https://github.com/smith-chem-wisc/PXReprise/tree/b8b36ebf6016aa278e51745c2754fb63f4c201fa">b8b36ebf6016</a></dd>
+<dt>Pipeline commit</dt><dd><a href="https://github.com/smith-chem-wisc/PXReprise/tree/9fabbfffb843916b2c45f82fbda3aadc85114dbc">9fabbfffb843</a></dd>
 </dl>
 
 <h2>Modifications</h2>
 <div class="scroll"><table>
 <thead><tr><th>Search engine's name</th><th>UNIMOD</th><th class="num">Sites</th></tr></thead>
 <tbody>
-<tr><td>Oxidation on M</td><td>UNIMOD:35</td><td class="num">1,180</td></tr>
-<tr><td>Carbamidomethyl on C</td><td>UNIMOD:4</td><td class="num">1,000</td></tr>
-<tr><td>N6-acetyllysine on K</td><td>UNIMOD:1</td><td class="num">403</td></tr>
-<tr><td>Hydroxylation on P</td><td>UNIMOD:35</td><td class="num">38</td></tr>
-<tr><td>Phosphoserine on S</td><td>UNIMOD:21</td><td class="num">33</td></tr>
-<tr><td>N-acetylalanine on A</td><td>UNIMOD:1</td><td class="num">27</td></tr>
-<tr><td>N-acetylserine on S</td><td>UNIMOD:1</td><td class="num">15</td></tr>
-<tr><td>Acetylation on K</td><td>UNIMOD:1</td><td class="num">11</td></tr>
-<tr><td>Hydroxylation on K</td><td>UNIMOD:35</td><td class="num">9</td></tr>
-<tr><td>Phosphothreonine on T</td><td>UNIMOD:21</td><td class="num">8</td></tr>
-<tr><td>HexNAc on T</td><td>UNIMOD:43</td><td class="num">5</td></tr>
-<tr><td>Asymmetric dimethylarginine on R</td><td>UNIMOD:36</td><td class="num">4</td></tr>
-<tr><td>4-hydroxyproline on P</td><td>UNIMOD:35</td><td class="num">3</td></tr>
-<tr><td>Acetylation on X</td><td>UNIMOD:1</td><td class="num">3</td></tr>
-<tr><td>HexNAc on S</td><td>UNIMOD:43</td><td class="num">3</td></tr>
-<tr><td>N-acetylthreonine on T</td><td>UNIMOD:1</td><td class="num">3</td></tr>
-<tr><td>N6,N6,N6-trimethyllysine on K</td><td>UNIMOD:37</td><td class="num">3</td></tr>
+<tr><td>Oxidation on M</td><td>UNIMOD:35</td><td class="num">1,794</td></tr>
+<tr><td>Acetylation on K</td><td>UNIMOD:1</td><td class="num">1,682</td></tr>
+<tr><td>Carbamidomethyl on C</td><td>UNIMOD:4</td><td class="num">1,511</td></tr>
+<tr><td>N-acetylalanine on A</td><td>UNIMOD:1</td><td class="num">42</td></tr>
+<tr><td>Phosphoserine on S</td><td>UNIMOD:21</td><td class="num">29</td></tr>
+<tr><td>N6-acetyllysine on K</td><td>UNIMOD:1</td><td class="num">28</td></tr>
+<tr><td>N-acetylserine on S</td><td>UNIMOD:1</td><td class="num">19</td></tr>
+<tr><td>Hydroxylation on P</td><td>UNIMOD:35</td><td class="num">15</td></tr>
+<tr><td>Hydroxylation on K</td><td>UNIMOD:35</td><td class="num">10</td></tr>
+<tr><td>N-acetylmethionine on M</td><td>UNIMOD:1</td><td class="num">10</td></tr>
+<tr><td>Acetylation on X</td><td>UNIMOD:1</td><td class="num">9</td></tr>
+<tr><td>Asymmetric dimethylarginine on R</td><td>UNIMOD:36</td><td class="num">7</td></tr>
+<tr><td>Phosphothreonine on T</td><td>UNIMOD:21</td><td class="num">7</td></tr>
+<tr><td>N6,N6,N6-trimethyllysine on K</td><td>UNIMOD:37</td><td class="num">5</td></tr>
+<tr><td>N6-glutaryllysine on K</td><td>UNIMOD:1848</td><td class="num">5</td></tr>
+<tr><td>N-acetylthreonine on T</td><td>UNIMOD:1</td><td class="num">4</td></tr>
+<tr><td>N6,N6-dimethyllysine on K</td><td>UNIMOD:36</td><td class="num">3</td></tr>
 <tr><td>N6-butyryllysine on K</td><td>UNIMOD:1289</td><td class="num">3</td></tr>
-<tr><td>N6-methyllysine on K</td><td>UNIMOD:34</td><td class="num">3</td></tr>
+<tr><td>N6-succinyllysine on K</td><td>UNIMOD:64</td><td class="num">3</td></tr>
 <tr><td>Omega-N-methylarginine on R</td><td>UNIMOD:34</td><td class="num">3</td></tr>
+<tr><td>HexNAc on T</td><td>UNIMOD:43</td><td class="num">2</td></tr>
+<tr><td>Hypusine on K</td><td>UNIMOD:379</td><td class="num">2</td></tr>
 <tr><td>N-acetylcysteine on C</td><td>UNIMOD:1</td><td class="num">2</td></tr>
-<tr><td>N6-succinyllysine on K</td><td>UNIMOD:64</td><td class="num">2</td></tr>
-<tr><td>Phosphorylation on S</td><td>UNIMOD:21</td><td class="num">2</td></tr>
+<tr><td>N-acetylproline on P</td><td>UNIMOD:1</td><td class="num">2</td></tr>
+<tr><td>N6-crotonyllysine on K</td><td>UNIMOD:1363</td><td class="num">2</td></tr>
+<tr><td>N6-methyllysine on K</td><td>UNIMOD:34</td><td class="num">2</td></tr>
 <tr><td>Tele-methylhistidine on H</td><td>UNIMOD:34</td><td class="num">2</td></tr>
 <tr><td>5-glutamyl glycerylphosphorylethanolamine on E</td><td>UNIMOD:396</td><td class="num">1</td></tr>
-<tr><td>Allysine on K</td><td>UNIMOD:352</td><td class="num">1</td></tr>
 <tr><td>Cysteine sulfonic acid (-SO3H) on C</td><td>UNIMOD:345</td><td class="num">1</td></tr>
 <tr><td>Dimethylation on K</td><td>UNIMOD:36</td><td class="num">1</td></tr>
-<tr><td>Dimethylation on R</td><td>UNIMOD:36</td><td class="num">1</td></tr>
-<tr><td>Hypusine on K</td><td>UNIMOD:379</td><td class="num">1</td></tr>
-<tr><td>Methylation on R</td><td>UNIMOD:34</td><td class="num">1</td></tr>
 <tr><td>N-acetylaspartate on D</td><td>UNIMOD:1</td><td class="num">1</td></tr>
 <tr><td>N-acetylglutamate on E</td><td>UNIMOD:1</td><td class="num">1</td></tr>
-<tr><td>N-acetylmethionine on M</td><td>UNIMOD:1</td><td class="num">1</td></tr>
 <tr><td>N-myristoyl glycine on G</td><td>UNIMOD:45</td><td class="num">1</td></tr>
-<tr><td>N6,N6-dimethyllysine on K</td><td>UNIMOD:36</td><td class="num">1</td></tr>
-<tr><td>N6-crotonyllysine on K</td><td>UNIMOD:1363</td><td class="num">1</td></tr>
-<tr><td>Phosphorylation on T</td><td>UNIMOD:21</td><td class="num">1</td></tr>
+<tr><td>N6-(2-hydroxyisobutyryl)lysine on K</td><td>UNIMOD:1849</td><td class="num">1</td></tr>
+<tr><td>N6-(beta-hydroxybutyryl)lysine on K</td><td>UNIMOD:1849</td><td class="num">1</td></tr>
+<tr><td>N6-benzoyllysine on K</td><td>UNIMOD:136</td><td class="num">1</td></tr>
+<tr><td>N6-isonicotinyllysine on K</td><td>UNIMOD:697</td><td class="num">1</td></tr>
+<tr><td>Phosphorylation on S</td><td>UNIMOD:21</td><td class="num">1</td></tr>
 <tr><td>Phosphotyrosine on Y</td><td>UNIMOD:21</td><td class="num">1</td></tr>
 <tr><td>Pros-methylhistidine on H</td><td>UNIMOD:34</td><td class="num">1</td></tr>
-<tr><td>Trimethylation on K</td><td>UNIMOD:37</td><td class="num">1</td></tr>
+<tr><td>Sulfotyrosine on Y</td><td>UNIMOD:40</td><td class="num">1</td></tr>
 </tbody></table></div>
 <p class="note">Every modification with a site on a target protein, most frequent first. A dash in the UNIMOD
 column means the modification has no UNIMOD term in the registry that searched it, not that it is
@@ -154,7 +157,7 @@ unknown. One chemistry can appear under two names (UniProt's and MetaMorpheus's)
 <h2>Data</h2>
 <p>The Parquet files for this dataset are not published yet.</p>
 <dl>
-<dt>Bundle</dt><dd><code>c50648e60e976bc3</code>, written 2026-11-27T00:59:03+00:00 by ingester 1.0.0</dd>
+<dt>Bundle</dt><dd><code>43e40c032272fa7e</code>, written 2026-12-25T12:23:11+00:00 by ingester 1.5.0</dd>
 <dt>Reconciliation</dt><dd>every check agreed with the producer's own counts</dd>
 <dt>Licence</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/">CC-BY-4.0</a></dd>
 <dt>Credit</dt><dd>NCEMS Aging Proteome Working Group</dd>
@@ -162,7 +165,7 @@ unknown. One chemistry can appear under two names (UniProt's and MetaMorpheus's)
 </main>
 <footer>
 Generated by <a href="https://github.com/smith-chem-wisc/dataRepo">datarepo</a> 1.5.0 from catalog
-<code>15366f1dc4f0d16e</code>, built 2026-12-25T10:25:30+00:00 by datarepo
+<code>2895ad2025f60429</code>, built 2026-12-25T16:24:10+00:00 by datarepo
 1.5.0 (schema 0.0.19).
 Every number on this site is read from that catalog; cite its id with any number you reuse.
 </footer>

@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "0c757723155fd349",
+  "catalog_id": "d3b757da6e932ce3",
   "catalog_version": "21",
   "schema_version": "0.0.19",
   "builder_version": "1.5.0",
-  "built_utc": "2026-12-26T04:21:24+00:00",
+  "built_utc": "2026-12-26T10:20:58+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -12,7 +12,7 @@
   "dataset_id": "PXD052189",
   "accession": "PXD052189",
   "split_group": null,
-  "bundle_id": "6de3619fde3c49e2",
+  "bundle_id": "ea6c1ba46154ef38",
   "title": "Microglial-derived C1q integrates into neuronal ribonucleoprotein complexes and impacts protein homeostasis in the aging",
   "organisms": [
    "NCBITaxon:10090"
@@ -25,7 +25,7 @@
    "immunoprecipitation"
   ],
   "enrichment_mixed": false,
-  "instrument_vendor": null,
+  "instrument_vendor": "Thermo",
   "search_engine": "MetaMorpheus",
   "search_engine_version": "1.1.13",
   "unique_peptides_scope": "protein_group",
@@ -44,9 +44,11 @@
    "occupancy"
   ],
   "split_reason": null,
-  "instruments": null,
+  "instruments": [
+   "Q Exactive HF-X"
+  ],
   "search_database": "UP000000589_all_genecentric_2026_03_agingPTM-v7.xml",
-  "sdrf_status": "absent",
+  "sdrf_status": "trusted",
   "pipeline_repo": "https://github.com/smith-chem-wisc/PXReprise",
   "pipeline_commit": "cec11ef54faaac97d65cc31b15256496abe14d2b",
   "organism_names": [
@@ -88,11 +90,6 @@
     "message": "The search identified an unusually small fraction of the MS2 spectra. Treat absence of a protein in this dataset as weak evidence. Producer's note: 14453/414248 = 3.49% of MS2 identified (S3)"
    },
    {
-    "code": "no_sdrf",
-    "severity": "warning",
-    "message": "No SDRF was found for this dataset, so each run was given a synthetic sample of its own. There is no sample metadata: treat every sample as unannotated."
-   },
-   {
     "code": "occupancy_not_stored",
     "severity": "warning",
     "message": "Of 4846 occupancy entries MetaMorpheus wrote, some are not in ptm_stoichiometry: 89 site not in ptm_sites. 'site not in ptm_sites' means the entry's site has no ptm_sites row to key on; 'not determinable' means a cell's segments could not be assigned to its accessions from the sequences (QuantProject DEF-OCC-ACCESSION), which is never guessed. Absence of a row for these sites is therefore not NA. A 'duplicate' is a second entry for a (site, run) that already has a row: one with identical values loses nothing; one with DIFFERENT values means MetaMorpheus wrote two answers and the first in file order was stored (examples in bundle.json occupancy.differing_duplicates; which one should be stored is QuantProject's to define)."
@@ -101,6 +98,11 @@
     "code": "peptide_rows_localization_ambiguous",
     "severity": "warning",
     "message": "120 row(s) of AllQuantifiedPeptides.tsv name several full sequences, joined by `|`: a peptide whose modification site the search did not settle (MetaMorpheus #2917). Their 358 value(s) are not stored, since storing them under one of the sequences would place them on a site the search never decided. The PSMs behind them are in `psms`. E.g. `ADAAPTVSIFPPSSEQLTSGGAS[Less Common:Formylation on S]VVCFLNNFYPK|ADAAPTVSIFPPSSEQLTS[Less Common:Formylation on S]GGASVVCFLNNFYPK|ADAAPTVSIFPPSSEQLT[Less Common:Formylation on T]SGGASVVCFLNNFYPK|ADAAPTVSIFPPSS[Less Common:Formylation on S]EQLTSGGASVVCFLNNFYPK|ADAAPTVSIFPPS[Less Common:Formylation on S]SEQLTSGGASVVCFLNNFYPK|ADAAPTVS[Less Common:Formylation on S]IFPPSSEQLTSGGASVVCFLNNFYPK|ADAAPT[Less Common:Formylation on T]VSIFPPSSEQLTSGGASVVCFLNNFYPK`, `ADAAPTVSIFPPSSEQLTS[Common Biological:Phosphorylation on S]GGASVVCFLNNFYPK|ADAAPTVSIFPPSSEQLT[Common Biological:Phosphorylation on T]SGGASVVCFLNNFYPK`, `ADAAPTVSIFPPSSEQLTS[Common Biological:Phosphorylation on S]GGASVVCFLNN[Common Artifact:Deamidation on N]FYPK|ADAAPTVSIFPPSSEQLT[Common Biological:Phosphorylation on T]SGGASVVCFLNN[Common Artifact:Deamidation on N]FYPK`."
+   },
+   {
+    "code": "sdrf_uncoded",
+    "severity": "warning",
+    "message": "The deposited SDRF describes its samples only as text with no ontology term, so the curated organism part, cell type, disease and individual columns are empty. The text is in sample_characteristics: organism part: brain. Match on it as text; it has not been mapped to a term."
    },
    {
     "code": "unplaced_ptm_sites",
@@ -407,16 +409,16 @@
    "high_contamination",
    "low_core_use",
    "low_id_rate",
-   "no_sdrf",
    "occupancy_not_stored",
    "peptide_rows_localization_ambiguous",
    "run_counts_missing",
+   "sdrf_uncoded",
    "unplaced_ptm_sites"
   ],
   "bundle": {
-   "bundle_id": "6de3619fde3c49e2",
-   "written_utc": "2026-11-27T01:44:24+00:00",
-   "ingester_version": "1.0.0",
+   "bundle_id": "ea6c1ba46154ef38",
+   "written_utc": "2026-12-26T06:06:25+00:00",
+   "ingester_version": "1.6.1",
    "reconciliation_ok": true,
    "reconciliation_failed": [],
    "reconciliation_explained": [

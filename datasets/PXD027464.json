@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "0c757723155fd349",
+  "catalog_id": "d3b757da6e932ce3",
   "catalog_version": "21",
   "schema_version": "0.0.19",
   "builder_version": "1.5.0",
-  "built_utc": "2026-12-26T04:21:24+00:00",
+  "built_utc": "2026-12-26T10:20:58+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -12,7 +12,7 @@
   "dataset_id": "PXD027464",
   "accession": "PXD027464",
   "split_group": null,
-  "bundle_id": "14712d973b1ea72e",
+  "bundle_id": "f8e481f88e295821",
   "title": "Integrated genomic and proteomic analyses identify stimulus-dependent molecular changes associated with distinct modes of skeletal muscle atrophy",
   "organisms": [
    "NCBITaxon:10090"
@@ -25,29 +25,31 @@
    "none"
   ],
   "enrichment_mixed": false,
-  "instrument_vendor": null,
+  "instrument_vendor": "Thermo",
   "search_engine": "MetaMorpheus",
   "search_engine_version": "1.1.14",
   "unique_peptides_scope": "protein_group",
   "n_runs": 40,
-  "n_samples": 400,
+  "n_samples": 10,
   "n_psms_1pct": 256572,
   "n_peptidoforms_1pct": 68839,
   "confidence_rule": "q_value_and_notch",
   "n_precursors_1pct": null,
   "n_protein_groups_1pct": 7375,
   "n_psms_all": 499079,
-  "n_ptm_sites": 133130,
+  "n_ptm_sites": 132879,
   "n_quant_values": 1479547,
-  "n_open_findings": 5,
+  "n_open_findings": 4,
   "restrictions": [
    "age_analysis",
    "quantitation"
   ],
   "split_reason": null,
-  "instruments": null,
+  "instruments": [
+   "Orbitrap Fusion"
+  ],
   "search_database": "UP000000589_all_genecentric_2026_03_agingPTM-v8.xml",
-  "sdrf_status": "absent",
+  "sdrf_status": "trusted",
   "pipeline_repo": "https://github.com/smith-chem-wisc/PXReprise",
   "pipeline_commit": "7a7d2e6897039f1865b8cdd1307fe0b58750d8c6",
   "organism_names": [
@@ -79,14 +81,9 @@
     "message": "no SDRF says which sample is in which channel (no curated design and no deposited SDRF); PXReprise's default design makes each file its own plex and each channel that shows a sample its own sample; the reporter values compare nothing until a design is curated (QuantProject 079)"
    },
    {
-    "code": "no_sdrf",
-    "severity": "warning",
-    "message": "No SDRF was found for this dataset, so each channel's sample is the sample its search's TmtDesign.txt names (its `Sample Name`), with nothing else known about it. There is no sample metadata: treat every sample as unannotated."
-   },
-   {
     "code": "unplaced_ptm_sites",
     "severity": "warning",
-    "message": "Some modifications on peptides shared between proteins were not written to ptm_sites for one or more of those proteins, because the peptide could not be located in that protein's sequence and the producer's residue spans cannot be paired with its accessions. Of the (PSM, protein) pairs affected: 6132 named a protein that does not contain the stored peptide -- typically a PSM ambiguous between peptide sequences (level 4 or 5), where this protein carries a different candidate than the first, which is the one stored. Sites on the other proteins of the same PSMs are written. Counts are in bundle.json under protein_databases."
+    "message": "Some modifications on peptides shared between proteins were not written to ptm_sites for one or more of those proteins, because the peptide could not be located in that protein's sequence and the producer's residue spans cannot be paired with its accessions. Of the (PSM, protein) pairs affected: 6124 named a protein that does not contain the stored peptide -- typically a PSM ambiguous between peptide sequences (level 4 or 5), where this protein carries a different candidate than the first, which is the one stored. Sites on the other proteins of the same PSMs are written. Counts are in bundle.json under protein_databases."
    },
    {
     "code": "occupancy_not_ingested",
@@ -103,27 +100,27 @@
    {
     "modification_name": "TMT10 on X",
     "modification": "UNIMOD:737",
-    "n_sites": 65923
+    "n_sites": 65792
    },
    {
     "modification_name": "TMT10 on K",
     "modification": "UNIMOD:737",
-    "n_sites": 42489
+    "n_sites": 42406
    },
    {
     "modification_name": "Carbamidomethyl on C",
     "modification": "UNIMOD:4",
-    "n_sites": 12197
+    "n_sites": 12185
    },
    {
     "modification_name": "Oxidation on M",
     "modification": "UNIMOD:35",
-    "n_sites": 8095
+    "n_sites": 8075
    },
    {
     "modification_name": "Phosphoserine on S",
     "modification": "UNIMOD:21",
-    "n_sites": 232
+    "n_sites": 229
    },
    {
     "modification_name": "Acetylation on X",
@@ -178,7 +175,7 @@
    {
     "modification_name": "Phosphothreonine on T",
     "modification": "UNIMOD:21",
-    "n_sites": 44
+    "n_sites": 43
    },
    {
     "modification_name": "Methylation on K",
@@ -188,7 +185,7 @@
    {
     "modification_name": "Dimethylation on R",
     "modification": "UNIMOD:36",
-    "n_sites": 37
+    "n_sites": 36
    },
    {
     "modification_name": "N6-succinyllysine on K",
@@ -428,7 +425,7 @@
   },
   "findings_by_severity": {
    "error": 0,
-   "warning": 6,
+   "warning": 5,
    "info": 2
   },
   "finding_codes": [
@@ -436,22 +433,21 @@
    "low_core_use",
    "low_id_rate",
    "no_channel_design",
-   "no_sdrf",
    "occupancy_not_ingested",
    "run_counts_missing",
    "unplaced_ptm_sites"
   ],
   "bundle": {
-   "bundle_id": "14712d973b1ea72e",
-   "written_utc": "2026-11-27T01:21:24+00:00",
-   "ingester_version": "1.0.0",
+   "bundle_id": "f8e481f88e295821",
+   "written_utc": "2026-12-26T06:05:36+00:00",
+   "ingester_version": "1.6.1",
    "reconciliation_ok": true,
    "reconciliation_failed": [],
    "reconciliation_explained": [
     "psms_target_1pct"
    ]
   },
-  "summary": "PXD027464 is a DDA isobaric dataset (Mus musculus) with 40 runs, 400 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.14. At 1% FDR the search reports 256,572 PSMs and 7,375 protein groups; 68,839 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 133,130 PTM sites for it. 6 open warnings about it are recorded.",
+  "summary": "PXD027464 is a DDA isobaric dataset (Mus musculus) with 40 runs, 10 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.14. At 1% FDR the search reports 256,572 PSMs and 7,375 protein groups; 68,839 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 132,879 PTM sites for it. 5 open warnings about it are recorded.",
   "page": "datasets/PXD027464.html",
   "json": "datasets/PXD027464.json",
   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD027464.html",

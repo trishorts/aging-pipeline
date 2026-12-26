@@ -19,11 +19,11 @@
  "name": "PXD061654 reanalysis: The mammalian longevity associated acetylome",
  "identifier": [
   "PXD061654",
-  "datarepo:bundle:8f174dc139dc6d33"
+  "datarepo:bundle:f4bbc25edfcfb884"
  ],
- "description": "PXD061654 is a DDA label-free dataset (Mus musculus) with 30 runs, 30 samples and runs that differ in enrichment (acetyl on some runs; see each run's own). It was reanalysed with MetaMorpheus 1.1.13. At 1% FDR the search reports 2,789,721 PSMs and 3,866 protein groups; 55,792 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 36,045 PTM sites for it. 6 open warnings about it are recorded.",
- "version": "8f174dc139dc6d33",
- "dateModified": "2026-11-26T22:29:06+00:00",
+ "description": "PXD061654 is a DDA label-free dataset (Mus musculus) with 30 runs, 30 samples and runs that differ in enrichment (acetyl on some runs; see each run's own). It was reanalysed with MetaMorpheus 1.1.13. At 1% FDR the search reports 2,789,721 PSMs and 3,866 protein groups; 55,792 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 33,915 PTM sites for it. 5 open warnings about it are recorded.",
+ "version": "f4bbc25edfcfb884",
+ "dateModified": "2026-12-26T05:39:22+00:00",
  "keywords": [
   "proteomics",
   "mass spectrometry",
@@ -47,7 +47,7 @@
  },
  "includedInDataCatalog": {
   "@type": "DataCatalog",
-  "name": "datarepo catalog 0c757723155fd349",
+  "name": "datarepo catalog d3b757da6e932ce3",
   "url": "https://trishorts.github.io/aging-pipeline/index.html"
  }
 }
@@ -61,17 +61,16 @@
 </header>
 <main>
 <div class="generated"><span class="label">Generated summary</span>
-PXD061654 is a DDA label-free dataset (Mus musculus) with 30 runs, 30 samples and runs that differ in enrichment (acetyl on some runs; see each run&#x27;s own). It was reanalysed with MetaMorpheus 1.1.13. At 1% FDR the search reports 2,789,721 PSMs and 3,866 protein groups; 55,792 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 36,045 PTM sites for it. 6 open warnings about it are recorded.
+PXD061654 is a DDA label-free dataset (Mus musculus) with 30 runs, 30 samples and runs that differ in enrichment (acetyl on some runs; see each run&#x27;s own). It was reanalysed with MetaMorpheus 1.1.13. At 1% FDR the search reports 2,789,721 PSMs and 3,866 protein groups; 55,792 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 33,915 PTM sites for it. 5 open warnings about it are recorded.
 <br><span class="note">Written from catalog fields only (D17), with no model involved. It says nothing the tables below do not.</span></div>
 
 <h2>Open findings</h2>
-<p><strong>Recorded against this dataset: 0 errors, 6 warnings and 1 for information</strong></p>
+<p><strong>Recorded against this dataset: 0 errors, 5 warnings and 1 for information</strong></p>
 <div class="finding warning"><span class="code">count_mismatch</span> <span class="note">warning</span><br>The bundle holds 2.78972e+06 where the producer reported 2.7906e+06 (results.txt: All target PSMs with q-value &lt;= 0.01 (pxreprise:DEF-PSM-1PCT v1)). Both numbers are kept; treat the producer&#x27;s as canonical until the difference is explained.</div>
 <div class="finding warning"><span class="code">mixed_enrichment</span> <span class="note">warning</span><br>The runs of this dataset differ in enrichment: 18 run(s) [acetyl]; 12 run(s) [none]. The dataset&#x27;s own `enrichment` is the producer&#x27;s declaration and is true of only some runs, so answer any enrichment-dependent question per run from `runs.enrichment`, and never pool its runs as one kind.</div>
-<div class="finding warning"><span class="code">no_sdrf</span> <span class="note">warning</span><br>No SDRF was found for this dataset, so each run was given a synthetic sample of its own. There is no sample metadata: treat every sample as unannotated.</div>
 <div class="finding warning"><span class="code">occupancy_not_stored</span> <span class="note">warning</span><br>Of 649898 occupancy entries MetaMorpheus wrote, some are not in ptm_stoichiometry: 14562 site not in ptm_sites. &#x27;site not in ptm_sites&#x27; means the entry&#x27;s site has no ptm_sites row to key on; &#x27;not determinable&#x27; means a cell&#x27;s segments could not be assigned to its accessions from the sequences (QuantProject DEF-OCC-ACCESSION), which is never guessed. Absence of a row for these sites is therefore not NA. A &#x27;duplicate&#x27; is a second entry for a (site, run) that already has a row: one with identical values loses nothing; one with DIFFERENT values means MetaMorpheus wrote two answers and the first in file order was stored (examples in bundle.json occupancy.differing_duplicates; which one should be stored is QuantProject&#x27;s to define).</div>
 <div class="finding warning"><span class="code">peptide_rows_localization_ambiguous</span> <span class="note">warning</span><br>1342 row(s) of AllQuantifiedPeptides.tsv name several full sequences, joined by `|`: a peptide whose modification site the search did not settle (MetaMorpheus #2917). Their 5103 value(s) are not stored, since storing them under one of the sequences would place them on a site the search never decided. The PSMs behind them are in `psms`. E.g. `AAAHHYGAQC[Common Fixed:Carbamidomethyl on C]DKTNK[Common Biological:Acetylation on K]EFMLC[Common Fixed:Carbamidomethyl on C]R|AAAHHYGAQC[Common Fixed:Carbamidomethyl on C]DK[Common Biological:Acetylation on K]TNKEFMLC[Common Fixed:Carbamidomethyl on C]R`, `AADAHVDAHYYEQNE[Metal:Fe[II] on E]QPTGTC[Common Fixed:Carbamidomethyl on C]AAC[Common Fixed:Carbamidomethyl on C]ITGGNR|AADAHVDAHYYE[Metal:Fe[II] on E]QNEQPTGTC[Common Fixed:Carbamidomethyl on C]AAC[Common Fixed:Carbamidomethyl on C]ITGGNR`, `AADEVAEGK[Common Biological:Methylation on K]LNDHFPLVVWQTGSGTQTN[Common Artifact:Deamidation on N]MNVNEVISNR|AADEVAEGK[Common Biological:Methylation on K]LNDHFPLVVWQTGSGTQ[Common Artifact:Deamidation on Q]TNMNVNEVISNR`.</div>
-<div class="finding warning"><span class="code">unplaced_ptm_sites</span> <span class="note">warning</span><br>Some modifications on peptides shared between proteins were not written to ptm_sites for one or more of those proteins, because the peptide could not be located in that protein&#x27;s sequence and the producer&#x27;s residue spans cannot be paired with its accessions. Of the (PSM, protein) pairs affected: 10117 named a protein that does not contain the stored peptide -- typically a PSM ambiguous between peptide sequences (level 4 or 5), where this protein carries a different candidate than the first, which is the one stored. Sites on the other proteins of the same PSMs are written. Counts are in bundle.json under protein_databases.</div>
+<div class="finding warning"><span class="code">unplaced_ptm_sites</span> <span class="note">warning</span><br>Some modifications on peptides shared between proteins were not written to ptm_sites for one or more of those proteins, because the peptide could not be located in that protein&#x27;s sequence and the producer&#x27;s residue spans cannot be paired with its accessions. Of the (PSM, protein) pairs affected: 10015 named a protein that does not contain the stored peptide -- typically a PSM ambiguous between peptide sequences (level 4 or 5), where this protein carries a different candidate than the first, which is the one stored. Sites on the other proteins of the same PSMs are written. Counts are in bundle.json under protein_databases.</div>
 <div class="finding info"><span class="code">occupancy_decoy_groups</span> <span class="note">info</span><br>73 occupancy entries on decoy protein groups were not stored: MetaMorpheus computes them, and they are FDR machinery, not biology.</div>
 
 <h2>What was found</h2>
@@ -79,7 +78,7 @@ PXD061654 is a DDA label-free dataset (Mus musculus) with 30 runs, 30 samples an
 <tr><td>PSMs at 1% FDR</td><td class="num">2,789,721</td></tr>
 <tr><td>Peptidoforms at 1% (q-value and notch q-value)</td><td class="num">55,792</td></tr>
 <tr><td>Protein groups at 1% FDR</td><td class="num">3,866</td></tr>
-<tr><td>PTM sites</td><td class="num">36,045</td></tr>
+<tr><td>PTM sites</td><td class="num">33,915</td></tr>
 <tr><td>Quantitative values</td><td class="num">1,074,279</td></tr>
 <tr><td>PSMs, all (including decoys and sub-threshold)</td><td class="num">6,939,246</td></tr>
 <tr><td>MS2 identification rate <span class="note">(pxreprise:DEF-ID-RATE)</span></td><td class="num">59.9%</td></tr>
@@ -93,9 +92,9 @@ PXD061654 is a DDA label-free dataset (Mus musculus) with 30 runs, 30 samples an
 <dt>Quantification</dt><dd>label_free <span class="note">(value scale label_free_apex: never pool values across scales)</span></dd>
 <dt>Labelling</dt><dd>none</dd>
 <dt>Enrichment</dt><dd>acetyl (on some runs only; runs differ)</dd>
-<dt>Instrument vendor</dt><dd>not recorded</dd>
+<dt>Instrument vendor</dt><dd>Thermo</dd>
 <dt>Runs / samples</dt><dd>30 / 30</dd>
-<dt>Sample metadata</dt><dd>absent</dd>
+<dt>Sample metadata</dt><dd>trusted</dd>
 <dt>Search engine</dt><dd>MetaMorpheus 1.1.13</dd>
 <dt>Protein database</dt><dd>UP000000589_all_genecentric_2026_03_agingPTM-v6.xml</dd>
 <dt>Pipeline commit</dt><dd><a href="https://github.com/smith-chem-wisc/PXReprise/tree/314f6ae55a6e2fd495acf07747f48679b53d7359">314f6ae55a6e</a></dd>
@@ -105,113 +104,111 @@ PXD061654 is a DDA label-free dataset (Mus musculus) with 30 runs, 30 samples an
 <div class="scroll"><table>
 <thead><tr><th>Search engine's name</th><th>UNIMOD</th><th class="num">Sites</th></tr></thead>
 <tbody>
-<tr><td>Carbamidomethyl on C</td><td>UNIMOD:4</td><td class="num">10,553</td></tr>
-<tr><td>Oxidation on M</td><td>UNIMOD:35</td><td class="num">6,651</td></tr>
-<tr><td>Acetylation on K</td><td>UNIMOD:1</td><td class="num">4,731</td></tr>
-<tr><td>Carbamyl on K</td><td>UNIMOD:5</td><td class="num">2,125</td></tr>
-<tr><td>N6-acetyllysine on K</td><td>UNIMOD:1</td><td class="num">2,011</td></tr>
-<tr><td>Carbamyl on X</td><td>UNIMOD:5</td><td class="num">1,238</td></tr>
-<tr><td>Deamidation on N</td><td>UNIMOD:7</td><td class="num">425</td></tr>
-<tr><td>Deamidation on Q</td><td>UNIMOD:7</td><td class="num">410</td></tr>
-<tr><td>Methylation on K</td><td>UNIMOD:34</td><td class="num">403</td></tr>
-<tr><td>Sodium on E</td><td>UNIMOD:30</td><td class="num">347</td></tr>
-<tr><td>Sodium on D</td><td>UNIMOD:30</td><td class="num">313</td></tr>
-<tr><td>N-acetylalanine on A</td><td>UNIMOD:1</td><td class="num">300</td></tr>
-<tr><td>Trimethylation on K</td><td>UNIMOD:37</td><td class="num">295</td></tr>
-<tr><td>Acetylation on X</td><td>UNIMOD:1</td><td class="num">285</td></tr>
-<tr><td>Hydroxylation on P</td><td>UNIMOD:35</td><td class="num">261</td></tr>
-<tr><td>Phosphoserine on S</td><td>UNIMOD:21</td><td class="num">246</td></tr>
+<tr><td>Carbamidomethyl on C</td><td>UNIMOD:4</td><td class="num">9,793</td></tr>
+<tr><td>Oxidation on M</td><td>UNIMOD:35</td><td class="num">5,898</td></tr>
+<tr><td>Acetylation on K</td><td>UNIMOD:1</td><td class="num">4,715</td></tr>
+<tr><td>Carbamyl on K</td><td>UNIMOD:5</td><td class="num">2,078</td></tr>
+<tr><td>N6-acetyllysine on K</td><td>UNIMOD:1</td><td class="num">1,971</td></tr>
+<tr><td>Carbamyl on X</td><td>UNIMOD:5</td><td class="num">1,228</td></tr>
+<tr><td>Deamidation on N</td><td>UNIMOD:7</td><td class="num">413</td></tr>
+<tr><td>Deamidation on Q</td><td>UNIMOD:7</td><td class="num">405</td></tr>
+<tr><td>Methylation on K</td><td>UNIMOD:34</td><td class="num">369</td></tr>
+<tr><td>Sodium on E</td><td>UNIMOD:30</td><td class="num">344</td></tr>
+<tr><td>Sodium on D</td><td>UNIMOD:30</td><td class="num">311</td></tr>
+<tr><td>N-acetylalanine on A</td><td>UNIMOD:1</td><td class="num">296</td></tr>
+<tr><td>Trimethylation on K</td><td>UNIMOD:37</td><td class="num">285</td></tr>
+<tr><td>Acetylation on X</td><td>UNIMOD:1</td><td class="num">280</td></tr>
+<tr><td>Hydroxylation on P</td><td>UNIMOD:35</td><td class="num">255</td></tr>
 <tr><td>Fe[III] on E</td><td>UNIMOD:1870</td><td class="num">240</td></tr>
-<tr><td>Carbamyl on M</td><td>UNIMOD:5</td><td class="num">233</td></tr>
+<tr><td>Carbamyl on M</td><td>UNIMOD:5</td><td class="num">228</td></tr>
 <tr><td>Fe[II] on E</td><td>UNIMOD:952</td><td class="num">209</td></tr>
-<tr><td>Fe[III] on D</td><td>UNIMOD:1870</td><td class="num">200</td></tr>
-<tr><td>Hydroxylation on K</td><td>UNIMOD:35</td><td class="num">180</td></tr>
+<tr><td>Fe[III] on D</td><td>UNIMOD:1870</td><td class="num">197</td></tr>
 <tr><td>Ammonia loss on C</td><td>UNIMOD:385</td><td class="num">178</td></tr>
-<tr><td>Formylation on K</td><td>UNIMOD:122</td><td class="num">164</td></tr>
+<tr><td>Hydroxylation on K</td><td>UNIMOD:35</td><td class="num">174</td></tr>
 <tr><td>Fe[II] on D</td><td>UNIMOD:952</td><td class="num">160</td></tr>
+<tr><td>Phosphoserine on S</td><td>UNIMOD:21</td><td class="num">160</td></tr>
+<tr><td>Formylation on K</td><td>UNIMOD:122</td><td class="num">153</td></tr>
 <tr><td>Ammonia loss on N</td><td>UNIMOD:385</td><td class="num">147</td></tr>
-<tr><td>Dimethylation on K</td><td>UNIMOD:36</td><td class="num">144</td></tr>
-<tr><td>Methylation on R</td><td>UNIMOD:34</td><td class="num">144</td></tr>
 <tr><td>Hydroxylation on N</td><td>UNIMOD:35</td><td class="num">140</td></tr>
-<tr><td>Magnesium on E</td><td>UNIMOD:956</td><td class="num">134</td></tr>
-<tr><td>Citrullination on R</td><td>UNIMOD:7</td><td class="num">117</td></tr>
+<tr><td>Methylation on R</td><td>UNIMOD:34</td><td class="num">135</td></tr>
+<tr><td>Dimethylation on K</td><td>UNIMOD:36</td><td class="num">133</td></tr>
+<tr><td>Magnesium on E</td><td>UNIMOD:956</td><td class="num">133</td></tr>
 <tr><td>Calcium on E</td><td>UNIMOD:951</td><td class="num">116</td></tr>
-<tr><td>N6-succinyllysine on K</td><td>UNIMOD:64</td><td class="num">116</td></tr>
 <tr><td>Calcium on D</td><td>UNIMOD:951</td><td class="num">114</td></tr>
-<tr><td>Phosphorylation on S</td><td>UNIMOD:21</td><td class="num">112</td></tr>
-<tr><td>Carbamyl on R</td><td>UNIMOD:5</td><td class="num">110</td></tr>
-<tr><td>N-acetylserine on S</td><td>UNIMOD:1</td><td class="num">108</td></tr>
-<tr><td>Magnesium on D</td><td>UNIMOD:956</td><td class="num">107</td></tr>
-<tr><td>N-acetylmethionine on M</td><td>UNIMOD:1</td><td class="num">106</td></tr>
-<tr><td>Malonylation on K</td><td>UNIMOD:747</td><td class="num">100</td></tr>
-<tr><td>HexNAc on S</td><td>UNIMOD:43</td><td class="num">96</td></tr>
-<tr><td>HexNAc on T</td><td>UNIMOD:43</td><td class="num">94</td></tr>
-<tr><td>Water Loss on E</td><td>UNIMOD:27</td><td class="num">86</td></tr>
-<tr><td>Butyrylation on K</td><td>UNIMOD:1289</td><td class="num">80</td></tr>
-<tr><td>GG (Ubiquitination Site) on K</td><td>UNIMOD:121</td><td class="num">80</td></tr>
-<tr><td>Crotonylation on K</td><td>UNIMOD:1363</td><td class="num">76</td></tr>
-<tr><td>Phosphorylation on T</td><td>UNIMOD:21</td><td class="num">76</td></tr>
-<tr><td>Phosphothreonine on T</td><td>UNIMOD:21</td><td class="num">72</td></tr>
-<tr><td>Hydroxybutyrylation on K</td><td>—</td><td class="num">71</td></tr>
-<tr><td>Dimethylation on R</td><td>UNIMOD:36</td><td class="num">62</td></tr>
-<tr><td>4-hydroxyproline on P</td><td>UNIMOD:35</td><td class="num">56</td></tr>
-<tr><td>Succinylation on K</td><td>UNIMOD:64</td><td class="num">56</td></tr>
-<tr><td>Glutarylation on K</td><td>UNIMOD:1848</td><td class="num">53</td></tr>
-<tr><td>Carbamyl on C</td><td>UNIMOD:5</td><td class="num">49</td></tr>
-<tr><td>Omega-N-methylarginine on R</td><td>UNIMOD:34</td><td class="num">48</td></tr>
-<tr><td>Potassium on D</td><td>UNIMOD:530</td><td class="num">44</td></tr>
-<tr><td>Carboxylation on K</td><td>UNIMOD:299</td><td class="num">43</td></tr>
+<tr><td>Citrullination on R</td><td>UNIMOD:7</td><td class="num">114</td></tr>
+<tr><td>Carbamyl on R</td><td>UNIMOD:5</td><td class="num">108</td></tr>
+<tr><td>N-acetylserine on S</td><td>UNIMOD:1</td><td class="num">107</td></tr>
+<tr><td>Magnesium on D</td><td>UNIMOD:956</td><td class="num">106</td></tr>
+<tr><td>N-acetylmethionine on M</td><td>UNIMOD:1</td><td class="num">105</td></tr>
+<tr><td>Phosphorylation on S</td><td>UNIMOD:21</td><td class="num">94</td></tr>
+<tr><td>Malonylation on K</td><td>UNIMOD:747</td><td class="num">93</td></tr>
+<tr><td>N6-succinyllysine on K</td><td>UNIMOD:64</td><td class="num">90</td></tr>
+<tr><td>Water Loss on E</td><td>UNIMOD:27</td><td class="num">85</td></tr>
+<tr><td>HexNAc on S</td><td>UNIMOD:43</td><td class="num">81</td></tr>
+<tr><td>HexNAc on T</td><td>UNIMOD:43</td><td class="num">78</td></tr>
+<tr><td>Butyrylation on K</td><td>UNIMOD:1289</td><td class="num">75</td></tr>
+<tr><td>GG (Ubiquitination Site) on K</td><td>UNIMOD:121</td><td class="num">72</td></tr>
+<tr><td>Crotonylation on K</td><td>UNIMOD:1363</td><td class="num">71</td></tr>
+<tr><td>Hydroxybutyrylation on K</td><td>—</td><td class="num">66</td></tr>
+<tr><td>Phosphorylation on T</td><td>UNIMOD:21</td><td class="num">63</td></tr>
+<tr><td>Dimethylation on R</td><td>UNIMOD:36</td><td class="num">58</td></tr>
+<tr><td>Glutarylation on K</td><td>UNIMOD:1848</td><td class="num">48</td></tr>
+<tr><td>Carbamyl on C</td><td>UNIMOD:5</td><td class="num">47</td></tr>
+<tr><td>Phosphothreonine on T</td><td>UNIMOD:21</td><td class="num">47</td></tr>
+<tr><td>4-hydroxyproline on P</td><td>UNIMOD:35</td><td class="num">46</td></tr>
 <tr><td>N6-(2-hydroxyisobutyryl)lysine on K</td><td>UNIMOD:1849</td><td class="num">43</td></tr>
-<tr><td>N6-glutaryllysine on K</td><td>UNIMOD:1848</td><td class="num">36</td></tr>
-<tr><td>Potassium on E</td><td>UNIMOD:530</td><td class="num">36</td></tr>
-<tr><td>Asymmetric dimethylarginine on R</td><td>UNIMOD:36</td><td class="num">33</td></tr>
-<tr><td>N6-methyllysine on K</td><td>UNIMOD:34</td><td class="num">33</td></tr>
-<tr><td>N6-crotonyllysine on K</td><td>UNIMOD:1363</td><td class="num">29</td></tr>
-<tr><td>N6,N6,N6-trimethyllysine on K</td><td>UNIMOD:37</td><td class="num">27</td></tr>
-<tr><td>N6,N6-dimethyllysine on K</td><td>UNIMOD:36</td><td class="num">27</td></tr>
-<tr><td>Nitrosylation on C</td><td>UNIMOD:275</td><td class="num">27</td></tr>
+<tr><td>Carboxylation on K</td><td>UNIMOD:299</td><td class="num">41</td></tr>
+<tr><td>Potassium on D</td><td>UNIMOD:530</td><td class="num">38</td></tr>
+<tr><td>Succinylation on K</td><td>UNIMOD:64</td><td class="num">37</td></tr>
+<tr><td>Omega-N-methylarginine on R</td><td>UNIMOD:34</td><td class="num">36</td></tr>
+<tr><td>Potassium on E</td><td>UNIMOD:530</td><td class="num">35</td></tr>
+<tr><td>N6-methyllysine on K</td><td>UNIMOD:34</td><td class="num">32</td></tr>
+<tr><td>N6-crotonyllysine on K</td><td>UNIMOD:1363</td><td class="num">28</td></tr>
+<tr><td>N6-glutaryllysine on K</td><td>UNIMOD:1848</td><td class="num">28</td></tr>
+<tr><td>Asymmetric dimethylarginine on R</td><td>UNIMOD:36</td><td class="num">27</td></tr>
 <tr><td>N-acetylthreonine on T</td><td>UNIMOD:1</td><td class="num">26</td></tr>
-<tr><td>Phosphorylation on Y</td><td>UNIMOD:21</td><td class="num">21</td></tr>
-<tr><td>Carboxylation on E</td><td>UNIMOD:299</td><td class="num">20</td></tr>
-<tr><td>Carboxylation on D</td><td>UNIMOD:299</td><td class="num">18</td></tr>
+<tr><td>Nitrosylation on C</td><td>UNIMOD:275</td><td class="num">26</td></tr>
+<tr><td>N6,N6,N6-trimethyllysine on K</td><td>UNIMOD:37</td><td class="num">24</td></tr>
+<tr><td>N6,N6-dimethyllysine on K</td><td>UNIMOD:36</td><td class="num">22</td></tr>
+<tr><td>Carboxylation on E</td><td>UNIMOD:299</td><td class="num">18</td></tr>
+<tr><td>Carboxylation on D</td><td>UNIMOD:299</td><td class="num">17</td></tr>
 <tr><td>Deamidated asparagine on N</td><td>UNIMOD:7</td><td class="num">17</td></tr>
-<tr><td>N6-benzoyllysine on K</td><td>UNIMOD:136</td><td class="num">16</td></tr>
+<tr><td>Phosphorylation on Y</td><td>UNIMOD:21</td><td class="num">15</td></tr>
 <tr><td>Nitrosylation on Y</td><td>UNIMOD:354</td><td class="num">13</td></tr>
-<tr><td>Phosphotyrosine on Y</td><td>UNIMOD:21</td><td class="num">12</td></tr>
+<tr><td>N6-benzoyllysine on K</td><td>UNIMOD:136</td><td class="num">11</td></tr>
 <tr><td>N-myristoyl glycine on G</td><td>UNIMOD:45</td><td class="num">10</td></tr>
-<tr><td>N6-butyryllysine on K</td><td>UNIMOD:1289</td><td class="num">10</td></tr>
 <tr><td>N6-isonicotinyllysine on K</td><td>UNIMOD:697</td><td class="num">10</td></tr>
-<tr><td>N6-methacryllysine on K</td><td>—</td><td class="num">9</td></tr>
-<tr><td>Citrulline on R</td><td>UNIMOD:7</td><td class="num">8</td></tr>
+<tr><td>N6-butyryllysine on K</td><td>UNIMOD:1289</td><td class="num">9</td></tr>
+<tr><td>Phosphotyrosine on Y</td><td>UNIMOD:21</td><td class="num">9</td></tr>
 <tr><td>Dimethylated arginine on R</td><td>UNIMOD:36</td><td class="num">7</td></tr>
 <tr><td>N-acetylglycine on G</td><td>UNIMOD:1</td><td class="num">7</td></tr>
 <tr><td>N-acetylvaline on V</td><td>UNIMOD:1</td><td class="num">7</td></tr>
 <tr><td>N5-methylglutamine on Q</td><td>UNIMOD:34</td><td class="num">7</td></tr>
-<tr><td>Symmetric dimethylarginine on R</td><td>UNIMOD:36</td><td class="num">7</td></tr>
 <tr><td>5-hydroxylysine on K</td><td>UNIMOD:35</td><td class="num">6</td></tr>
+<tr><td>Citrulline on R</td><td>UNIMOD:7</td><td class="num">6</td></tr>
 <tr><td>Methionine (R)-sulfoxide on M</td><td>UNIMOD:35</td><td class="num">6</td></tr>
+<tr><td>N6-methacryllysine on K</td><td>—</td><td class="num">6</td></tr>
 <tr><td>Pros-methylhistidine on H</td><td>UNIMOD:34</td><td class="num">6</td></tr>
+<tr><td>Symmetric dimethylarginine on R</td><td>UNIMOD:36</td><td class="num">6</td></tr>
 <tr><td>Tele-methylhistidine on H</td><td>UNIMOD:34</td><td class="num">6</td></tr>
 <tr><td>Zinc on D</td><td>UNIMOD:954</td><td class="num">6</td></tr>
-<tr><td>Allysine on K</td><td>UNIMOD:352</td><td class="num">5</td></tr>
-<tr><td>N6-malonyllysine on K</td><td>UNIMOD:747</td><td class="num">5</td></tr>
-<tr><td>3-hydroxyproline on P</td><td>UNIMOD:35</td><td class="num">4</td></tr>
 <tr><td>5-glutamyl glycerylphosphorylethanolamine on E</td><td>UNIMOD:396</td><td class="num">4</td></tr>
+<tr><td>Allysine on K</td><td>UNIMOD:352</td><td class="num">4</td></tr>
 <tr><td>Glu to PyroGlu on Q</td><td>UNIMOD:28</td><td class="num">4</td></tr>
 <tr><td>N-acetylcysteine on C</td><td>UNIMOD:1</td><td class="num">4</td></tr>
-<tr><td>N6-(beta-hydroxybutyryl)lysine on K</td><td>UNIMOD:1849</td><td class="num">4</td></tr>
+<tr><td>3-hydroxyproline on P</td><td>UNIMOD:35</td><td class="num">3</td></tr>
 <tr><td>Cu[I] on E</td><td>UNIMOD:531</td><td class="num">3</td></tr>
 <tr><td>N-acetylproline on P</td><td>UNIMOD:1</td><td class="num">3</td></tr>
-<tr><td>S-nitrosocysteine on C</td><td>UNIMOD:275</td><td class="num">3</td></tr>
+<tr><td>N6-(beta-hydroxybutyryl)lysine on K</td><td>UNIMOD:1849</td><td class="num">3</td></tr>
+<tr><td>N6-malonyllysine on K</td><td>UNIMOD:747</td><td class="num">3</td></tr>
 <tr><td>(3S)-3-hydroxyhistidine on H</td><td>UNIMOD:35</td><td class="num">2</td></tr>
 <tr><td>4-carboxyglutamate on E</td><td>UNIMOD:299</td><td class="num">2</td></tr>
 <tr><td>N6-acetyl-N6-methyllysine on K</td><td>—</td><td class="num">2</td></tr>
-<tr><td>N6-propionyllysine on K</td><td>UNIMOD:58</td><td class="num">2</td></tr>
+<tr><td>S-nitrosocysteine on C</td><td>UNIMOD:275</td><td class="num">2</td></tr>
 <tr><td>(3S)-3-hydroxylysine on K</td><td>UNIMOD:35</td><td class="num">1</td></tr>
 <tr><td>3&#x27;-nitrotyrosine on Y</td><td>UNIMOD:354</td><td class="num">1</td></tr>
 <tr><td>4-hydroxylysine on K</td><td>UNIMOD:35</td><td class="num">1</td></tr>
 <tr><td>5-glutamyl dopamine on Q</td><td>—</td><td class="num">1</td></tr>
-<tr><td>5-glutamyl serotonin on Q</td><td>UNIMOD:1992</td><td class="num">1</td></tr>
 <tr><td>Cu[I] on D</td><td>UNIMOD:531</td><td class="num">1</td></tr>
 <tr><td>Cysteine persulfide on C</td><td>UNIMOD:421</td><td class="num">1</td></tr>
 <tr><td>Cysteine sulfinic acid (-SO2H) on C</td><td>UNIMOD:425</td><td class="num">1</td></tr>
@@ -222,7 +219,7 @@ PXD061654 is a DDA label-free dataset (Mus musculus) with 30 runs, 30 samples an
 <tr><td>N-acetylaspartate on D</td><td>UNIMOD:1</td><td class="num">1</td></tr>
 <tr><td>N-acetylglutamate on E</td><td>UNIMOD:1</td><td class="num">1</td></tr>
 <tr><td>N6-biotinyllysine on K</td><td>UNIMOD:3</td><td class="num">1</td></tr>
-<tr><td>Phosphoarginine on R</td><td>UNIMOD:21</td><td class="num">1</td></tr>
+<tr><td>N6-propionyllysine on K</td><td>UNIMOD:58</td><td class="num">1</td></tr>
 <tr><td>Pyridoxal phosphate on K</td><td>UNIMOD:46</td><td class="num">1</td></tr>
 <tr><td>S-(2-succinyl)cysteine on C</td><td>UNIMOD:957</td><td class="num">1</td></tr>
 <tr><td>S-palmitoyl cysteine on C</td><td>UNIMOD:47</td><td class="num">1</td></tr>
@@ -236,7 +233,7 @@ unknown. One chemistry can appear under two names (UniProt's and MetaMorpheus's)
 <h2>Data</h2>
 <p>The Parquet files for this dataset are not published yet.</p>
 <dl>
-<dt>Bundle</dt><dd><code>8f174dc139dc6d33</code>, written 2026-11-26T22:29:06+00:00 by ingester 1.0.0</dd>
+<dt>Bundle</dt><dd><code>f4bbc25edfcfb884</code>, written 2026-12-26T05:39:22+00:00 by ingester 1.6.1</dd>
 <dt>Reconciliation</dt><dd>every check agreed with the producer's own counts or differs within the known file-side limit: psms_target_1pct <span class="note">(see <code>catalog_reconciliation</code> for the bound)</span></dd>
 <dt>Licence</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/">CC-BY-4.0</a></dd>
 <dt>Credit</dt><dd>NCEMS Aging Proteome Working Group</dd>
@@ -244,7 +241,7 @@ unknown. One chemistry can appear under two names (UniProt's and MetaMorpheus's)
 </main>
 <footer>
 Generated by <a href="https://github.com/smith-chem-wisc/dataRepo">datarepo</a> 1.5.0 from catalog
-<code>0c757723155fd349</code>, built 2026-12-26T04:21:24+00:00 by datarepo
+<code>d3b757da6e932ce3</code>, built 2026-12-26T10:20:58+00:00 by datarepo
 1.5.0 (schema 0.0.19).
 Every number on this site is read from that catalog; cite its id with any number you reuse.
 </footer>

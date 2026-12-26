@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "0c757723155fd349",
+  "catalog_id": "d3b757da6e932ce3",
   "catalog_version": "21",
   "schema_version": "0.0.19",
   "builder_version": "1.5.0",
-  "built_utc": "2026-12-26T04:21:24+00:00",
+  "built_utc": "2026-12-26T10:20:58+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -12,7 +12,7 @@
   "dataset_id": "PXD005184",
   "accession": "PXD005184",
   "split_group": null,
-  "bundle_id": "21b3f02e04a05d9b",
+  "bundle_id": "e35501e4f1ba612d",
   "title": "Discovery of Age-Related Protein Folding Stability Differences in the Mouse Brain Proteome",
   "organisms": [
    "NCBITaxon:10090"
@@ -25,28 +25,30 @@
    "none"
   ],
   "enrichment_mixed": false,
-  "instrument_vendor": null,
+  "instrument_vendor": "Thermo",
   "search_engine": "MetaMorpheus",
   "search_engine_version": "1.1.14",
   "unique_peptides_scope": "protein_group",
   "n_runs": 48,
-  "n_samples": 384,
+  "n_samples": 128,
   "n_psms_1pct": 419004,
   "n_peptidoforms_1pct": 24045,
   "confidence_rule": "q_value_and_notch",
   "n_precursors_1pct": null,
   "n_protein_groups_1pct": 2969,
   "n_psms_all": 1658276,
-  "n_ptm_sites": 54598,
+  "n_ptm_sites": 54563,
   "n_quant_values": 2417354,
-  "n_open_findings": 5,
+  "n_open_findings": 4,
   "restrictions": [
    "quantitation"
   ],
   "split_reason": null,
-  "instruments": null,
+  "instruments": [
+   "Q Exactive Plus"
+  ],
   "search_database": "UP000000589_all_genecentric_2026_03_agingPTM-v8.xml",
-  "sdrf_status": "absent",
+  "sdrf_status": "trusted",
   "pipeline_repo": "https://github.com/smith-chem-wisc/PXReprise",
   "pipeline_commit": "4a1d636eded635db6c3e9a42b4339555a1cf1ff3",
   "organism_names": [
@@ -73,11 +75,6 @@
     "message": "no SDRF says which sample is in which channel (no curated design and no deposited SDRF); PXReprise's default design makes each file its own plex and each channel that shows a sample its own sample; the reporter values compare nothing until a design is curated (QuantProject 079)"
    },
    {
-    "code": "no_sdrf",
-    "severity": "warning",
-    "message": "No SDRF was found for this dataset, so each channel's sample is the sample its search's TmtDesign.txt names (its `Sample Name`), with nothing else known about it. There is no sample metadata: treat every sample as unannotated."
-   },
-   {
     "code": "unplaced_ptm_sites",
     "severity": "warning",
     "message": "Some modifications on peptides shared between proteins were not written to ptm_sites for one or more of those proteins, because the peptide could not be located in that protein's sequence and the producer's residue spans cannot be paired with its accessions. Of the (PSM, protein) pairs affected: 4222 named a protein that does not contain the stored peptide -- typically a PSM ambiguous between peptide sequences (level 4 or 5), where this protein carries a different candidate than the first, which is the one stored. Sites on the other proteins of the same PSMs are written. Counts are in bundle.json under protein_databases."
@@ -102,22 +99,22 @@
    {
     "modification_name": "iTRAQ-8plex on X",
     "modification": "UNIMOD:730",
-    "n_sites": 26931
+    "n_sites": 26914
    },
    {
     "modification_name": "iTRAQ-8plex on K",
     "modification": "UNIMOD:730",
-    "n_sites": 18030
+    "n_sites": 18020
    },
    {
     "modification_name": "Oxidation on M",
     "modification": "UNIMOD:35",
-    "n_sites": 5789
+    "n_sites": 5783
    },
    {
     "modification_name": "Methylthio on C",
     "modification": "UNIMOD:39",
-    "n_sites": 2314
+    "n_sites": 2312
    },
    {
     "modification_name": "Phosphoserine on S",
@@ -407,30 +404,29 @@
   },
   "findings_by_severity": {
    "error": 0,
-   "warning": 6,
+   "warning": 5,
    "info": 2
   },
   "finding_codes": [
    "count_mismatch",
    "low_core_use",
    "no_channel_design",
-   "no_sdrf",
    "occupancy_not_ingested",
    "run_counts_missing",
    "unplaced_ptm_sites",
    "unresolved_modifications"
   ],
   "bundle": {
-   "bundle_id": "21b3f02e04a05d9b",
-   "written_utc": "2026-11-27T00:10:02+00:00",
-   "ingester_version": "1.0.0",
+   "bundle_id": "e35501e4f1ba612d",
+   "written_utc": "2026-12-26T05:55:20+00:00",
+   "ingester_version": "1.6.1",
    "reconciliation_ok": true,
    "reconciliation_failed": [],
    "reconciliation_explained": [
     "psms_target_1pct"
    ]
   },
-  "summary": "PXD005184 is a DDA isobaric dataset (Mus musculus) with 48 runs, 384 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.14. At 1% FDR the search reports 419,004 PSMs and 2,969 protein groups; 24,045 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 54,598 PTM sites for it. 6 open warnings about it are recorded.",
+  "summary": "PXD005184 is a DDA isobaric dataset (Mus musculus) with 48 runs, 128 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.14. At 1% FDR the search reports 419,004 PSMs and 2,969 protein groups; 24,045 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 54,563 PTM sites for it. 5 open warnings about it are recorded.",
   "page": "datasets/PXD005184.html",
   "json": "datasets/PXD005184.json",
   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD005184.html",

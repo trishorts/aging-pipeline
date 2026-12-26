@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "0c757723155fd349",
+  "catalog_id": "d3b757da6e932ce3",
   "catalog_version": "21",
   "schema_version": "0.0.19",
   "builder_version": "1.5.0",
-  "built_utc": "2026-12-26T04:21:24+00:00",
+  "built_utc": "2026-12-26T10:20:58+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -12,7 +12,7 @@
   "dataset_id": "PXD038718",
   "accession": "PXD038718",
   "split_group": null,
-  "bundle_id": "ab6f6754d651125e",
+  "bundle_id": "ed77173da32d473b",
   "title": "An NPAS4:NuA4 complex couples synaptic activity to DNA repair",
   "organisms": [
    "NCBITaxon:10090"
@@ -25,7 +25,7 @@
    "immunoprecipitation"
   ],
   "enrichment_mixed": false,
-  "instrument_vendor": null,
+  "instrument_vendor": "Thermo",
   "search_engine": "MetaMorpheus",
   "search_engine_version": "1.1.13",
   "unique_peptides_scope": "protein_group",
@@ -37,16 +37,19 @@
   "n_precursors_1pct": null,
   "n_protein_groups_1pct": 1754,
   "n_psms_all": 1127669,
-  "n_ptm_sites": 2248,
+  "n_ptm_sites": 2096,
   "n_quant_values": 78162,
   "n_open_findings": 7,
   "restrictions": [
    "occupancy"
   ],
   "split_reason": null,
-  "instruments": null,
+  "instruments": [
+   "LTQ Orbitrap Elite",
+   "LTQ Orbitrap Velos Pro"
+  ],
   "search_database": "UP000000589_all_genecentric_2026_03_agingPTM-v3.xml",
-  "sdrf_status": "absent",
+  "sdrf_status": "trusted",
   "pipeline_repo": "https://github.com/smith-chem-wisc/PXReprise",
   "pipeline_commit": "314f6ae55a6e2fd495acf07747f48679b53d7359",
   "organism_names": [
@@ -78,11 +81,6 @@
     "message": "The search identified an unusually small fraction of the MS2 spectra. Treat absence of a protein in this dataset as weak evidence. Producer's note: 40740/429323 = 9.49% of MS2 identified (S3)"
    },
    {
-    "code": "no_sdrf",
-    "severity": "warning",
-    "message": "No SDRF was found for this dataset, so each run was given a synthetic sample of its own. There is no sample metadata: treat every sample as unannotated."
-   },
-   {
     "code": "occupancy_not_stored",
     "severity": "warning",
     "message": "Of 4480 occupancy entries MetaMorpheus wrote, some are not in ptm_stoichiometry: 985 site not in ptm_sites. 'site not in ptm_sites' means the entry's site has no ptm_sites row to key on; 'not determinable' means a cell's segments could not be assigned to its accessions from the sequences (QuantProject DEF-OCC-ACCESSION), which is never guessed. Absence of a row for these sites is therefore not NA. A 'duplicate' is a second entry for a (site, run) that already has a row: one with identical values loses nothing; one with DIFFERENT values means MetaMorpheus wrote two answers and the first in file order was stored (examples in bundle.json occupancy.differing_duplicates; which one should be stored is QuantProject's to define)."
@@ -91,6 +89,11 @@
     "code": "peptide_rows_localization_ambiguous",
     "severity": "warning",
     "message": "7 row(s) of AllQuantifiedPeptides.tsv name several full sequences, joined by `|`: a peptide whose modification site the search did not settle (MetaMorpheus #2917). Their 13 value(s) are not stored, since storing them under one of the sequences would place them on a site the search never decided. The PSMs behind them are in `psms`. E.g. `ADADK[Common Biological:Acetylation on K]SEAAAGDDGSQQQPAEPR|[Common Biological:Acetylation on X]ADADKSEAAAGDDGSQQQPAEPR`, `ESS[UniProt:Phosphoserine on S]PLYSPGFSDSTSAAK|ES[UniProt:Phosphoserine on S]SPLYSPGFSDSTSAAK`, `ESS[UniProt:Phosphoserine on S]PLYS[UniProt:Phosphoserine on S]PGFSDSTSAAK|ES[UniProt:Phosphoserine on S]SPLYS[UniProt:Phosphoserine on S]PGFSDSTSAAK`."
+   },
+   {
+    "code": "sdrf_uncoded",
+    "severity": "warning",
+    "message": "The deposited SDRF describes its samples only as text with no ontology term, so the curated organism part, cell type, disease and individual columns are empty. The text is in sample_characteristics: disease: normal; organism part: cerebral cortex, forebrain without hippocampus and striatum, hippocampus. Match on it as text; it has not been mapped to a term."
    },
    {
     "code": "unplaced_ptm_sites",
@@ -107,17 +110,17 @@
    {
     "modification_name": "Oxidation on M",
     "modification": "UNIMOD:35",
-    "n_sites": 1400
+    "n_sites": 1345
    },
    {
     "modification_name": "Phosphoserine on S",
     "modification": "UNIMOD:21",
-    "n_sites": 200
+    "n_sites": 187
    },
    {
     "modification_name": "Carbamidomethyl on C",
     "modification": "UNIMOD:4",
-    "n_sites": 186
+    "n_sites": 125
    },
    {
     "modification_name": "N-acetylalanine on A",
@@ -127,12 +130,7 @@
    {
     "modification_name": "Hydroxylation on P",
     "modification": "UNIMOD:35",
-    "n_sites": 43
-   },
-   {
-    "modification_name": "Phosphothreonine on T",
-    "modification": "UNIMOD:21",
-    "n_sites": 28
+    "n_sites": 42
    },
    {
     "modification_name": "N-acetylserine on S",
@@ -140,24 +138,19 @@
     "n_sites": 27
    },
    {
+    "modification_name": "Phosphothreonine on T",
+    "modification": "UNIMOD:21",
+    "n_sites": 26
+   },
+   {
     "modification_name": "Acetylation on X",
     "modification": "UNIMOD:1",
-    "n_sites": 23
+    "n_sites": 22
    },
    {
     "modification_name": "N-acetylmethionine on M",
     "modification": "UNIMOD:1",
     "n_sites": 21
-   },
-   {
-    "modification_name": "4-hydroxyproline on P",
-    "modification": "UNIMOD:35",
-    "n_sites": 17
-   },
-   {
-    "modification_name": "Phosphorylation on S",
-    "modification": "UNIMOD:21",
-    "n_sites": 17
    },
    {
     "modification_name": "GG (Ubiquitination Site) on K",
@@ -170,6 +163,16 @@
     "n_sites": 15
    },
    {
+    "modification_name": "Phosphorylation on S",
+    "modification": "UNIMOD:21",
+    "n_sites": 15
+   },
+   {
+    "modification_name": "4-hydroxyproline on P",
+    "modification": "UNIMOD:35",
+    "n_sites": 14
+   },
+   {
     "modification_name": "N6-acetyllysine on K",
     "modification": "UNIMOD:1",
     "n_sites": 12
@@ -177,7 +180,7 @@
    {
     "modification_name": "Phosphorylation on T",
     "modification": "UNIMOD:21",
-    "n_sites": 11
+    "n_sites": 10
    },
    {
     "modification_name": "Asymmetric dimethylarginine on R",
@@ -190,11 +193,6 @@
     "n_sites": 9
    },
    {
-    "modification_name": "Hydroxylation on K",
-    "modification": "UNIMOD:35",
-    "n_sites": 7
-   },
-   {
     "modification_name": "N-acetylthreonine on T",
     "modification": "UNIMOD:1",
     "n_sites": 7
@@ -205,19 +203,24 @@
     "n_sites": 6
    },
    {
-    "modification_name": "Methylation on K",
-    "modification": "UNIMOD:34",
+    "modification_name": "Hydroxylation on K",
+    "modification": "UNIMOD:35",
     "n_sites": 6
-   },
-   {
-    "modification_name": "HexNAc on S",
-    "modification": "UNIMOD:43",
-    "n_sites": 5
    },
    {
     "modification_name": "Omega-N-methylarginine on R",
     "modification": "UNIMOD:34",
     "n_sites": 5
+   },
+   {
+    "modification_name": "Methylation on K",
+    "modification": "UNIMOD:34",
+    "n_sites": 4
+   },
+   {
+    "modification_name": "HexNAc on S",
+    "modification": "UNIMOD:43",
+    "n_sites": 3
    },
    {
     "modification_name": "N-acetylglycine on G",
@@ -238,16 +241,6 @@
     "modification_name": "Tele-methylhistidine on H",
     "modification": "UNIMOD:34",
     "n_sites": 3
-   },
-   {
-    "modification_name": "3-hydroxyproline on P",
-    "modification": "UNIMOD:35",
-    "n_sites": 2
-   },
-   {
-    "modification_name": "5-glutamyl glycerylphosphorylethanolamine on E",
-    "modification": "UNIMOD:396",
-    "n_sites": 2
    },
    {
     "modification_name": "Dimethylated arginine on R",
@@ -300,16 +293,6 @@
     "n_sites": 1
    },
    {
-    "modification_name": "Glutarylation on K",
-    "modification": "UNIMOD:1848",
-    "n_sites": 1
-   },
-   {
-    "modification_name": "Hydroxyproline on P",
-    "modification": "UNIMOD:35",
-    "n_sites": 1
-   },
-   {
     "modification_name": "N6,N6,N6-trimethyllysine on K",
     "modification": "UNIMOD:37",
     "n_sites": 1
@@ -321,16 +304,6 @@
    },
    {
     "modification_name": "N6-succinyllysine on K",
-    "modification": "UNIMOD:64",
-    "n_sites": 1
-   },
-   {
-    "modification_name": "Phosphorylation on Y",
-    "modification": "UNIMOD:21",
-    "n_sites": 1
-   },
-   {
-    "modification_name": "Succinylation on K",
     "modification": "UNIMOD:64",
     "n_sites": 1
    },
@@ -360,21 +333,21 @@
    "high_contamination",
    "low_core_use",
    "low_id_rate",
-   "no_sdrf",
    "occupancy_decoy_groups",
    "occupancy_not_stored",
    "peptide_rows_localization_ambiguous",
+   "sdrf_uncoded",
    "unplaced_ptm_sites"
   ],
   "bundle": {
-   "bundle_id": "ab6f6754d651125e",
-   "written_utc": "2026-11-26T23:48:19+00:00",
-   "ingester_version": "1.0.0",
+   "bundle_id": "ed77173da32d473b",
+   "written_utc": "2026-12-26T05:54:21+00:00",
+   "ingester_version": "1.6.1",
    "reconciliation_ok": true,
    "reconciliation_failed": [],
    "reconciliation_explained": []
   },
-  "summary": "PXD038718 is a DDA label-free dataset (Mus musculus) with 14 runs, 14 samples and enrichment: immunoprecipitation. It was reanalysed with MetaMorpheus 1.1.13. At 1% FDR the search reports 40,740 PSMs and 1,754 protein groups; 8,131 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 2,248 PTM sites for it. 8 open warnings about it are recorded.",
+  "summary": "PXD038718 is a DDA label-free dataset (Mus musculus) with 14 runs, 14 samples and enrichment: immunoprecipitation. It was reanalysed with MetaMorpheus 1.1.13. At 1% FDR the search reports 40,740 PSMs and 1,754 protein groups; 8,131 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 2,096 PTM sites for it. 8 open warnings about it are recorded.",
   "page": "datasets/PXD038718.html",
   "json": "datasets/PXD038718.json",
   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD038718.html",

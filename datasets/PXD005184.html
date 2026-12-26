@@ -19,11 +19,11 @@
  "name": "PXD005184 reanalysis: Discovery of Age-Related Protein Folding Stability Differences in the Mouse Brain Proteome",
  "identifier": [
   "PXD005184",
-  "datarepo:bundle:21b3f02e04a05d9b"
+  "datarepo:bundle:e35501e4f1ba612d"
  ],
- "description": "PXD005184 is a DDA isobaric dataset (Mus musculus) with 48 runs, 384 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.14. At 1% FDR the search reports 419,004 PSMs and 2,969 protein groups; 24,045 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 54,598 PTM sites for it. 6 open warnings about it are recorded.",
- "version": "21b3f02e04a05d9b",
- "dateModified": "2026-11-27T00:10:02+00:00",
+ "description": "PXD005184 is a DDA isobaric dataset (Mus musculus) with 48 runs, 128 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.14. At 1% FDR the search reports 419,004 PSMs and 2,969 protein groups; 24,045 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 54,563 PTM sites for it. 5 open warnings about it are recorded.",
+ "version": "e35501e4f1ba612d",
+ "dateModified": "2026-12-26T05:55:20+00:00",
  "keywords": [
   "proteomics",
   "mass spectrometry",
@@ -47,7 +47,7 @@
  },
  "includedInDataCatalog": {
   "@type": "DataCatalog",
-  "name": "datarepo catalog 0c757723155fd349",
+  "name": "datarepo catalog d3b757da6e932ce3",
   "url": "https://trishorts.github.io/aging-pipeline/index.html"
  }
 }
@@ -61,15 +61,14 @@
 </header>
 <main>
 <div class="generated"><span class="label">Generated summary</span>
-PXD005184 is a DDA isobaric dataset (Mus musculus) with 48 runs, 384 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.14. At 1% FDR the search reports 419,004 PSMs and 2,969 protein groups; 24,045 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 54,598 PTM sites for it. 6 open warnings about it are recorded.
+PXD005184 is a DDA isobaric dataset (Mus musculus) with 48 runs, 128 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.14. At 1% FDR the search reports 419,004 PSMs and 2,969 protein groups; 24,045 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 54,563 PTM sites for it. 5 open warnings about it are recorded.
 <br><span class="note">Written from catalog fields only (D17), with no model involved. It says nothing the tables below do not.</span></div>
 
 <h2>Open findings</h2>
-<p><strong>Recorded against this dataset: 0 errors, 6 warnings and 2 for information</strong></p>
+<p><strong>Recorded against this dataset: 0 errors, 5 warnings and 2 for information</strong></p>
 <div class="finding warning"><span class="code">count_mismatch</span> <span class="note">warning</span><br>The bundle holds 419004 where the producer reported 419321 (results.txt: All target PSMs with q-value &lt;= 0.01 (pxreprise:DEF-PSM-1PCT v1)). Both numbers are kept; treat the producer&#x27;s as canonical until the difference is explained.</div>
 <div class="finding warning"><span class="code">low_core_use</span> <span class="note">warning</span><br>11.73 avg cores of 32 allowed (S5)</div>
 <div class="finding warning"><span class="code">no_channel_design</span> <span class="note">warning</span><br>no SDRF says which sample is in which channel (no curated design and no deposited SDRF); PXReprise&#x27;s default design makes each file its own plex and each channel that shows a sample its own sample; the reporter values compare nothing until a design is curated (QuantProject 079)</div>
-<div class="finding warning"><span class="code">no_sdrf</span> <span class="note">warning</span><br>No SDRF was found for this dataset, so each channel&#x27;s sample is the sample its search&#x27;s TmtDesign.txt names (its `Sample Name`), with nothing else known about it. There is no sample metadata: treat every sample as unannotated.</div>
 <div class="finding warning"><span class="code">unplaced_ptm_sites</span> <span class="note">warning</span><br>Some modifications on peptides shared between proteins were not written to ptm_sites for one or more of those proteins, because the peptide could not be located in that protein&#x27;s sequence and the producer&#x27;s residue spans cannot be paired with its accessions. Of the (PSM, protein) pairs affected: 4222 named a protein that does not contain the stored peptide -- typically a PSM ambiguous between peptide sequences (level 4 or 5), where this protein carries a different candidate than the first, which is the one stored. Sites on the other proteins of the same PSMs are written. Counts are in bundle.json under protein_databases.</div>
 <div class="finding warning"><span class="code">unresolved_modifications</span> <span class="note">warning</span><br>4 modification(s) could not be mapped to a UNIMOD accession or a mass, and are carried in ProForma as [Info:...] tags: UniProt:5-glutamyl histamine on Q, UniProt:Lysino-D-alanine (Lys) on K, UniProt:Omega-hydroxyceramide glutamate ester on Q, UniProt:S-(15-deoxy-Delta12,14-prostaglandin J2-9-yl)cysteine on C. Their ptm_sites rows exist and carry modification_name, with modification null, so a query by name finds them and a query by UNIMOD accession will not.</div>
 <div class="finding info"><span class="code">occupancy_not_ingested</span> <span class="note">info</span><br>PTM site occupancy was not stored: this is a iTRAQ dataset, and MetaMorpheus computes intensity occupancy for label-free searches only; its count occupancy is per file, repeated on every channel (QuantProject DEF-OCC-INT). `ptm_stoichiometry` has no rows here because of that, not because no site was modified.</div>
@@ -80,7 +79,7 @@ PXD005184 is a DDA isobaric dataset (Mus musculus) with 48 runs, 384 samples and
 <tr><td>PSMs at 1% FDR</td><td class="num">419,004</td></tr>
 <tr><td>Peptidoforms at 1% (q-value and notch q-value)</td><td class="num">24,045</td></tr>
 <tr><td>Protein groups at 1% FDR</td><td class="num">2,969</td></tr>
-<tr><td>PTM sites</td><td class="num">54,598</td></tr>
+<tr><td>PTM sites</td><td class="num">54,563</td></tr>
 <tr><td>Quantitative values</td><td class="num">2,417,354</td></tr>
 <tr><td>PSMs, all (including decoys and sub-threshold)</td><td class="num">1,658,276</td></tr>
 <tr><td>MS2 identification rate <span class="note">(pxreprise:DEF-ID-RATE)</span></td><td class="num">28.9%</td></tr>
@@ -94,9 +93,9 @@ PXD005184 is a DDA isobaric dataset (Mus musculus) with 48 runs, 384 samples and
 <dt>Quantification</dt><dd>isobaric <span class="note">(value scale reporter_ms2: never pool values across scales)</span></dd>
 <dt>Labelling</dt><dd>iTRAQ</dd>
 <dt>Enrichment</dt><dd>none</dd>
-<dt>Instrument vendor</dt><dd>not recorded</dd>
-<dt>Runs / samples</dt><dd>48 / 384</dd>
-<dt>Sample metadata</dt><dd>absent</dd>
+<dt>Instrument vendor</dt><dd>Thermo</dd>
+<dt>Runs / samples</dt><dd>48 / 128</dd>
+<dt>Sample metadata</dt><dd>trusted</dd>
 <dt>Search engine</dt><dd>MetaMorpheus 1.1.14</dd>
 <dt>Protein database</dt><dd>UP000000589_all_genecentric_2026_03_agingPTM-v8.xml</dd>
 <dt>Pipeline commit</dt><dd><a href="https://github.com/smith-chem-wisc/PXReprise/tree/4a1d636eded635db6c3e9a42b4339555a1cf1ff3">4a1d636eded6</a></dd>
@@ -106,10 +105,10 @@ PXD005184 is a DDA isobaric dataset (Mus musculus) with 48 runs, 384 samples and
 <div class="scroll"><table>
 <thead><tr><th>Search engine's name</th><th>UNIMOD</th><th class="num">Sites</th></tr></thead>
 <tbody>
-<tr><td>iTRAQ-8plex on X</td><td>UNIMOD:730</td><td class="num">26,931</td></tr>
-<tr><td>iTRAQ-8plex on K</td><td>UNIMOD:730</td><td class="num">18,030</td></tr>
-<tr><td>Oxidation on M</td><td>UNIMOD:35</td><td class="num">5,789</td></tr>
-<tr><td>Methylthio on C</td><td>UNIMOD:39</td><td class="num">2,314</td></tr>
+<tr><td>iTRAQ-8plex on X</td><td>UNIMOD:730</td><td class="num">26,914</td></tr>
+<tr><td>iTRAQ-8plex on K</td><td>UNIMOD:730</td><td class="num">18,020</td></tr>
+<tr><td>Oxidation on M</td><td>UNIMOD:35</td><td class="num">5,783</td></tr>
+<tr><td>Methylthio on C</td><td>UNIMOD:39</td><td class="num">2,312</td></tr>
 <tr><td>Phosphoserine on S</td><td>UNIMOD:21</td><td class="num">156</td></tr>
 <tr><td>N-acetylalanine on A</td><td>UNIMOD:1</td><td class="num">152</td></tr>
 <tr><td>Acetylation on X</td><td>UNIMOD:1</td><td class="num">107</td></tr>
@@ -174,7 +173,7 @@ unknown. One chemistry can appear under two names (UniProt's and MetaMorpheus's)
 <h2>Data</h2>
 <p>The Parquet files for this dataset are not published yet.</p>
 <dl>
-<dt>Bundle</dt><dd><code>21b3f02e04a05d9b</code>, written 2026-11-27T00:10:02+00:00 by ingester 1.0.0</dd>
+<dt>Bundle</dt><dd><code>e35501e4f1ba612d</code>, written 2026-12-26T05:55:20+00:00 by ingester 1.6.1</dd>
 <dt>Reconciliation</dt><dd>every check agreed with the producer's own counts or differs within the known file-side limit: psms_target_1pct <span class="note">(see <code>catalog_reconciliation</code> for the bound)</span></dd>
 <dt>Licence</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/">CC-BY-4.0</a></dd>
 <dt>Credit</dt><dd>NCEMS Aging Proteome Working Group</dd>
@@ -182,7 +181,7 @@ unknown. One chemistry can appear under two names (UniProt's and MetaMorpheus's)
 </main>
 <footer>
 Generated by <a href="https://github.com/smith-chem-wisc/dataRepo">datarepo</a> 1.5.0 from catalog
-<code>0c757723155fd349</code>, built 2026-12-26T04:21:24+00:00 by datarepo
+<code>d3b757da6e932ce3</code>, built 2026-12-26T10:20:58+00:00 by datarepo
 1.5.0 (schema 0.0.19).
 Every number on this site is read from that catalog; cite its id with any number you reuse.
 </footer>

@@ -19,11 +19,11 @@
  "name": "PXD006743 reanalysis: Proteome-wide changes in primary skin keratinocytes exposed to diesel particulate extract – a role for antioxidants in skin health",
  "identifier": [
   "PXD006743",
-  "datarepo:bundle:da2003f395593cd6"
+  "datarepo:bundle:903d3120d03eee62"
  ],
- "description": "PXD006743 is a DDA isobaric dataset (Homo sapiens) with 37 runs, 222 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.14. At 1% FDR the search reports 201,836 PSMs and 6,079 protein groups; 50,900 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 100,979 PTM sites for it. 5 open warnings about it are recorded.",
- "version": "da2003f395593cd6",
- "dateModified": "2026-11-27T01:18:40+00:00",
+ "description": "PXD006743 is a DDA isobaric dataset (Homo sapiens) with 37 runs, 6 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.14. At 1% FDR the search reports 201,836 PSMs and 6,079 protein groups; 50,900 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 100,947 PTM sites for it. 4 open warnings about it are recorded.",
+ "version": "903d3120d03eee62",
+ "dateModified": "2026-12-26T06:06:06+00:00",
  "keywords": [
   "proteomics",
   "mass spectrometry",
@@ -47,7 +47,7 @@
  },
  "includedInDataCatalog": {
   "@type": "DataCatalog",
-  "name": "datarepo catalog 0c757723155fd349",
+  "name": "datarepo catalog d3b757da6e932ce3",
   "url": "https://trishorts.github.io/aging-pipeline/index.html"
  }
 }
@@ -61,15 +61,14 @@
 </header>
 <main>
 <div class="generated"><span class="label">Generated summary</span>
-PXD006743 is a DDA isobaric dataset (Homo sapiens) with 37 runs, 222 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.14. At 1% FDR the search reports 201,836 PSMs and 6,079 protein groups; 50,900 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 100,979 PTM sites for it. 5 open warnings about it are recorded.
+PXD006743 is a DDA isobaric dataset (Homo sapiens) with 37 runs, 6 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.14. At 1% FDR the search reports 201,836 PSMs and 6,079 protein groups; 50,900 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 100,947 PTM sites for it. 4 open warnings about it are recorded.
 <br><span class="note">Written from catalog fields only (D17), with no model involved. It says nothing the tables below do not.</span></div>
 
 <h2>Open findings</h2>
-<p><strong>Recorded against this dataset: 0 errors, 5 warnings and 3 for information</strong></p>
+<p><strong>Recorded against this dataset: 0 errors, 4 warnings and 3 for information</strong></p>
 <div class="finding warning"><span class="code">count_mismatch</span> <span class="note">warning</span><br>The bundle holds 201836 where the producer reported 201837 (results.txt: All target PSMs with q-value &lt;= 0.01 (pxreprise:DEF-PSM-1PCT v1)). Both numbers are kept; treat the producer&#x27;s as canonical until the difference is explained.</div>
 <div class="finding warning"><span class="code">low_core_use</span> <span class="note">warning</span><br>13.53 avg cores of 32 allowed (S5)</div>
 <div class="finding warning"><span class="code">no_channel_design</span> <span class="note">warning</span><br>no SDRF says which sample is in which channel (no curated design and no deposited SDRF); PXReprise&#x27;s default design makes each file its own plex and each channel that shows a sample its own sample (marked empty, holding none: 127C in 37 file(s), 128N in 37 file(s), 128C in 37 file(s), 129N in 37 file(s)); the reporter values compare nothing until a design is curated (QuantProject 079)</div>
-<div class="finding warning"><span class="code">no_sdrf</span> <span class="note">warning</span><br>No SDRF was found for this dataset, so each channel&#x27;s sample is the sample its search&#x27;s TmtDesign.txt names (its `Sample Name`), with nothing else known about it. There is no sample metadata: treat every sample as unannotated.</div>
 <div class="finding warning"><span class="code">unplaced_ptm_sites</span> <span class="note">warning</span><br>Some modifications on peptides shared between proteins were not written to ptm_sites for one or more of those proteins, because the peptide could not be located in that protein&#x27;s sequence and the producer&#x27;s residue spans cannot be paired with its accessions. Of the (PSM, protein) pairs affected: 1942 named a protein that does not contain the stored peptide -- typically a PSM ambiguous between peptide sequences (level 4 or 5), where this protein carries a different candidate than the first, which is the one stored. Sites on the other proteins of the same PSMs are written. Counts are in bundle.json under protein_databases.</div>
 <div class="finding info"><span class="code">isobaric_reference_channels</span> <span class="note">info</span><br>148 channel(s) of the search&#x27;s TmtDesign.txt are not study samples: `Sample Type` empty: `PXD006743:Loreal_DPE_6plex_R1_10:TMT127C`, `PXD006743:Loreal_DPE_6plex_R1_10:TMT128C`, `PXD006743:Loreal_DPE_6plex_R1_10:TMT128N`, `PXD006743:Loreal_DPE_6plex_R1_10:TMT129N`, `PXD006743:Loreal_DPE_6plex_R1_11:TMT127C` and 143 more. Their values measure that reference, not a sample of the question. The design is copied in `sources/`, and each assay keeps its `Sample Type` (`assays.design_sample_type`). A channel marked `empty` had no sample put in it: unless the SDRF names one for it, its assay has no `sample_id`, and its values are kept as measured (isotope spill-over from a neighbouring channel, PXReprise 098), so a count of samples never counts it and a median across a run&#x27;s channels must leave it out.</div>
 <div class="finding info"><span class="code">occupancy_not_ingested</span> <span class="note">info</span><br>PTM site occupancy was not stored: this is a TMT dataset, and MetaMorpheus computes intensity occupancy for label-free searches only; its count occupancy is per file, repeated on every channel (QuantProject DEF-OCC-INT). `ptm_stoichiometry` has no rows here because of that, not because no site was modified.</div>
@@ -80,7 +79,7 @@ PXD006743 is a DDA isobaric dataset (Homo sapiens) with 37 runs, 222 samples and
 <tr><td>PSMs at 1% FDR</td><td class="num">201,836</td></tr>
 <tr><td>Peptidoforms at 1% (q-value and notch q-value)</td><td class="num">50,900</td></tr>
 <tr><td>Protein groups at 1% FDR</td><td class="num">6,079</td></tr>
-<tr><td>PTM sites</td><td class="num">100,979</td></tr>
+<tr><td>PTM sites</td><td class="num">100,947</td></tr>
 <tr><td>Quantitative values</td><td class="num">1,690,181</td></tr>
 <tr><td>PSMs, all (including decoys and sub-threshold)</td><td class="num">470,810</td></tr>
 <tr><td>MS2 identification rate <span class="note">(pxreprise:DEF-ID-RATE)</span></td><td class="num">28.2%</td></tr>
@@ -94,9 +93,9 @@ PXD006743 is a DDA isobaric dataset (Homo sapiens) with 37 runs, 222 samples and
 <dt>Quantification</dt><dd>isobaric <span class="note">(value scale reporter_ms3: never pool values across scales)</span></dd>
 <dt>Labelling</dt><dd>TMT</dd>
 <dt>Enrichment</dt><dd>none</dd>
-<dt>Instrument vendor</dt><dd>not recorded</dd>
-<dt>Runs / samples</dt><dd>37 / 222</dd>
-<dt>Sample metadata</dt><dd>absent</dd>
+<dt>Instrument vendor</dt><dd>Thermo</dd>
+<dt>Runs / samples</dt><dd>37 / 6</dd>
+<dt>Sample metadata</dt><dd>trusted</dd>
 <dt>Search engine</dt><dd>MetaMorpheus 1.1.14</dd>
 <dt>Protein database</dt><dd>UP000005640_all_genecentric_2026_03_agingPTM-v8.xml</dd>
 <dt>Pipeline commit</dt><dd><a href="https://github.com/smith-chem-wisc/PXReprise/tree/4a1d636eded635db6c3e9a42b4339555a1cf1ff3">4a1d636eded6</a></dd>
@@ -106,14 +105,14 @@ PXD006743 is a DDA isobaric dataset (Homo sapiens) with 37 runs, 222 samples and
 <div class="scroll"><table>
 <thead><tr><th>Search engine's name</th><th>UNIMOD</th><th class="num">Sites</th></tr></thead>
 <tbody>
-<tr><td>TMT10 on X</td><td>UNIMOD:737</td><td class="num">54,258</td></tr>
-<tr><td>TMT10 on K</td><td>UNIMOD:737</td><td class="num">35,739</td></tr>
+<tr><td>TMT10 on X</td><td>UNIMOD:737</td><td class="num">54,244</td></tr>
+<tr><td>TMT10 on K</td><td>UNIMOD:737</td><td class="num">35,726</td></tr>
 <tr><td>Carbamidomethyl on C</td><td>UNIMOD:4</td><td class="num">6,944</td></tr>
-<tr><td>Oxidation on M</td><td>UNIMOD:35</td><td class="num">2,102</td></tr>
+<tr><td>Oxidation on M</td><td>UNIMOD:35</td><td class="num">2,101</td></tr>
 <tr><td>Phosphoserine on S</td><td>UNIMOD:21</td><td class="num">148</td></tr>
 <tr><td>N-acetylalanine on A</td><td>UNIMOD:1</td><td class="num">80</td></tr>
 <tr><td>Phosphorylation on S</td><td>UNIMOD:21</td><td class="num">60</td></tr>
-<tr><td>N-acetylmethionine on M</td><td>UNIMOD:1</td><td class="num">55</td></tr>
+<tr><td>N-acetylmethionine on M</td><td>UNIMOD:1</td><td class="num">54</td></tr>
 <tr><td>N-acetylserine on S</td><td>UNIMOD:1</td><td class="num">42</td></tr>
 <tr><td>Acetylation on X</td><td>UNIMOD:1</td><td class="num">35</td></tr>
 <tr><td>N6-acetyllysine on K</td><td>UNIMOD:1</td><td class="num">30</td></tr>
@@ -169,7 +168,7 @@ unknown. One chemistry can appear under two names (UniProt's and MetaMorpheus's)
 <h2>Data</h2>
 <p>The Parquet files for this dataset are not published yet.</p>
 <dl>
-<dt>Bundle</dt><dd><code>da2003f395593cd6</code>, written 2026-11-27T01:18:40+00:00 by ingester 1.0.0</dd>
+<dt>Bundle</dt><dd><code>903d3120d03eee62</code>, written 2026-12-26T06:06:06+00:00 by ingester 1.6.1</dd>
 <dt>Reconciliation</dt><dd>every check agreed with the producer's own counts or differs within the known file-side limit: psms_target_1pct <span class="note">(see <code>catalog_reconciliation</code> for the bound)</span></dd>
 <dt>Licence</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/">CC-BY-4.0</a></dd>
 <dt>Credit</dt><dd>NCEMS Aging Proteome Working Group</dd>
@@ -177,7 +176,7 @@ unknown. One chemistry can appear under two names (UniProt's and MetaMorpheus's)
 </main>
 <footer>
 Generated by <a href="https://github.com/smith-chem-wisc/dataRepo">datarepo</a> 1.5.0 from catalog
-<code>0c757723155fd349</code>, built 2026-12-26T04:21:24+00:00 by datarepo
+<code>d3b757da6e932ce3</code>, built 2026-12-26T10:20:58+00:00 by datarepo
 1.5.0 (schema 0.0.19).
 Every number on this site is read from that catalog; cite its id with any number you reuse.
 </footer>

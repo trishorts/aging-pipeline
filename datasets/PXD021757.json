@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "0c757723155fd349",
+  "catalog_id": "d3b757da6e932ce3",
   "catalog_version": "21",
   "schema_version": "0.0.19",
   "builder_version": "1.5.0",
-  "built_utc": "2026-12-26T04:21:24+00:00",
+  "built_utc": "2026-12-26T10:20:58+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -12,7 +12,7 @@
   "dataset_id": "PXD021757",
   "accession": "PXD021757",
   "split_group": null,
-  "bundle_id": "828b09375048c72a",
+  "bundle_id": "9bd8d1fbc00e0596",
   "title": "Epigenetic inactivation of the autophagy-lysosomal system in the Parkinson’s disease appendix",
   "organisms": [
    "NCBITaxon:9606"
@@ -25,28 +25,30 @@
    "none"
   ],
   "enrichment_mixed": false,
-  "instrument_vendor": null,
+  "instrument_vendor": "Thermo",
   "search_engine": "MetaMorpheus",
   "search_engine_version": "1.1.14",
   "unique_peptides_scope": "protein_group",
   "n_runs": 8,
-  "n_samples": 80,
+  "n_samples": 10,
   "n_psms_1pct": 33860,
   "n_peptidoforms_1pct": 19028,
   "confidence_rule": "q_value_and_notch",
   "n_precursors_1pct": null,
   "n_protein_groups_1pct": 3183,
   "n_psms_all": 64953,
-  "n_ptm_sites": 41376,
+  "n_ptm_sites": 41347,
   "n_quant_values": 422934,
-  "n_open_findings": 3,
+  "n_open_findings": 2,
   "restrictions": [
    "quantitation"
   ],
   "split_reason": null,
-  "instruments": null,
+  "instruments": [
+   "Orbitrap Exploris 480"
+  ],
   "search_database": "UP000005640_all_genecentric_2026_03_agingPTM-v8.xml",
-  "sdrf_status": "absent",
+  "sdrf_status": "trusted",
   "pipeline_repo": "https://github.com/smith-chem-wisc/PXReprise",
   "pipeline_commit": "d230a91b4c0e804faff5a13e3711166c49008c8c",
   "organism_names": [
@@ -68,11 +70,6 @@
     "message": "no SDRF says which sample is in which channel (no curated design and no deposited SDRF); PXReprise's default design makes each file its own plex and each channel that shows a sample its own sample; the reporter values compare nothing until a design is curated (QuantProject 079)"
    },
    {
-    "code": "no_sdrf",
-    "severity": "warning",
-    "message": "No SDRF was found for this dataset, so each channel's sample is the sample its search's TmtDesign.txt names (its `Sample Name`), with nothing else known about it. There is no sample metadata: treat every sample as unannotated."
-   },
-   {
     "code": "unplaced_ptm_sites",
     "severity": "warning",
     "message": "Some modifications on peptides shared between proteins were not written to ptm_sites for one or more of those proteins, because the peptide could not be located in that protein's sequence and the producer's residue spans cannot be paired with its accessions. Of the (PSM, protein) pairs affected: 182 named a protein that does not contain the stored peptide -- typically a PSM ambiguous between peptide sequences (level 4 or 5), where this protein carries a different candidate than the first, which is the one stored. Sites on the other proteins of the same PSMs are written. Counts are in bundle.json under protein_databases."
@@ -92,22 +89,22 @@
    {
     "modification_name": "TMT10 on X",
     "modification": "UNIMOD:737",
-    "n_sites": 20418
+    "n_sites": 20404
    },
    {
     "modification_name": "TMT10 on K",
     "modification": "UNIMOD:737",
-    "n_sites": 14367
+    "n_sites": 14357
    },
    {
     "modification_name": "Carbamidomethyl on C",
     "modification": "UNIMOD:4",
-    "n_sites": 3404
+    "n_sites": 3402
    },
    {
     "modification_name": "Oxidation on M",
     "modification": "UNIMOD:35",
-    "n_sites": 2590
+    "n_sites": 2588
    },
    {
     "modification_name": "4-hydroxyproline on P",
@@ -235,11 +232,6 @@
     "n_sites": 2
    },
    {
-    "modification_name": "N6-(2-hydroxyisobutyryl)lysine on K",
-    "modification": "UNIMOD:1849",
-    "n_sites": 2
-   },
-   {
     "modification_name": "N6-glutaryllysine on K",
     "modification": "UNIMOD:1848",
     "n_sites": 2
@@ -285,6 +277,11 @@
     "n_sites": 1
    },
    {
+    "modification_name": "N6-(2-hydroxyisobutyryl)lysine on K",
+    "modification": "UNIMOD:1849",
+    "n_sites": 1
+   },
+   {
     "modification_name": "Phosphorylation on Y",
     "modification": "UNIMOD:21",
     "n_sites": 1
@@ -307,26 +304,25 @@
   },
   "findings_by_severity": {
    "error": 0,
-   "warning": 4,
+   "warning": 3,
    "info": 2
   },
   "finding_codes": [
    "low_core_use",
    "no_channel_design",
-   "no_sdrf",
    "occupancy_not_ingested",
    "run_counts_missing",
    "unplaced_ptm_sites"
   ],
   "bundle": {
-   "bundle_id": "828b09375048c72a",
-   "written_utc": "2026-11-27T01:37:55+00:00",
-   "ingester_version": "1.0.0",
+   "bundle_id": "9bd8d1fbc00e0596",
+   "written_utc": "2026-12-26T06:06:53+00:00",
+   "ingester_version": "1.6.1",
    "reconciliation_ok": true,
    "reconciliation_failed": [],
    "reconciliation_explained": []
   },
-  "summary": "PXD021757 is a DDA isobaric dataset (Homo sapiens) with 8 runs, 80 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.14. At 1% FDR the search reports 33,860 PSMs and 3,183 protein groups; 19,028 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 41,376 PTM sites for it. 4 open warnings about it are recorded.",
+  "summary": "PXD021757 is a DDA isobaric dataset (Homo sapiens) with 8 runs, 10 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.14. At 1% FDR the search reports 33,860 PSMs and 3,183 protein groups; 19,028 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 41,347 PTM sites for it. 3 open warnings about it are recorded.",
   "page": "datasets/PXD021757.html",
   "json": "datasets/PXD021757.json",
   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD021757.html",

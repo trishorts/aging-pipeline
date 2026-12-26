@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "0c757723155fd349",
+  "catalog_id": "d3b757da6e932ce3",
   "catalog_version": "21",
   "schema_version": "0.0.19",
   "builder_version": "1.5.0",
-  "built_utc": "2026-12-26T04:21:24+00:00",
+  "built_utc": "2026-12-26T10:20:58+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -12,7 +12,7 @@
   "dataset_id": "PXD006743",
   "accession": "PXD006743",
   "split_group": null,
-  "bundle_id": "da2003f395593cd6",
+  "bundle_id": "903d3120d03eee62",
   "title": "Proteome-wide changes in primary skin keratinocytes exposed to diesel particulate extract – a role for antioxidants in skin health",
   "organisms": [
    "NCBITaxon:9606"
@@ -25,28 +25,30 @@
    "none"
   ],
   "enrichment_mixed": false,
-  "instrument_vendor": null,
+  "instrument_vendor": "Thermo",
   "search_engine": "MetaMorpheus",
   "search_engine_version": "1.1.14",
   "unique_peptides_scope": "protein_group",
   "n_runs": 37,
-  "n_samples": 222,
+  "n_samples": 6,
   "n_psms_1pct": 201836,
   "n_peptidoforms_1pct": 50900,
   "confidence_rule": "q_value_and_notch",
   "n_precursors_1pct": null,
   "n_protein_groups_1pct": 6079,
   "n_psms_all": 470810,
-  "n_ptm_sites": 100979,
+  "n_ptm_sites": 100947,
   "n_quant_values": 1690181,
-  "n_open_findings": 4,
+  "n_open_findings": 3,
   "restrictions": [
    "quantitation"
   ],
   "split_reason": null,
-  "instruments": null,
+  "instruments": [
+   "Orbitrap Fusion"
+  ],
   "search_database": "UP000005640_all_genecentric_2026_03_agingPTM-v8.xml",
-  "sdrf_status": "absent",
+  "sdrf_status": "trusted",
   "pipeline_repo": "https://github.com/smith-chem-wisc/PXReprise",
   "pipeline_commit": "4a1d636eded635db6c3e9a42b4339555a1cf1ff3",
   "organism_names": [
@@ -73,11 +75,6 @@
     "message": "no SDRF says which sample is in which channel (no curated design and no deposited SDRF); PXReprise's default design makes each file its own plex and each channel that shows a sample its own sample (marked empty, holding none: 127C in 37 file(s), 128N in 37 file(s), 128C in 37 file(s), 129N in 37 file(s)); the reporter values compare nothing until a design is curated (QuantProject 079)"
    },
    {
-    "code": "no_sdrf",
-    "severity": "warning",
-    "message": "No SDRF was found for this dataset, so each channel's sample is the sample its search's TmtDesign.txt names (its `Sample Name`), with nothing else known about it. There is no sample metadata: treat every sample as unannotated."
-   },
-   {
     "code": "unplaced_ptm_sites",
     "severity": "warning",
     "message": "Some modifications on peptides shared between proteins were not written to ptm_sites for one or more of those proteins, because the peptide could not be located in that protein's sequence and the producer's residue spans cannot be paired with its accessions. Of the (PSM, protein) pairs affected: 1942 named a protein that does not contain the stored peptide -- typically a PSM ambiguous between peptide sequences (level 4 or 5), where this protein carries a different candidate than the first, which is the one stored. Sites on the other proteins of the same PSMs are written. Counts are in bundle.json under protein_databases."
@@ -102,12 +99,12 @@
    {
     "modification_name": "TMT10 on X",
     "modification": "UNIMOD:737",
-    "n_sites": 54258
+    "n_sites": 54244
    },
    {
     "modification_name": "TMT10 on K",
     "modification": "UNIMOD:737",
-    "n_sites": 35739
+    "n_sites": 35726
    },
    {
     "modification_name": "Carbamidomethyl on C",
@@ -117,7 +114,7 @@
    {
     "modification_name": "Oxidation on M",
     "modification": "UNIMOD:35",
-    "n_sites": 2102
+    "n_sites": 2101
    },
    {
     "modification_name": "Phosphoserine on S",
@@ -137,7 +134,7 @@
    {
     "modification_name": "N-acetylmethionine on M",
     "modification": "UNIMOD:1",
-    "n_sites": 55
+    "n_sites": 54
    },
    {
     "modification_name": "N-acetylserine on S",
@@ -382,7 +379,7 @@
   },
   "findings_by_severity": {
    "error": 0,
-   "warning": 5,
+   "warning": 4,
    "info": 3
   },
   "finding_codes": [
@@ -390,22 +387,21 @@
    "isobaric_reference_channels",
    "low_core_use",
    "no_channel_design",
-   "no_sdrf",
    "occupancy_not_ingested",
    "run_counts_missing",
    "unplaced_ptm_sites"
   ],
   "bundle": {
-   "bundle_id": "da2003f395593cd6",
-   "written_utc": "2026-11-27T01:18:40+00:00",
-   "ingester_version": "1.0.0",
+   "bundle_id": "903d3120d03eee62",
+   "written_utc": "2026-12-26T06:06:06+00:00",
+   "ingester_version": "1.6.1",
    "reconciliation_ok": true,
    "reconciliation_failed": [],
    "reconciliation_explained": [
     "psms_target_1pct"
    ]
   },
-  "summary": "PXD006743 is a DDA isobaric dataset (Homo sapiens) with 37 runs, 222 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.14. At 1% FDR the search reports 201,836 PSMs and 6,079 protein groups; 50,900 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 100,979 PTM sites for it. 5 open warnings about it are recorded.",
+  "summary": "PXD006743 is a DDA isobaric dataset (Homo sapiens) with 37 runs, 6 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.14. At 1% FDR the search reports 201,836 PSMs and 6,079 protein groups; 50,900 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 100,947 PTM sites for it. 4 open warnings about it are recorded.",
   "page": "datasets/PXD006743.html",
   "json": "datasets/PXD006743.json",
   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD006743.html",

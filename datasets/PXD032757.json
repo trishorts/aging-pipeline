@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "2895ad2025f60429",
+  "catalog_id": "0c757723155fd349",
   "catalog_version": "21",
   "schema_version": "0.0.19",
   "builder_version": "1.5.0",
-  "built_utc": "2026-12-25T16:24:10+00:00",
+  "built_utc": "2026-12-26T04:21:24+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -12,7 +12,7 @@
   "dataset_id": "PXD032757",
   "accession": "PXD032757",
   "split_group": null,
-  "bundle_id": "c9fc5389677c42cb",
+  "bundle_id": "98462e4cd80de332",
   "title": "The role of extracellular vesicles in synovial fibroblast senescence",
   "organisms": [
    "NCBITaxon:9606"
@@ -27,26 +27,26 @@
   "enrichment_mixed": false,
   "instrument_vendor": null,
   "search_engine": "MetaMorpheus",
-  "search_engine_version": "1.1.12",
-  "unique_peptides_scope": "database",
+  "search_engine_version": "1.1.18",
+  "unique_peptides_scope": "protein_group",
   "n_runs": 11,
   "n_samples": 11,
-  "n_psms_1pct": 66715,
-  "n_peptidoforms_1pct": 10546,
-  "confidence_rule": "q_value_and_notch",
+  "n_psms_1pct": 77675,
+  "n_peptidoforms_1pct": 12710,
+  "confidence_rule": "pep_q_value",
   "n_precursors_1pct": null,
-  "n_protein_groups_1pct": 1400,
-  "n_psms_all": 126664,
-  "n_ptm_sites": 6320,
-  "n_quant_values": 73519,
+  "n_protein_groups_1pct": 1721,
+  "n_psms_all": 124755,
+  "n_ptm_sites": 6319,
+  "n_quant_values": 104139,
   "n_open_findings": 5,
   "restrictions": [],
   "split_reason": null,
   "instruments": null,
-  "search_database": "UP000005640_all_genecentric_2026_03_agingPTM-v3.xml",
-  "sdrf_status": "absent",
+  "search_database": "UP000005640_all_genecentric_2026_04_agingPTM-v12.xml",
+  "sdrf_status": "trusted",
   "pipeline_repo": "https://github.com/smith-chem-wisc/PXReprise",
-  "pipeline_commit": "fbfc3c1101655acd14ca7fa8eb6f783b8d7ef4d8",
+  "pipeline_commit": "94fa2ba45cbcb54cb088f45aecb01000559d83b8",
   "organism_names": [
    "Homo sapiens"
   ],
@@ -56,150 +56,145 @@
   "pipeline_public_commit": null,
   "findings": [
    {
-    "code": "count_mismatch",
-    "severity": "warning",
-    "message": "The bundle holds 10546 where the producer reported 10545 (results.txt: All target peptides with q-value <= 0.01). Both numbers are kept; treat the producer's as canonical until the difference is explained."
-   },
-   {
     "code": "high_contamination",
     "severity": "warning",
-    "message": "9.48% of protein intensity in the worst file, 6.19% median across 11 files (DEF-QC-9 v3.5)"
+    "message": "6.73% of protein intensity in the worst file, 4.71% median across 11 files (DEF-QC-9 v3.5)"
    },
    {
     "code": "low_core_use",
     "severity": "warning",
-    "message": "10.59 avg cores of 32 allowed (S5)"
-   },
-   {
-    "code": "no_sdrf",
-    "severity": "warning",
-    "message": "No SDRF was found for this dataset, so each run was given a synthetic sample of its own. There is no sample metadata: treat every sample as unannotated."
+    "message": "11.83 avg cores of 32 allowed (S5)"
    },
    {
     "code": "occupancy_not_stored",
     "severity": "warning",
-    "message": "Of 7188 occupancy entries MetaMorpheus wrote, some are not in ptm_stoichiometry: 389 site not in ptm_sites. 'site not in ptm_sites' means the entry's site has no ptm_sites row to key on; 'not determinable' means a cell's segments could not be assigned to its accessions from the sequences (QuantProject DEF-OCC-ACCESSION), which is never guessed. Absence of a row for these sites is therefore not NA. A 'duplicate' is a second entry for a (site, run) that already has a row: one with identical values loses nothing; one with DIFFERENT values means MetaMorpheus wrote two answers and the first in file order was stored (examples in bundle.json occupancy.differing_duplicates; which one should be stored is QuantProject's to define)."
+    "message": "Of 13150 occupancy entries MetaMorpheus wrote, some are not in ptm_stoichiometry: 428 site not in ptm_sites. 'site not in ptm_sites' means the entry's site has no ptm_sites row to key on; 'not determinable' means a cell's segments could not be assigned to its accessions from the sequences (QuantProject DEF-OCC-ACCESSION), which is never guessed. Absence of a row for these sites is therefore not NA. A 'duplicate' is a second entry for a (site, run) that already has a row: one with identical values loses nothing; one with DIFFERENT values means MetaMorpheus wrote two answers and the first in file order was stored (examples in bundle.json occupancy.differing_duplicates; which one should be stored is QuantProject's to define)."
+   },
+   {
+    "code": "peptide_rows_localization_ambiguous",
+    "severity": "warning",
+    "message": "95 row(s) of AllQuantifiedPeptides.tsv name several full sequences, joined by `|`: a peptide whose modification site the search did not settle (MetaMorpheus #2917). Their 359 value(s) are not stored, since storing them under one of the sequences would place them on a site the search never decided. The PSMs behind them are in `psms`. E.g. `AETEC[Common Fixed:Carbamidomethyl on C]QNTEYQQ[Common Artifact:Deamidation on Q]LLDIK|AETEC[Common Fixed:Carbamidomethyl on C]QNTEYQ[Common Artifact:Deamidation on Q]QLLDIK|AETEC[Common Fixed:Carbamidomethyl on C]QN[Common Artifact:Deamidation on N]TEYQQLLDIK|AETEC[Common Fixed:Carbamidomethyl on C]Q[Common Artifact:Deamidation on Q]NTEYQQLLDIK`, `AFLLVQDIMEDTM[Common Variable:Oxidation on M]R|AFLLVQDIM[Common Variable:Oxidation on M]EDTMR`, `ALSGGGSVASPPPS[UniProt:Phosphoserine on S]PAMPK|ALSGGGSVAS[UniProt:Phosphoserine on S]PPPSPAMPK`."
+   },
+   {
+    "code": "qc_payload_definition_unknown",
+    "severity": "warning",
+    "message": "The QC payload in `05_qc` counts `psms` under `pxreprise:DEF-PSM-1PCT-RUN v2`, `peptides` under `pxreprise:DEF-PEPTIDE-1PCT-RUN v2`, `protein_groups` under `pxreprise:DEF-PROTEINGROUP-1PCT-RUN v2`. This ingester carries no text for that definition at that version, so those counts are not stored: a number is stored only beside its owner's definition."
    },
    {
     "code": "unplaced_ptm_sites",
     "severity": "warning",
-    "message": "Some modifications on peptides shared between proteins were not written to ptm_sites for one or more of those proteins, because the peptide could not be located in that protein's sequence and the producer's residue spans cannot be paired with its accessions. Of the (PSM, protein) pairs affected: 90 named a protein that does not contain the stored peptide -- typically a PSM ambiguous between peptide sequences (level 4 or 5), where this protein carries a different candidate than the first, which is the one stored. Sites on the other proteins of the same PSMs are written. Counts are in bundle.json under protein_databases."
+    "message": "Some modifications on peptides shared between proteins were not written to ptm_sites for one or more of those proteins, because the peptide could not be located in that protein's sequence and the producer's residue spans cannot be paired with its accessions. Of the (PSM, protein) pairs affected: 121 named a protein that does not contain the stored peptide -- typically a PSM ambiguous between peptide sequences (level 4 or 5), where this protein carries a different candidate than the first, which is the one stored. Sites on the other proteins of the same PSMs are written. Counts are in bundle.json under protein_databases."
    },
    {
     "code": "occupancy_decoy_groups",
     "severity": "info",
-    "message": "12 occupancy entries on decoy protein groups were not stored: MetaMorpheus computes them, and they are FDR machinery, not biology."
+    "message": "11 occupancy entries on decoy protein groups were not stored: MetaMorpheus computes them, and they are FDR machinery, not biology."
+   },
+   {
+    "code": "run_counts_missing",
+    "severity": "info",
+    "message": "No per-run `metrics` row from results.txt for `psms_1pct` (11 of 11 runs), `peptides` (11 of 11 runs), `protein_groups` (11 of 11 runs). These counts were not written, which is not a count of zero. The search task sets `WriteIndividualFiles = false`, and MetaMorpheus writes results.txt's per-file PSM, peptide and protein-group lines only when it is true (before 1.1.14, MetaMorpheus #2955, its per-file precursor and MS2 lines too). No QC payload of this search gives these runs a whole-search count either."
    }
   ],
   "modifications": [
    {
     "modification_name": "Carbamidomethyl on C",
     "modification": "UNIMOD:4",
-    "n_sites": 3102
+    "n_sites": 3397
    },
    {
     "modification_name": "Oxidation on M",
     "modification": "UNIMOD:35",
-    "n_sites": 777
+    "n_sites": 1027
    },
    {
     "modification_name": "Deamidation on N",
     "modification": "UNIMOD:7",
-    "n_sites": 494
+    "n_sites": 417
    },
    {
     "modification_name": "Deamidation on Q",
     "modification": "UNIMOD:7",
-    "n_sites": 376
-   },
-   {
-    "modification_name": "Hydroxylation on P",
-    "modification": "UNIMOD:35",
-    "n_sites": 209
+    "n_sites": 262
    },
    {
     "modification_name": "Ammonia loss on C",
     "modification": "UNIMOD:385",
-    "n_sites": 198
-   },
-   {
-    "modification_name": "Ammonia loss on N",
-    "modification": "UNIMOD:385",
-    "n_sites": 127
-   },
-   {
-    "modification_name": "Hydroxylation on N",
-    "modification": "UNIMOD:35",
-    "n_sites": 64
+    "n_sites": 196
    },
    {
     "modification_name": "4-hydroxyproline on P",
     "modification": "UNIMOD:35",
-    "n_sites": 60
+    "n_sites": 77
+   },
+   {
+    "modification_name": "Ammonia loss on N",
+    "modification": "UNIMOD:385",
+    "n_sites": 75
+   },
+   {
+    "modification_name": "Hydroxylation on P",
+    "modification": "UNIMOD:35",
+    "n_sites": 70
    },
    {
     "modification_name": "Sodium on D",
     "modification": "UNIMOD:30",
-    "n_sites": 54
-   },
-   {
-    "modification_name": "Sodium on E",
-    "modification": "UNIMOD:30",
     "n_sites": 45
-   },
-   {
-    "modification_name": "Magnesium on E",
-    "modification": "UNIMOD:956",
-    "n_sites": 44
    },
    {
     "modification_name": "N-acetylalanine on A",
     "modification": "UNIMOD:1",
-    "n_sites": 43
+    "n_sites": 44
    },
    {
-    "modification_name": "Citrullination on R",
-    "modification": "UNIMOD:7",
-    "n_sites": 41
+    "modification_name": "Sodium on E",
+    "modification": "UNIMOD:30",
+    "n_sites": 38
    },
    {
     "modification_name": "Magnesium on D",
     "modification": "UNIMOD:956",
-    "n_sites": 41
-   },
-   {
-    "modification_name": "Hydroxylation on K",
-    "modification": "UNIMOD:35",
-    "n_sites": 26
+    "n_sites": 33
    },
    {
     "modification_name": "Phosphoserine on S",
     "modification": "UNIMOD:21",
-    "n_sites": 21
+    "n_sites": 32
+   },
+   {
+    "modification_name": "Magnesium on E",
+    "modification": "UNIMOD:956",
+    "n_sites": 29
+   },
+   {
+    "modification_name": "Hydroxylation on N",
+    "modification": "UNIMOD:35",
+    "n_sites": 25
    },
    {
     "modification_name": "N-acetylmethionine on M",
     "modification": "UNIMOD:1",
+    "n_sites": 21
+   },
+   {
+    "modification_name": "Citrullination on R",
+    "modification": "UNIMOD:7",
     "n_sites": 18
-   },
-   {
-    "modification_name": "Phosphorylation on S",
-    "modification": "UNIMOD:21",
-    "n_sites": 17
-   },
-   {
-    "modification_name": "Calcium on D",
-    "modification": "UNIMOD:951",
-    "n_sites": 16
    },
    {
     "modification_name": "Methylation on K",
     "modification": "UNIMOD:34",
-    "n_sites": 12
+    "n_sites": 14
    },
    {
-    "modification_name": "Calcium on E",
-    "modification": "UNIMOD:951",
+    "modification_name": "Phosphorylation on S",
+    "modification": "UNIMOD:21",
+    "n_sites": 14
+   },
+   {
+    "modification_name": "Acetylation on K",
+    "modification": "UNIMOD:1",
     "n_sites": 10
    },
    {
@@ -208,28 +203,23 @@
     "n_sites": 9
    },
    {
+    "modification_name": "N6-acetyllysine on K",
+    "modification": "UNIMOD:1",
+    "n_sites": 9
+   },
+   {
+    "modification_name": "Calcium on D",
+    "modification": "UNIMOD:951",
+    "n_sites": 8
+   },
+   {
     "modification_name": "N6,N6,N6-trimethyllysine on K",
     "modification": "UNIMOD:37",
     "n_sites": 6
    },
    {
-    "modification_name": "N6-acetyllysine on K",
-    "modification": "UNIMOD:1",
-    "n_sites": 6
-   },
-   {
-    "modification_name": "Sulfonation on Y",
-    "modification": "UNIMOD:40",
-    "n_sites": 6
-   },
-   {
-    "modification_name": "Acetylation on K",
-    "modification": "UNIMOD:1",
-    "n_sites": 5
-   },
-   {
-    "modification_name": "Potassium on D",
-    "modification": "UNIMOD:530",
+    "modification_name": "Phosphothreonine on T",
+    "modification": "UNIMOD:21",
     "n_sites": 5
    },
    {
@@ -238,8 +228,18 @@
     "n_sites": 4
    },
    {
-    "modification_name": "Dimethylation on K",
-    "modification": "UNIMOD:36",
+    "modification_name": "GG (Ubiquitination Site) on K",
+    "modification": "UNIMOD:121",
+    "n_sites": 4
+   },
+   {
+    "modification_name": "HexNAc on T",
+    "modification": "UNIMOD:43",
+    "n_sites": 4
+   },
+   {
+    "modification_name": "Methylation on R",
+    "modification": "UNIMOD:34",
     "n_sites": 4
    },
    {
@@ -248,14 +248,9 @@
     "n_sites": 4
    },
    {
-    "modification_name": "GG (Ubiquitination Site) on K",
-    "modification": "UNIMOD:121",
-    "n_sites": 3
-   },
-   {
-    "modification_name": "HexNAc on S",
-    "modification": "UNIMOD:43",
-    "n_sites": 3
+    "modification_name": "Phosphorylation on T",
+    "modification": "UNIMOD:21",
+    "n_sites": 4
    },
    {
     "modification_name": "N-acetylvaline on V",
@@ -268,24 +263,14 @@
     "n_sites": 3
    },
    {
-    "modification_name": "Phosphorylation on T",
-    "modification": "UNIMOD:21",
-    "n_sites": 3
-   },
-   {
-    "modification_name": "Phosphothreonine on T",
-    "modification": "UNIMOD:21",
-    "n_sites": 3
-   },
-   {
-    "modification_name": "Potassium on E",
-    "modification": "UNIMOD:530",
-    "n_sites": 3
-   },
-   {
     "modification_name": "Tele-methylhistidine on H",
     "modification": "UNIMOD:34",
     "n_sites": 3
+   },
+   {
+    "modification_name": "5-hydroxylysine on K",
+    "modification": "UNIMOD:35",
+    "n_sites": 2
    },
    {
     "modification_name": "Deamidated asparagine on N",
@@ -293,13 +278,13 @@
     "n_sites": 2
    },
    {
-    "modification_name": "HexNAc on T",
+    "modification_name": "HexNAc on S",
     "modification": "UNIMOD:43",
     "n_sites": 2
    },
    {
-    "modification_name": "Methylation on R",
-    "modification": "UNIMOD:34",
+    "modification_name": "Hydroxylation on K",
+    "modification": "UNIMOD:35",
     "n_sites": 2
    },
    {
@@ -308,8 +293,13 @@
     "n_sites": 2
    },
    {
-    "modification_name": "Water Loss on E",
-    "modification": "UNIMOD:27",
+    "modification_name": "Phosphotyrosine on Y",
+    "modification": "UNIMOD:21",
+    "n_sites": 2
+   },
+   {
+    "modification_name": "Potassium on E",
+    "modification": "UNIMOD:530",
     "n_sites": 2
    },
    {
@@ -328,7 +318,17 @@
     "n_sites": 1
    },
    {
-    "modification_name": "5-hydroxylysine on K",
+    "modification_name": "Calcium on E",
+    "modification": "UNIMOD:951",
+    "n_sites": 1
+   },
+   {
+    "modification_name": "Dimethylation on K",
+    "modification": "UNIMOD:36",
+    "n_sites": 1
+   },
+   {
+    "modification_name": "Hydroxyproline on P",
     "modification": "UNIMOD:35",
     "n_sites": 1
    },
@@ -363,56 +363,46 @@
     "n_sites": 1
    },
    {
-    "modification_name": "N6-succinyllysine on K",
-    "modification": "UNIMOD:64",
-    "n_sites": 1
-   },
-   {
     "modification_name": "Phosphorylation on Y",
-    "modification": "UNIMOD:21",
-    "n_sites": 1
-   },
-   {
-    "modification_name": "Phosphotyrosine on Y",
     "modification": "UNIMOD:21",
     "n_sites": 1
    }
   ],
   "metrics": {
-   "id_rate": {
-    "value": 0.3872,
-    "definition_id": "pxreprise:DEF-ID-RATE"
-   },
    "contamination_psm_share": {
     "value": 0.0845,
     "definition_id": "pxreprise:DEF-CONTAM-PSM"
+   },
+   "id_rate": {
+    "value": 0.4508,
+    "definition_id": "pxreprise:DEF-ID-RATE",
+    "definition_version": "v2"
    }
   },
   "findings_by_severity": {
    "error": 0,
    "warning": 6,
-   "info": 1
+   "info": 2
   },
   "finding_codes": [
-   "count_mismatch",
    "high_contamination",
    "low_core_use",
-   "no_sdrf",
    "occupancy_decoy_groups",
    "occupancy_not_stored",
+   "peptide_rows_localization_ambiguous",
+   "qc_payload_definition_unknown",
+   "run_counts_missing",
    "unplaced_ptm_sites"
   ],
   "bundle": {
-   "bundle_id": "c9fc5389677c42cb",
-   "written_utc": "2026-11-27T01:39:05+00:00",
-   "ingester_version": "1.0.0",
+   "bundle_id": "98462e4cd80de332",
+   "written_utc": "2026-12-25T22:38:19+00:00",
+   "ingester_version": "1.6.0",
    "reconciliation_ok": true,
    "reconciliation_failed": [],
-   "reconciliation_explained": [
-    "peptidoforms_target_1pct"
-   ]
+   "reconciliation_explained": []
   },
-  "summary": "PXD032757 is a DDA label-free dataset (Homo sapiens) with 11 runs, 11 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.12. At 1% FDR the search reports 66,715 PSMs and 1,400 protein groups; 10,546 peptidoforms pass 1% on its q-value and notch q-value, and the repository holds 6,320 PTM sites for it. 6 open warnings about it are recorded.",
+  "summary": "PXD032757 is a DDA label-free dataset (Homo sapiens) with 11 runs, 11 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.18. At 1% FDR the search reports 77,675 PSMs and 1,721 protein groups; 12,710 peptidoforms pass 1% on its PEP q-value, and the repository holds 6,319 PTM sites for it. 6 open warnings about it are recorded.",
   "page": "datasets/PXD032757.html",
   "json": "datasets/PXD032757.json",
   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD032757.html",

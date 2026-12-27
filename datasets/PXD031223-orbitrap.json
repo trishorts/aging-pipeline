@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "d71af4178e17b6c8",
+  "catalog_id": "2acc5733106ba8d2",
   "catalog_version": "21",
   "schema_version": "0.0.19",
   "builder_version": "1.5.0",
-  "built_utc": "2026-12-27T16:38:56+00:00",
+  "built_utc": "2026-12-27T22:50:58+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -560,7 +560,9 @@
    "unplaced_ptm_sites",
    "unresolved_modifications"
   ],
-  "siblings": [],
+  "siblings": [
+   "PXD031223-iontrap"
+  ],
   "bundle": {
    "bundle_id": "e721af2a086e48f9",
    "written_utc": "2026-12-27T10:02:36+00:00",
@@ -569,7 +571,7 @@
    "reconciliation_failed": [],
    "reconciliation_explained": []
   },
-  "summary": "PXD031223-orbitrap is a DDA label-free dataset (Mus musculus) with 4 runs, 4 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.18. At 1% FDR the search reports 365,987 PSMs and 3,359 protein groups; 33,062 peptidoforms pass 1% on its PEP q-value, and the repository holds 8,931 PTM sites for it. 7 open warnings about it are recorded. It is one part of deposit PXD031223, which was searched in parts (split by acquisition). No other part of it is in this repository.",
+  "summary": "PXD031223-orbitrap is a DDA label-free dataset (Mus musculus) with 4 runs, 4 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.18. At 1% FDR the search reports 365,987 PSMs and 3,359 protein groups; 33,062 peptidoforms pass 1% on its PEP q-value, and the repository holds 8,931 PTM sites for it. 7 open warnings about it are recorded. It is one part of deposit PXD031223, which was searched in parts (split by acquisition). The deposit's other part is PXD031223-iontrap.",
   "page": "datasets/PXD031223-orbitrap.html",
   "json": "datasets/PXD031223-orbitrap.json",
   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD031223-orbitrap.html",

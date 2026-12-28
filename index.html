@@ -12,8 +12,8 @@
  "@type": "DataCatalog",
  "name": "Aging proteomics repository",
  "url": "https://trishorts.github.io/aging-pipeline/index.html",
- "identifier": "datarepo:catalog:2acc5733106ba8d2",
- "description": "Search and quantification results for 240 public proteomics datasets reanalysed with one pipeline, for questions about how organelle proteomes change with age.",
+ "identifier": "datarepo:catalog:267af9bda20984d0",
+ "description": "Search and quantification results for 245 public proteomics datasets reanalysed with one pipeline, for questions about how organelle proteomes change with age.",
  "dataset": [
   {
    "@type": "Dataset",
@@ -119,9 +119,15 @@
   },
   {
    "@type": "Dataset",
-   "name": "PXD007035",
-   "identifier": "PXD007035",
-   "url": "https://trishorts.github.io/aging-pipeline/datasets/PXD007035.html"
+   "name": "PXD007035-iontrap",
+   "identifier": "PXD007035-iontrap",
+   "url": "https://trishorts.github.io/aging-pipeline/datasets/PXD007035-iontrap.html"
+  },
+  {
+   "@type": "Dataset",
+   "name": "PXD007035-orbitrap",
+   "identifier": "PXD007035-orbitrap",
+   "url": "https://trishorts.github.io/aging-pipeline/datasets/PXD007035-orbitrap.html"
   },
   {
    "@type": "Dataset",
@@ -551,15 +557,33 @@
   },
   {
    "@type": "Dataset",
-   "name": "PXD021069",
-   "identifier": "PXD021069",
-   "url": "https://trishorts.github.io/aging-pipeline/datasets/PXD021069.html"
+   "name": "PXD020910",
+   "identifier": "PXD020910",
+   "url": "https://trishorts.github.io/aging-pipeline/datasets/PXD020910.html"
+  },
+  {
+   "@type": "Dataset",
+   "name": "PXD021069-iontrap",
+   "identifier": "PXD021069-iontrap",
+   "url": "https://trishorts.github.io/aging-pipeline/datasets/PXD021069-iontrap.html"
+  },
+  {
+   "@type": "Dataset",
+   "name": "PXD021069-orbitrap",
+   "identifier": "PXD021069-orbitrap",
+   "url": "https://trishorts.github.io/aging-pipeline/datasets/PXD021069-orbitrap.html"
   },
   {
    "@type": "Dataset",
    "name": "PXD021194",
    "identifier": "PXD021194",
    "url": "https://trishorts.github.io/aging-pipeline/datasets/PXD021194.html"
+  },
+  {
+   "@type": "Dataset",
+   "name": "PXD021322",
+   "identifier": "PXD021322",
+   "url": "https://trishorts.github.io/aging-pipeline/datasets/PXD021322.html"
   },
   {
    "@type": "Dataset",
@@ -578,6 +602,12 @@
    "name": "PXD021757",
    "identifier": "PXD021757",
    "url": "https://trishorts.github.io/aging-pipeline/datasets/PXD021757.html"
+  },
+  {
+   "@type": "Dataset",
+   "name": "PXD021821",
+   "identifier": "PXD021821",
+   "url": "https://trishorts.github.io/aging-pipeline/datasets/PXD021821.html"
   },
   {
    "@type": "Dataset",
@@ -1319,6 +1349,12 @@
   },
   {
    "@type": "Dataset",
+   "name": "PXD050061",
+   "identifier": "PXD050061",
+   "url": "https://trishorts.github.io/aging-pipeline/datasets/PXD050061.html"
+  },
+  {
+   "@type": "Dataset",
    "name": "PXD050687",
    "identifier": "PXD050687",
    "url": "https://trishorts.github.io/aging-pipeline/datasets/PXD050687.html"
@@ -1805,9 +1841,15 @@
   },
   {
    "@type": "Dataset",
-   "name": "PXD071171",
-   "identifier": "PXD071171",
-   "url": "https://trishorts.github.io/aging-pipeline/datasets/PXD071171.html"
+   "name": "PXD071171-phospho",
+   "identifier": "PXD071171-phospho",
+   "url": "https://trishorts.github.io/aging-pipeline/datasets/PXD071171-phospho.html"
+  },
+  {
+   "@type": "Dataset",
+   "name": "PXD071171-total",
+   "identifier": "PXD071171-total",
+   "url": "https://trishorts.github.io/aging-pipeline/datasets/PXD071171-total.html"
   },
   {
    "@type": "Dataset",
@@ -1844,6 +1886,12 @@
    "name": "PXD077298",
    "identifier": "PXD077298",
    "url": "https://trishorts.github.io/aging-pipeline/datasets/PXD077298.html"
+  },
+  {
+   "@type": "Dataset",
+   "name": "PXD082288",
+   "identifier": "PXD082288",
+   "url": "https://trishorts.github.io/aging-pipeline/datasets/PXD082288.html"
   }
  ]
 }
@@ -1862,7 +1910,7 @@
 <h2>How it works</h2>
 <ul><li><a href="https://github.com/trishorts/aging-pipeline"><strong>aging-pipeline</strong></a> finds aging datasets in PRIDE, downloads and quality-checks the raw spectra, and searches and quantifies them with <a href="https://github.com/smith-chem-wisc/MetaMorpheus">MetaMorpheus</a>, including GPTMD to discover post-translational modifications, and FlashLFQ.</li><li><a href="https://github.com/trishorts/dataRepo"><strong>dataRepo</strong></a> stores the results in one schema and serves them to people and to AI agents. This site is generated from its catalog.</li></ul>
 <h2>Where it stands</h2>
-<ul><li><strong>305 datasets, 238 of them whole proteomes</strong> (no enrichment step): mouse 178 (142 whole); human 97 (80 whole); rat 30 (16 whole).</li><li><strong>Enrichments:</strong> phospho 18; affinity_purification 17; acetyl 8; other 7; mixed runs 6; proximity_labelling 5; immunoprecipitation 4; chemical_probe 2.</li><li><strong>Beyond identifications and quantities:</strong> per-run PTM site occupancy (14,306,979 rows, 169 datasets) and protein-to-gene mappings (5,083,787 rows). These, and every individual protein, are in the catalog and reachable through the MCP server, not on these pages. The catalog file itself is not published yet.</li><li><strong>Sample ages:</strong> 3,102 runs in PXD002467, PXD005014, PXD005184, PXD006815, PXD007229, PXD007758, PXD008934, PXD008990, PXD009212, PXD011741-cortex, PXD011741-muscle, PXD011741-striatum, PXD011967-set01, PXD011967-set02, PXD011967-set03, PXD011967-set04, PXD011967-set05, PXD011967-set06, PXD011967-set07, PXD011967-set08, PXD011967-set09, PXD011967-set10, PXD011967-set11, PXD011967-set12, PXD012307, PXD012477, PXD013172, PXD013708, PXD015616, PXD015982-forearmchaps, PXD015982-forearmurea, PXD015982-hipchaps, PXD015982-hipurea, PXD015982-underarmchaps, PXD015982-underarmurea, PXD017385, PXD018212-achillesfm, PXD018212-achillesifm, PXD018212-tibialisfm, PXD018212-tibialisifm, PXD018352, PXD018736, PXD019533, PXD019690-astro, PXD020051, PXD020539-aav, PXD020539-tg, PXD021356, PXD021447, PXD021757, PXD021883, PXD022614, PXD024633, PXD024685, PXD026222, PXD026335, PXD027464, PXD027540-lepphospho, PXD027540-leptotal, PXD027540-mepphospho, PXD027540-meptotal, PXD029587, PXD029785, PXD031604, PXD031782, PXD034029, PXD034564, PXD035171, PXD035255, PXD035293, PXD035577, PXD037230, PXD038718, PXD039538, PXD039548-human, PXD039548-mouse, PXD040722-aorta, PXD040722-balbcfemale, PXD040722-brain, PXD040722-cb6f1male, PXD040722-heartfemale, PXD040722-heartsds, PXD040722-heartwhole, PXD040722-kidneyfemale, PXD040722-kidneysds, PXD040722-kidneywhole, PXD040722-liver, PXD040722-lungsds, PXD040722-lungwhole, PXD040722-musclesds, PXD040722-musclewhole, PXD040722-skinsds, PXD040722-skinwhole, PXD042301, PXD043001, PXD043352, PXD043644, PXD044684, PXD044996, PXD045734-uif, PXD045734-usf, PXD045734-wsf, PXD045806, PXD045821, PXD045887, PXD046246, PXD047288, PXD047289, PXD047292, PXD047293, PXD051203, PXD051378-liver, PXD051378-lung, PXD051644, PXD052189, PXD052797, PXD053698, PXD054205-phospho, PXD054205-total, PXD054290, PXD054766, PXD056433, PXD056458, PXD057306, PXD057307, PXD057309, PXD057311, PXD057313, PXD057314, PXD057315, PXD057317, PXD057320, PXD057861, PXD058248, PXD058253, PXD058344, PXD058611, PXD059176, PXD059520, PXD060735, PXD060832, PXD061654, PXD061756-nmg, PXD061756-surr, PXD062610, PXD065636, PXD067102, PXD070425, PXD071775, curated from the depositors&#x27; own records and paper.</li><li><strong>Organelle assignments:</strong> GO cellular-component terms for the proteins of 303 datasets (41,616,577 rows), grouped into 12 organelle categories (aging-organelle-map v1, GO releases/2026-07-26). Each row keeps its own GO evidence code.</li><li><strong>Sample sheets:</strong> 148 datasets state an age for their samples in the sample sheet they were searched with.</li><li><strong>Group comparisons:</strong> 179 datasets carry protein-level comparisons between their sample groups; those of 2 come from an older method (<code>diff-1.0</code>) and are being recalculated, so treat their p-values as provisional.</li><li><strong>Not held yet:</strong> age effects.</li><li>These counts are from catalog <code>2acc5733106ba8d2</code>.</li></ul>
+<ul><li><strong>313 datasets, 244 of them whole proteomes</strong> (no enrichment step): mouse 182 (144 whole); human 101 (84 whole); rat 30 (16 whole).</li><li><strong>Enrichments:</strong> phospho 19; affinity_purification 17; acetyl 8; other 7; mixed runs 5; proximity_labelling 5; immunoprecipitation 4; chemical_probe 2; ubiquitin_GG 2.</li><li><strong>Beyond identifications and quantities:</strong> per-run PTM site occupancy (14,519,831 rows, 174 datasets) and protein-to-gene mappings (5,157,685 rows). These, and every individual protein, are in the catalog and reachable through the MCP server, not on these pages. The catalog file itself is not published yet.</li><li><strong>Sample ages:</strong> 3,219 runs in PXD002467, PXD005014, PXD005184, PXD006815, PXD007229, PXD007758, PXD008934, PXD008990, PXD009212, PXD011741-cortex, PXD011741-muscle, PXD011741-striatum, PXD011967-set01, PXD011967-set02, PXD011967-set03, PXD011967-set04, PXD011967-set05, PXD011967-set06, PXD011967-set07, PXD011967-set08, PXD011967-set09, PXD011967-set10, PXD011967-set11, PXD011967-set12, PXD012307, PXD012477, PXD013172, PXD013708, PXD015616, PXD015982-forearmchaps, PXD015982-forearmurea, PXD015982-hipchaps, PXD015982-hipurea, PXD015982-underarmchaps, PXD015982-underarmurea, PXD017385, PXD018212-achillesfm, PXD018212-achillesifm, PXD018212-tibialisfm, PXD018212-tibialisifm, PXD018352, PXD018736, PXD019533, PXD019690-astro, PXD020051, PXD020539-aav, PXD020539-tg, PXD020910, PXD021322, PXD021356, PXD021447, PXD021757, PXD021821, PXD021883, PXD022614, PXD024633, PXD024685, PXD026222, PXD026335, PXD027464, PXD027540-lepphospho, PXD027540-leptotal, PXD027540-mepphospho, PXD027540-meptotal, PXD029587, PXD029785, PXD031604, PXD031782, PXD034029, PXD034564, PXD035171, PXD035255, PXD035293, PXD035577, PXD037230, PXD038718, PXD039538, PXD039548-human, PXD039548-mouse, PXD040722-aorta, PXD040722-balbcfemale, PXD040722-brain, PXD040722-cb6f1male, PXD040722-heartfemale, PXD040722-heartsds, PXD040722-heartwhole, PXD040722-kidneyfemale, PXD040722-kidneysds, PXD040722-kidneywhole, PXD040722-liver, PXD040722-lungsds, PXD040722-lungwhole, PXD040722-musclesds, PXD040722-musclewhole, PXD040722-skinsds, PXD040722-skinwhole, PXD042301, PXD043001, PXD043352, PXD043644, PXD044684, PXD044996, PXD045734-uif, PXD045734-usf, PXD045734-wsf, PXD045806, PXD045821, PXD045887, PXD046246, PXD047288, PXD047289, PXD047292, PXD047293, PXD050061, PXD051203, PXD051378-liver, PXD051378-lung, PXD051644, PXD052189, PXD052797, PXD053698, PXD054205-phospho, PXD054205-total, PXD054290, PXD054766, PXD056433, PXD056458, PXD057306, PXD057307, PXD057309, PXD057311, PXD057313, PXD057314, PXD057315, PXD057317, PXD057320, PXD057861, PXD058248, PXD058253, PXD058344, PXD058611, PXD059176, PXD059520, PXD060735, PXD060832, PXD061654, PXD061756-nmg, PXD061756-surr, PXD062610, PXD065636, PXD067102, PXD070425, PXD071775, PXD082288, curated from the depositors&#x27; own records and paper.</li><li><strong>Organelle assignments:</strong> GO cellular-component terms for the proteins of 308 datasets (42,305,312 rows), grouped into 12 organelle categories (aging-organelle-map v1, GO releases/2026-07-26). Each row keeps its own GO evidence code.</li><li><strong>Sample sheets:</strong> 153 datasets state an age for their samples in the sample sheet they were searched with.</li><li><strong>Group comparisons:</strong> 183 datasets carry protein-level comparisons between their sample groups; those of 2 come from an older method (<code>diff-1.0</code>) and are being recalculated, so treat their p-values as provisional.</li><li><strong>Not held yet:</strong> age effects.</li><li>These counts are from catalog <code>267af9bda20984d0</code>.</li></ul>
 <p>So the repository cannot answer the group&#x27;s question on its own yet: age effects combined across datasets are the next stage of the pipeline. Each dataset page lists the known problems with that dataset. Please read them before using its numbers.</p>
 <h2>Use it with your own AI agent</h2>
 <p>Any assistant that can read a web page (Claude, ChatGPT, Gemini, or your own agent with a fetch tool) can work from this site. There is nothing to install.</p>
@@ -1882,27 +1930,27 @@
 <p>Built at the Smith lab, University of Wisconsin–Madison. Questions and problems: please open an issue on <a href="https://github.com/trishorts/aging-pipeline/issues">aging-pipeline</a>.</p>
 </section>
 <div class="tiles">
-<div class="tile"><div class="tile-label">Datasets</div><div class="tile-value" title="240">240</div><div class="tile-note">public PRIDE datasets, each reanalysed from its raw files</div></div>
-<div class="tile"><div class="tile-label">Raw files searched</div><div class="tile-value" title="9,975">9,975</div><div class="tile-note">LC-MS/MS runs</div></div>
-<div class="tile"><div class="tile-label">Spectra searched</div><div class="tile-value" title="377,945,057">378M</div><div class="tile-note">MS2 scans in the raw files, summed (aging:DEF-MS2); 239 of 240 datasets report it</div></div>
-<div class="tile"><div class="tile-label">PSMs at 1% FDR</div><div class="tile-value" title="151,379,590">151M</div><div class="tile-note">target peptide-spectrum matches, as the search engine counts them; a DIA search has none</div></div>
-<div class="tile"><div class="tile-label">Unique peptides at 1% FDR</div><div class="tile-value" title="947,345">947K</div><div class="tile-note">peptide sequences found in a single gene&#x27;s proteins in the searched databases, in every dataset that found them, decoys and contaminants excluded; out of 993,066 sequences in all</div></div>
-<div class="tile"><div class="tile-label">Proteins identified</div><div class="tile-value" title="55,253">55.3K</div><div class="tile-note">accessions with 1%-FDR evidence, decoys and contaminants excluded; 9,900 of them in 43 or more datasets</div></div>
-<div class="tile"><div class="tile-label">Proteins, whole-proteome datasets</div><div class="tile-value" title="54,355">54.4K</div><div class="tile-note">the same count over the 189 datasets with no enrichment step; an enriched dataset (pull-down, probe, IP) says nothing about the proteome</div></div>
-<div class="tile"><div class="tile-label">PTM sites</div><div class="tile-value" title="18,627,666">18.6M</div><div class="tile-note">modified residues on proteins, 204 kinds of modification; on target proteins, 345,070 phosphorylation (UNIMOD:21) and 284,561 acetylation (UNIMOD:1) sites</div></div>
+<div class="tile"><div class="tile-label">Datasets</div><div class="tile-value" title="245">245</div><div class="tile-note">public PRIDE datasets, each reanalysed from its raw files</div></div>
+<div class="tile"><div class="tile-label">Raw files searched</div><div class="tile-value" title="10,133">10.1K</div><div class="tile-note">LC-MS/MS runs</div></div>
+<div class="tile"><div class="tile-label">Spectra searched</div><div class="tile-value" title="381,055,215">381M</div><div class="tile-note">MS2 scans in the raw files, summed (aging:DEF-MS2); 241 of 245 datasets report it</div></div>
+<div class="tile"><div class="tile-label">PSMs at 1% FDR</div><div class="tile-value" title="154,397,923">154M</div><div class="tile-note">target peptide-spectrum matches, as the search engine counts them; a DIA search has none</div></div>
+<div class="tile"><div class="tile-label">Unique peptides at 1% FDR</div><div class="tile-value" title="955,029">955K</div><div class="tile-note">peptide sequences found in a single gene&#x27;s proteins in the searched databases, in every dataset that found them, decoys and contaminants excluded; out of 1,001,378 sequences in all</div></div>
+<div class="tile"><div class="tile-label">Proteins identified</div><div class="tile-value" title="55,331">55.3K</div><div class="tile-note">accessions with 1%-FDR evidence, decoys and contaminants excluded; 10,066 of them in 44 or more datasets</div></div>
+<div class="tile"><div class="tile-label">Proteins, whole-proteome datasets</div><div class="tile-value" title="54,431">54.4K</div><div class="tile-note">the same count over the 194 datasets with no enrichment step; an enriched dataset (pull-down, probe, IP) says nothing about the proteome</div></div>
+<div class="tile"><div class="tile-label">PTM sites</div><div class="tile-value" title="18,768,184">18.8M</div><div class="tile-note">modified residues on proteins, 205 kinds of modification; on target proteins, 348,691 phosphorylation (UNIMOD:21) and 289,270 acetylation (UNIMOD:1) sites</div></div>
 </div>
-<p class="note">Figures of merit from catalog <code>2acc5733106ba8d2</code>. Hover a number for its exact value.</p>
+<p class="note">Figures of merit from catalog <code>267af9bda20984d0</code>. Hover a number for its exact value.</p>
 <h2>This repository</h2>
-<p class="lede">Search and quantification results for 240 public proteomics datasets,
-reanalysed with one pipeline and stored with the same schema, so they can be compared. The question they serve is how organelle proteomes change with age. 20 of them were searched in parts (split, e.g. one search per species), so the table below has 305 rows, one per search; each split deposit has a page of its own linking its parts.</p>
+<p class="lede">Search and quantification results for 245 public proteomics datasets,
+reanalysed with one pipeline and stored with the same schema, so they can be compared. The question they serve is how organelle proteomes change with age. 23 of them were searched in parts (split, e.g. one search per species), so the table below has 313 rows, one per search; each split deposit has a page of its own linking its parts.</p>
 <p><strong>For AI agents:</strong> start at <a href="llms.txt"><code>llms.txt</code></a>. The same facts
 as this page are in <a href="datasets.json"><code>datasets.json</code></a>.</p>
 <h2>The corpus at a glance</h2>
 <div class="scroll"><table>
-<thead><tr><th>Organism searched</th><th class="num">none</th><th class="num">acetyl</th><th class="num">acetyl (on some runs only; runs differ)</th><th class="num">affinity_purification</th><th class="num">chemical_probe</th><th class="num">chemical_probe (on some runs only; runs differ)</th><th class="num">immunoprecipitation</th><th class="num">immunoprecipitation, other (on some runs only; runs differ)</th><th class="num">other</th><th class="num">other (on some runs only; runs differ)</th><th class="num">phospho</th><th class="num">proximity_labelling</th><th class="num">ubiquitin_GG (on some runs only; runs differ)</th><th class="num">All</th></tr></thead>
+<thead><tr><th>Organism searched</th><th class="num">none</th><th class="num">acetyl</th><th class="num">acetyl (on some runs only; runs differ)</th><th class="num">affinity_purification</th><th class="num">chemical_probe</th><th class="num">chemical_probe (on some runs only; runs differ)</th><th class="num">immunoprecipitation</th><th class="num">immunoprecipitation, other (on some runs only; runs differ)</th><th class="num">other</th><th class="num">other (on some runs only; runs differ)</th><th class="num">phospho</th><th class="num">proximity_labelling</th><th class="num">ubiquitin_GG</th><th class="num">All</th></tr></thead>
 <tbody>
-<tr><td>Homo sapiens</td><td class="num">80</td><td class="num"></td><td class="num"></td><td class="num">5</td><td class="num">2</td><td class="num"></td><td class="num">1</td><td class="num"></td><td class="num">3</td><td class="num"></td><td class="num">4</td><td class="num">2</td><td class="num"></td><td class="num">97</td></tr>
-<tr><td>Mus musculus</td><td class="num">142</td><td class="num">8</td><td class="num">2</td><td class="num">3</td><td class="num"></td><td class="num">1</td><td class="num">3</td><td class="num">1</td><td class="num">2</td><td class="num">1</td><td class="num">11</td><td class="num">3</td><td class="num">1</td><td class="num">178</td></tr>
+<tr><td>Homo sapiens</td><td class="num">84</td><td class="num"></td><td class="num"></td><td class="num">5</td><td class="num">2</td><td class="num"></td><td class="num">1</td><td class="num"></td><td class="num">3</td><td class="num"></td><td class="num">4</td><td class="num">2</td><td class="num"></td><td class="num">101</td></tr>
+<tr><td>Mus musculus</td><td class="num">144</td><td class="num">8</td><td class="num">2</td><td class="num">3</td><td class="num"></td><td class="num">1</td><td class="num">3</td><td class="num">1</td><td class="num">2</td><td class="num">1</td><td class="num">12</td><td class="num">3</td><td class="num">2</td><td class="num">182</td></tr>
 <tr><td>Rattus norvegicus</td><td class="num">16</td><td class="num"></td><td class="num"></td><td class="num">9</td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num">2</td><td class="num"></td><td class="num">3</td><td class="num"></td><td class="num"></td><td class="num">30</td></tr>
 </tbody></table></div>
 <p class="note">Datasets by the organism of the searched database and the declared enrichment. "none" is a whole-proteome dataset; any other value is a capture, and a protein's absence from one says nothing about the proteome.</p>
@@ -1932,7 +1980,8 @@ Read them before using it. Organism is that of the protein database searched.</p
 <tr><td><a href="datasets/PXD006576.html">PXD006576</a></td><td>Aging-related proteome alterations in B cells may predispose for chronic lymphocytic leukemia - nuclear proteins of young B cells</td><td>Homo sapiens</td><td>none</td><td class="num">6</td><td class="num">148,781</td><td class="num">4,090</td><td class="num">10,735</td><td>0 E / 6 W / 2 I<br><span class="note">count_mismatch, low_core_use, no_sdrf, occupancy_decoy_groups, occupancy_not_stored, peptide_rows_localization_ambiguous, run_counts_missing, unplaced_ptm_sites</span></td></tr>
 <tr><td><a href="datasets/PXD006743.html">PXD006743</a></td><td>Proteome-wide changes in primary skin keratinocytes exposed to diesel particulate extract – a role for antioxidants in skin health</td><td>Homo sapiens</td><td>none</td><td class="num">37</td><td class="num">201,836</td><td class="num">6,079</td><td class="num">100,947</td><td>0 E / 4 W / 3 I<br><span class="note">count_mismatch, isobaric_reference_channels, low_core_use, no_channel_design, occupancy_not_ingested, run_counts_missing, unplaced_ptm_sites</span></td></tr>
 <tr><td><a href="datasets/PXD006815.html">PXD006815</a></td><td>Changes in glycogen metabolism machinery are associated with brain aging. Proteomic and immunofluorescent evidence for a</td><td>Mus musculus</td><td>none</td><td class="num">36</td><td class="num">1,142,250</td><td class="num">7,685</td><td class="num">39,428</td><td>0 E / 5 W / 2 I<br><span class="note">collapsed_duplicate_rows, count_mismatch, cysteine_poor, occupancy_decoy_groups, occupancy_not_stored, sdrf_uncoded, unplaced_ptm_sites</span></td></tr>
-<tr><td><a href="datasets/PXD007035.html">PXD007035</a></td><td>Loss-of-function of ubiquitin ligase adaptor LZTR1 triggers human disease by dysregulating RAS ubiquitination</td><td>Mus musculus</td><td>ubiquitin_GG (on some runs only; runs differ)</td><td class="num">12</td><td class="num">198,209</td><td class="num">4,472</td><td class="num">12,235</td><td>0 E / 9 W / 2 I<br><span class="note">high_contamination, low_core_use, mixed_enrichment, occupancy_decoy_groups, occupancy_not_stored, peptide_rows_localization_ambiguous, qc_payload_definition_unknown, run_counts_missing, sdrf_uncoded, unplaced_ptm_sites, unresolved_modifications</span></td></tr>
+<tr><td><a href="datasets/PXD007035-iontrap.html">PXD007035-iontrap</a><br><span class="note">part of <a href="datasets/PXD007035.html">PXD007035</a></span></td><td>Loss-of-function of ubiquitin ligase adaptor LZTR1 triggers human disease by dysregulating RAS ubiquitination</td><td>Mus musculus</td><td>ubiquitin_GG</td><td class="num">6</td><td class="num">197,679</td><td class="num">4,544</td><td class="num">12,273</td><td>0 E / 8 W / 2 I<br><span class="note">high_contamination, low_core_use, occupancy_decoy_groups, occupancy_not_stored, peptide_rows_localization_ambiguous, qc_payload_definition_unknown, run_counts_missing, sdrf_uncoded, unplaced_ptm_sites, unresolved_modifications</span></td></tr>
+<tr><td><a href="datasets/PXD007035-orbitrap.html">PXD007035-orbitrap</a><br><span class="note">part of <a href="datasets/PXD007035.html">PXD007035</a></span></td><td>Loss-of-function of ubiquitin ligase adaptor LZTR1 triggers human disease by dysregulating RAS ubiquitination</td><td>Mus musculus</td><td>ubiquitin_GG</td><td class="num">6</td><td class="num">303,771</td><td class="num">4,964</td><td class="num">18,330</td><td>0 E / 6 W / 2 I<br><span class="note">occupancy_decoy_groups, occupancy_not_stored, peptide_rows_localization_ambiguous, qc_payload_definition_unknown, run_counts_missing, sdrf_uncoded, unplaced_ptm_sites, unresolved_modifications</span></td></tr>
 <tr><td><a href="datasets/PXD007049.html">PXD007049</a></td><td>Loss-of-function of ubiquitin ligase adaptor LZTR1 triggers human disease by dysregulating RAS ubiquitination</td><td>Homo sapiens</td><td>affinity_purification</td><td class="num">12</td><td class="num">28,004</td><td class="num">1,138</td><td class="num">1,428</td><td>0 E / 9 W / 2 I<br><span class="note">cysteine_poor, high_contamination, low_core_use, occupancy_decoy_groups, occupancy_not_stored, peptide_rows_localization_ambiguous, qc_payload_definition_unknown, run_counts_missing, sdrf_skeleton, unplaced_ptm_sites, unresolved_modifications</span></td></tr>
 <tr><td><a href="datasets/PXD007229.html">PXD007229</a></td><td>Rat colon LC-MSMS -  Intake of Fish Oil Specifically Modulates Colonic Muc2 Expression in Middle-Aged Rats by Suppressing the Glycosylation Process</td><td>Rattus norvegicus</td><td>none</td><td class="num">60</td><td class="num">158,894</td><td class="num">4,165</td><td class="num">51,656</td><td>0 E / 5 W / 2 I<br><span class="note">count_mismatch, low_core_use, no_channel_design, occupancy_not_ingested, run_counts_missing, unplaced_ptm_sites, unresolved_modifications</span></td></tr>
 <tr><td><a href="datasets/PXD007758.html">PXD007758</a></td><td>Vitamin C alters the amount of specific endoplasmic reticulum associated proteins involved in lipid metabolism in the li</td><td>Mus musculus</td><td>none</td><td class="num">9</td><td class="num">223,894</td><td class="num">2,471</td><td class="num">7,743</td><td>0 E / 5 W / 2 I<br><span class="note">count_mismatch, low_core_use, occupancy_decoy_groups, occupancy_not_stored, peptide_rows_localization_ambiguous, run_counts_missing, unplaced_ptm_sites</span></td></tr>
@@ -2004,13 +2053,17 @@ Read them before using it. Organism is that of the protein database searched.</p
 <tr><td><a href="datasets/PXD020051.html">PXD020051</a></td><td>ERR agonism reverses mitochondrial dysfunction and inflammation in the aging kidney</td><td>Mus musculus</td><td>none</td><td class="num">24</td><td class="num">134,427</td><td class="num">4,526</td><td class="num">95,032</td><td>0 E / 5 W / 2 I<br><span class="note">count_mismatch, low_core_use, no_channel_design, occupancy_not_ingested, run_counts_missing, unplaced_ptm_sites, unresolved_modifications</span></td></tr>
 <tr><td><a href="datasets/PXD020539-aav.html">PXD020539-aav</a><br><span class="note">part of <a href="datasets/PXD020539.html">PXD020539</a></span></td><td>Contribution of the Unfolded Protein Response (UPR) transcription factor XBP1 to brain aging</td><td>Mus musculus</td><td>none</td><td class="num">12</td><td class="num">75,914</td><td class="num">3,303</td><td class="num">22,426</td><td>0 E / 3 W / 3 I<br><span class="note">isobaric_reference_channels, isobaric_rows_ambiguous_peptides, low_core_use, occupancy_not_ingested, run_counts_missing, unplaced_ptm_sites</span></td></tr>
 <tr><td><a href="datasets/PXD020539-tg.html">PXD020539-tg</a><br><span class="note">part of <a href="datasets/PXD020539.html">PXD020539</a></span></td><td>Contribution of the Unfolded Protein Response (UPR) transcription factor XBP1 to brain aging</td><td>Mus musculus</td><td>none</td><td class="num">29</td><td class="num">179,795</td><td class="num">4,106</td><td class="num">30,576</td><td>0 E / 4 W / 3 I<br><span class="note">isobaric_reference_channels, isobaric_rows_ambiguous_peptides, low_core_use, occupancy_not_ingested, run_counts_missing, sdrf_partial, unplaced_ptm_sites</span></td></tr>
-<tr><td><a href="datasets/PXD021069.html">PXD021069</a></td><td>Matrix reverses immortalization-mediated stem cell fate determination</td><td>Homo sapiens</td><td>none</td><td class="num">14</td><td class="num">186,914</td><td class="num">1,349</td><td class="num">3,052</td><td>0 E / 6 W / 1 I<br><span class="note">count_mismatch, high_contamination, low_core_use, no_sdrf, occupancy_decoy_groups, occupancy_not_stored, unplaced_ptm_sites</span></td></tr>
+<tr><td><a href="datasets/PXD020910.html">PXD020910</a></td><td>Quantitative LC-MS/MS Proteomics of human liver microsomes</td><td>Homo sapiens</td><td>none</td><td class="num">54</td><td class="num">1,933,751</td><td class="num">5,724</td><td class="num">33,225</td><td>0 E / 4 W / 2 I<br><span class="note">occupancy_decoy_groups, occupancy_not_stored, peptide_rows_localization_ambiguous, qc_payload_definition_unknown, run_counts_missing, unplaced_ptm_sites</span></td></tr>
+<tr><td><a href="datasets/PXD021069-iontrap.html">PXD021069-iontrap</a><br><span class="note">part of <a href="datasets/PXD021069.html">PXD021069</a></span></td><td>Matrix reverses immortalization-mediated stem cell fate determination</td><td>Homo sapiens</td><td>none</td><td class="num">9</td><td class="num">232,684</td><td class="num">1,620</td><td class="num">4,491</td><td>0 E / 7 W / 2 I<br><span class="note">high_contamination, occupancy_decoy_groups, occupancy_not_stored, peptide_rows_localization_ambiguous, qc_payload_definition_unknown, run_counts_missing, sdrf_uncoded, unplaced_ptm_sites, unresolved_modifications</span></td></tr>
+<tr><td><a href="datasets/PXD021069-orbitrap.html">PXD021069-orbitrap</a><br><span class="note">part of <a href="datasets/PXD021069.html">PXD021069</a></span></td><td>Matrix reverses immortalization-mediated stem cell fate determination</td><td>Homo sapiens</td><td>none</td><td class="num">5</td><td class="num">317,009</td><td class="num">3,928</td><td class="num">10,895</td><td>0 E / 6 W / 2 I<br><span class="note">low_core_use, occupancy_decoy_groups, occupancy_not_stored, peptide_rows_localization_ambiguous, qc_payload_definition_unknown, run_counts_missing, sdrf_uncoded, unplaced_ptm_sites</span></td></tr>
 <tr><td><a href="datasets/PXD021194.html">PXD021194</a></td><td>Novel skin photoageing biomarkers of epidermis and dermis revealed by traditional relative quantification in combination with a novel peptide locational fingerprinting MPLF.</td><td>Homo sapiens</td><td>none</td><td class="num">28</td><td class="num">384,344</td><td class="num">2,357</td><td class="num">14,245</td><td>0 E / 6 W / 2 I<br><span class="note">count_mismatch, high_contamination, no_sdrf, occupancy_decoy_groups, occupancy_not_stored, peptide_rows_localization_ambiguous, run_counts_missing, unplaced_ptm_sites</span></td></tr>
+<tr><td><a href="datasets/PXD021322.html">PXD021322</a></td><td>Cerebrospinal Fluid (CSF) Proteomics of APPPS1 mice</td><td>Mus musculus</td><td>none</td><td class="num">30</td><td class="num">197,879</td><td class="num">1,668</td><td class="num">5,817</td><td>0 E / 5 W / 2 I<br><span class="note">low_id_rate, occupancy_decoy_groups, occupancy_not_stored, peptide_rows_localization_ambiguous, qc_payload_definition_unknown, run_counts_missing, unplaced_ptm_sites</span></td></tr>
 <tr><td><a href="datasets/PXD021356.html">PXD021356</a></td><td>Cerebrospinal Fluid (CSF) Proteomics of A30P-αS mice</td><td>Mus musculus</td><td>none</td><td class="num">24</td><td class="num">191,794</td><td class="num">1,939</td><td class="num">7,599</td><td>0 E / 6 W / 2 I<br><span class="note">high_contamination, mbr_kept_exceeds_msms, occupancy_decoy_groups, occupancy_not_stored, peptide_rows_localization_ambiguous, qc_payload_definition_unknown, run_counts_missing, unplaced_ptm_sites</span></td></tr>
 <tr><td><a href="datasets/PXD021447.html">PXD021447</a></td><td>Restoration of energy homeostasis by SIRT6 extends healthy lifespan</td><td>Mus musculus</td><td>none</td><td class="num">30</td><td class="num">401,365</td><td class="num">4,839</td><td class="num">72,368</td><td>0 E / 4 W / 2 I<br><span class="note">count_mismatch, low_core_use, no_channel_design, occupancy_not_ingested, run_counts_missing, unplaced_ptm_sites</span></td></tr>
 <tr><td><a href="datasets/PXD021757.html">PXD021757</a></td><td>Epigenetic inactivation of the autophagy-lysosomal system in the Parkinson’s disease appendix</td><td>Homo sapiens</td><td>none</td><td class="num">8</td><td class="num">33,860</td><td class="num">3,183</td><td class="num">41,347</td><td>0 E / 3 W / 2 I<br><span class="note">low_core_use, no_channel_design, occupancy_not_ingested, run_counts_missing, unplaced_ptm_sites</span></td></tr>
+<tr><td><a href="datasets/PXD021821.html">PXD021821</a></td><td>Enhanced epigenetic profiling of classical human monocytes reveals a specific signature of healthy aging in the DNA methylome</td><td>Homo sapiens</td><td>none</td><td class="num">21</td><td class="num"><span title="a DIA search has no PSMs">none (DIA)</span></td><td class="num">6,105</td><td class="num">50,514</td><td>0 E / 1 W / 4 I<br><span class="note">dia_library_record_unread, dia_precursor_quantities_only, no_output_sdrf, occupancy_not_ingested, unplaced_ptm_sites</span></td></tr>
 <tr><td><a href="datasets/PXD021883.html">PXD021883</a></td><td>Mapping sites of carboxymethyllysine modification on proteins reveals consequences for proteostasis and cell proliferation</td><td>Mus musculus</td><td>none</td><td class="num">56</td><td class="num">311,050</td><td class="num">7,117</td><td class="num">117,761</td><td>0 E / 5 W / 2 I<br><span class="note">count_mismatch, low_core_use, occupancy_not_ingested, run_counts_missing, sdrf_uncoded, unplaced_ptm_sites, unresolved_modifications</span></td></tr>
-<tr><td><a href="datasets/PXD022196.html">PXD022196</a></td><td>Chaperone-mediated autophagy sustains hematopoietic stem cell function</td><td>Mus musculus</td><td>none</td><td class="num">32</td><td class="num">250,902</td><td class="num">3,800</td><td class="num">13,517</td><td>0 E / 6 W / 2 I<br><span class="note">collapsed_duplicate_rows, count_mismatch, low_core_use, low_id_rate, occupancy_decoy_groups, occupancy_not_stored, sdrf_uncoded, unplaced_ptm_sites</span></td></tr>
+<tr><td><a href="datasets/PXD022196.html">PXD022196</a></td><td>Chaperone-mediated autophagy sustains hematopoietic stem cell function</td><td>Mus musculus</td><td>none</td><td class="num">32</td><td class="num">324,445</td><td class="num">4,721</td><td class="num">11,490</td><td>0 E / 5 W / 2 I<br><span class="note">occupancy_decoy_groups, occupancy_not_stored, peptide_rows_localization_ambiguous, qc_payload_definition_unknown, run_counts_missing, sdrf_uncoded, unplaced_ptm_sites</span></td></tr>
 <tr><td><a href="datasets/PXD022614.html">PXD022614</a></td><td>Influence of spermidine on the mouse brain proteome</td><td>Mus musculus</td><td>none</td><td class="num">90</td><td class="num">4,764,065</td><td class="num">9,757</td><td class="num">59,709</td><td>0 E / 5 W / 2 I<br><span class="note">low_core_use, occupancy_decoy_groups, occupancy_not_stored, peptide_rows_localization_ambiguous, run_counts_missing, unplaced_ptm_sites, unresolved_modifications</span></td></tr>
 <tr><td><a href="datasets/PXD022694-human.html">PXD022694-human</a><br><span class="note">part of <a href="datasets/PXD022694.html">PXD022694</a></span></td><td>A genetic platform to delineate tissue-specific in vivo secretion</td><td>Homo sapiens</td><td>affinity_purification</td><td class="num">20</td><td class="num">86,099</td><td class="num">3,439</td><td class="num">7,006</td><td>0 E / 4 W / 2 I<br><span class="note">low_core_use, occupancy_decoy_groups, occupancy_not_stored, peptide_rows_localization_ambiguous, run_counts_missing, unplaced_ptm_sites</span></td></tr>
 <tr><td><a href="datasets/PXD022694-mouse.html">PXD022694-mouse</a><br><span class="note">part of <a href="datasets/PXD022694.html">PXD022694</a></span></td><td>A genetic platform to delineate tissue-specific in vivo secretion</td><td>Mus musculus</td><td>affinity_purification</td><td class="num">200</td><td class="num">332,121</td><td class="num">975</td><td class="num">6,650</td><td>0 E / 6 W / 2 I<br><span class="note">calibration_failed, low_core_use, low_id_rate, occupancy_decoy_groups, occupancy_not_stored, peptide_rows_localization_ambiguous, run_counts_missing, unplaced_ptm_sites</span></td></tr>
@@ -2133,6 +2186,7 @@ in skeletal muscle of female mice</td><td>Mus musculus</td><td>phospho</td><td c
 <tr><td><a href="datasets/PXD048877.html">PXD048877</a></td><td>Egr1 is a master regulator of regenerative senescence and cardiac repair</td><td>Mus musculus</td><td>none</td><td class="num">30</td><td class="num">1,803,758</td><td class="num">4,840</td><td class="num">25,912</td><td>0 E / 6 W / 1 I<br><span class="note">count_mismatch, low_core_use, occupancy_decoy_groups, occupancy_not_stored, peptide_rows_localization_ambiguous, sdrf_uncoded, unplaced_ptm_sites</span></td></tr>
 <tr><td><a href="datasets/PXD048895.html">PXD048895</a></td><td>Sex Differences in Response to Glutathione Precursors in the Aging Heart</td><td>Mus musculus</td><td>none</td><td class="num">25</td><td class="num">234,472</td><td class="num">6,822</td><td class="num">142,304</td><td>0 E / 5 W / 3 I<br><span class="note">count_mismatch, isobaric_reference_channels, low_core_use, no_channel_design, no_sdrf, occupancy_not_ingested, run_counts_missing, unplaced_ptm_sites</span></td></tr>
 <tr><td><a href="datasets/PXD049967.html">PXD049967</a></td><td>Aging-related Alterations in mTOR Signaling Promote Platelet Hyperreactivity and Thrombosis</td><td>Homo sapiens</td><td>phospho</td><td class="num">17</td><td class="num">21,123</td><td class="num">1,751</td><td class="num">15,590</td><td>0 E / 5 W / 3 I<br><span class="note">calibration_failed, isobaric_files_uncalibrated, low_id_rate, occupancy_not_ingested, run_counts_missing, sdrf_partial, unplaced_ptm_sites, unresolved_modifications</span></td></tr>
+<tr><td><a href="datasets/PXD050061.html">PXD050061</a></td><td>Mass spectrometry data of Platelet-rich plasma from 6 young and 6 elderly individuals</td><td>Homo sapiens</td><td>none</td><td class="num">12</td><td class="num"><span title="a DIA search has no PSMs">none (DIA)</span></td><td class="num">1,116</td><td class="num">12,027</td><td>0 E / 0 W / 4 I<br><span class="note">dia_library_record_unread, dia_precursor_quantities_only, no_output_sdrf, occupancy_not_ingested</span></td></tr>
 <tr><td><a href="datasets/PXD050687.html">PXD050687</a></td><td>Quantitative proteomics analysis of cumulus cells from the young and old mice</td><td>Mus musculus</td><td>none</td><td class="num">30</td><td class="num">449,648</td><td class="num">10,478</td><td class="num">343,726</td><td>0 E / 4 W / 2 I<br><span class="note">count_mismatch, low_core_use, occupancy_not_ingested, run_counts_missing, unplaced_ptm_sites, unresolved_modifications</span></td></tr>
 <tr><td><a href="datasets/PXD051203.html">PXD051203</a></td><td>Protein degradation targets in the retrosplenial cortex of the female aged brain</td><td>Rattus norvegicus</td><td>affinity_purification</td><td class="num">39</td><td class="num">34,103</td><td class="num">921</td><td class="num">2,133</td><td>0 E / 6 W / 2 I<br><span class="note">cysteine_poor, excluded_from_search, high_contamination, low_id_rate, occupancy_decoy_groups, occupancy_not_stored, sdrf_skeleton, unplaced_ptm_sites</span></td></tr>
 <tr><td><a href="datasets/PXD051378-human.html">PXD051378-human</a><br><span class="note">part of <a href="datasets/PXD051378.html">PXD051378</a></span></td><td>DNA-Protein Crosslinks Promote cGAS-STING-driven Premature Aging and Embryonic Lethality</td><td>Homo sapiens</td><td>proximity_labelling</td><td class="num">47</td><td class="num">963,825</td><td class="num">7,214</td><td class="num">38,782</td><td>0 E / 7 W / 2 I<br><span class="note">low_core_use, occupancy_decoy_groups, occupancy_not_stored, peptide_rows_localization_ambiguous, qc_payload_definition_unknown, run_counts_missing, sdrf_partial, unplaced_ptm_sites, unresolved_modifications</span></td></tr>
@@ -2214,19 +2268,21 @@ in skeletal muscle of female mice</td><td>Mus musculus</td><td>phospho</td><td c
 <tr><td><a href="datasets/PXD067647-quadricepsfemale.html">PXD067647-quadricepsfemale</a><br><span class="note">part of <a href="datasets/PXD067647.html">PXD067647</a></span></td><td>Multiomics Study of Corylin in Modulating Longevity and Healthspan_Lysine acetylome</td><td>Mus musculus</td><td>acetyl</td><td class="num">24</td><td class="num">43,830</td><td class="num">1,426</td><td class="num">30,855</td><td>0 E / 4 W / 2 I<br><span class="note">isobaric_rows_ambiguous_peptides, occupancy_not_ingested, run_counts_missing, sdrf_partial, unplaced_ptm_sites, unresolved_modifications</span></td></tr>
 <tr><td><a href="datasets/PXD067647-quadricepsmale.html">PXD067647-quadricepsmale</a><br><span class="note">part of <a href="datasets/PXD067647.html">PXD067647</a></span></td><td>Multiomics Study of Corylin in Modulating Longevity and Healthspan_Lysine acetylome</td><td>Mus musculus</td><td>acetyl</td><td class="num">24</td><td class="num">50,269</td><td class="num">1,424</td><td class="num">32,842</td><td>0 E / 4 W / 2 I<br><span class="note">isobaric_rows_ambiguous_peptides, occupancy_not_ingested, run_counts_missing, sdrf_partial, unplaced_ptm_sites, unresolved_modifications</span></td></tr>
 <tr><td><a href="datasets/PXD070425.html">PXD070425</a></td><td>Protein solubility changes in mouse liver tissue during aging</td><td>Mus musculus</td><td>none</td><td class="num">60</td><td class="num">813,484</td><td class="num">8,099</td><td class="num">172,512</td><td>0 E / 2 W / 2 I<br><span class="note">isobaric_rows_ambiguous_peptides, occupancy_not_ingested, run_counts_missing, unplaced_ptm_sites</span></td></tr>
-<tr><td><a href="datasets/PXD071171.html">PXD071171</a></td><td>Mitochondrial IntegrityMitochondrial Integrity Modulates mTOR Signaling and Podocyte Function  Modulates mTOR Signaling and Podocyte Function</td><td>Mus musculus</td><td>phospho</td><td class="num">20</td><td class="num">662,717</td><td class="num">7,785</td><td class="num">56,740</td><td>0 E / 4 W / 2 I<br><span class="note">collapsed_duplicate_rows, count_mismatch, no_sdrf, occupancy_decoy_groups, occupancy_not_stored, unplaced_ptm_sites</span></td></tr>
+<tr><td><a href="datasets/PXD071171-phospho.html">PXD071171-phospho</a><br><span class="note">part of <a href="datasets/PXD071171.html">PXD071171</a></span></td><td>Mitochondrial IntegrityMitochondrial Integrity Modulates mTOR Signaling and Podocyte Function  Modulates mTOR Signaling and Podocyte Function</td><td>Mus musculus</td><td>phospho</td><td class="num">10</td><td class="num">88,730</td><td class="num">3,158</td><td class="num">13,014</td><td>0 E / 5 W / 2 I<br><span class="note">low_id_rate, occupancy_decoy_groups, occupancy_not_stored, peptide_rows_localization_ambiguous, qc_payload_definition_unknown, run_counts_missing, unplaced_ptm_sites</span></td></tr>
+<tr><td><a href="datasets/PXD071171-total.html">PXD071171-total</a><br><span class="note">part of <a href="datasets/PXD071171.html">PXD071171</a></span></td><td>Mitochondrial IntegrityMitochondrial Integrity Modulates mTOR Signaling and Podocyte Function  Modulates mTOR Signaling and Podocyte Function</td><td>Mus musculus</td><td>phospho</td><td class="num">10</td><td class="num">721,127</td><td class="num">9,054</td><td class="num">40,448</td><td>0 E / 5 W / 2 I<br><span class="note">occupancy_decoy_groups, occupancy_not_stored, peptide_rows_localization_ambiguous, qc_payload_definition_unknown, run_counts_missing, unplaced_ptm_sites, unresolved_modifications</span></td></tr>
 <tr><td><a href="datasets/PXD071775.html">PXD071775</a></td><td>Orchestrated multi omic remodeling underlies brain aging</td><td>Mus musculus</td><td>none</td><td class="num">200</td><td class="num">2,492,553</td><td class="num">11,979</td><td class="num">371,970</td><td>0 E / 5 W / 4 I<br><span class="note">isobaric_reference_channels, isobaric_rows_ambiguous_peptides, low_core_use, no_output_sdrf, occupancy_not_ingested, output_sdrf_failed, run_counts_missing, unplaced_ptm_sites, unresolved_modifications</span></td></tr>
 <tr><td><a href="datasets/PXD073846.html">PXD073846</a></td><td>mtDNA alterations determine myoblast differentiation and disrupt skeletal muscle architecture</td><td>Mus musculus</td><td>proximity_labelling</td><td class="num">12</td><td class="num">191,761</td><td class="num">3,264</td><td class="num">9,453</td><td>0 E / 9 W / 2 I<br><span class="note">high_contamination, low_core_use, mbr_kept_exceeds_msms, occupancy_decoy_groups, occupancy_not_stored, peptide_rows_localization_ambiguous, qc_payload_definition_unknown, run_counts_missing, sdrf_uncoded, unplaced_ptm_sites, unresolved_modifications</span></td></tr>
 <tr><td><a href="datasets/PXD075372.html">PXD075372</a></td><td>Senescence inhibition by rapamycin mitigates radiation-induced atherosclerosis characteristics in human coronary endothelial cells</td><td>Homo sapiens</td><td>none</td><td class="num">24</td><td class="num">1,232,087</td><td class="num">7,965</td><td class="num">54,223</td><td>0 E / 6 W / 2 I<br><span class="note">occupancy_decoy_groups, occupancy_not_stored, peptide_rows_localization_ambiguous, qc_payload_definition_unknown, run_counts_missing, sdrf_uncoded, unplaced_ptm_sites, unresolved_modifications</span></td></tr>
 <tr><td><a href="datasets/PXD075949.html">PXD075949</a></td><td>Acetyl-CoA availability regulates neuronal metabolism, growth, and synaptic activity</td><td>Mus musculus</td><td>none</td><td class="num">1</td><td class="num">14,535</td><td class="num">2,026</td><td class="num">19,254</td><td>0 E / 5 W / 3 I<br><span class="note">count_mismatch, isobaric_reference_channels, low_core_use, low_id_rate, occupancy_not_ingested, run_counts_missing, sdrf_uncoded, unplaced_ptm_sites</span></td></tr>
 <tr><td><a href="datasets/PXD077152.html">PXD077152</a></td><td>A microprotein encoded by FERMT3 modulates endothelial cell protein catabolism and induces cell cycle arrest and senescence</td><td>Homo sapiens</td><td>none</td><td class="num">24</td><td class="num">179,976</td><td class="num">8,645</td><td class="num">190,635</td><td>0 E / 5 W / 3 I<br><span class="note">count_mismatch, isobaric_reference_channels, low_core_use, occupancy_not_ingested, run_counts_missing, sdrf_uncoded, unplaced_ptm_sites, unresolved_modifications</span></td></tr>
 <tr><td><a href="datasets/PXD077298.html">PXD077298</a></td><td>Sinapic acid promotes disaggregation and extracellular secretion of polyglutamine repeats containing aggregates and resc</td><td>Mus musculus</td><td>immunoprecipitation, other (on some runs only; runs differ)</td><td class="num">22</td><td class="num">270,910</td><td class="num">6,106</td><td class="num">15,390</td><td>0 E / 8 W / 2 I<br><span class="note">high_contamination, low_core_use, mixed_enrichment, occupancy_decoy_groups, occupancy_not_stored, peptide_rows_localization_ambiguous, qc_payload_definition_unknown, run_counts_missing, sdrf_skeleton, unplaced_ptm_sites</span></td></tr>
+<tr><td><a href="datasets/PXD082288.html">PXD082288</a></td><td>The mouse tear fluid proteome: Age- and sex-specific differences</td><td>Mus musculus</td><td>none</td><td class="num">41</td><td class="num"><span title="a DIA search has no PSMs">none (DIA)</span></td><td class="num">1,948</td><td class="num">13,538</td><td>0 E / 2 W / 3 I<br><span class="note">dia_precursor_quantities_only, no_output_sdrf, occupancy_not_ingested, sdrf_uncoded, unplaced_ptm_sites</span></td></tr>
 </tbody>
 </table></div>
 <h2>This catalog</h2>
 <dl>
-<dt>Catalog id</dt><dd><code>2acc5733106ba8d2</code></dd>
-<dt>Built</dt><dd>2026-12-27T22:50:58+00:00</dd>
+<dt>Catalog id</dt><dd><code>267af9bda20984d0</code></dd>
+<dt>Built</dt><dd>2026-12-28T03:52:51+00:00</dd>
 <dt>Built by</dt><dd>datarepo 1.5.0, catalog format 21</dd>
 <dt>Schema</dt><dd>0.0.19</dd>
 <dt>Instance</dt><dd>aging</dd>
@@ -2234,7 +2290,7 @@ in skeletal muscle of female mice</td><td>Mus musculus</td><td>phospho</td><td c
 </main>
 <footer>
 Generated by <a href="https://github.com/smith-chem-wisc/dataRepo">datarepo</a> 1.5.0 from catalog
-<code>2acc5733106ba8d2</code>, built 2026-12-27T22:50:58+00:00 by datarepo
+<code>267af9bda20984d0</code>, built 2026-12-28T03:52:51+00:00 by datarepo
 1.5.0 (schema 0.0.19).
 Every number on this site is read from that catalog; cite its id with any number you reuse.
 </footer>

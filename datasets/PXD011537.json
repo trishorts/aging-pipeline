@@ -1,0 +1,404 @@
+{
+ "catalog": {
+  "catalog_id": "cf47fd5cdea6c420",
+  "catalog_version": "21",
+  "schema_version": "0.0.19",
+  "builder_version": "1.5.0",
+  "built_utc": "2026-12-28T19:08:41+00:00",
+  "instance": "aging",
+  "base_url": "https://trishorts.github.io/aging-pipeline/"
+ },
+ "dataset": {
+  "dataset_id": "PXD011537",
+  "accession": "PXD011537",
+  "split_group": null,
+  "bundle_id": "20084033cf0d11bf",
+  "title": "Rad21-mediated NF-kB signaling limits hematopoietic stem cell self-renewal in aging and inflammation",
+  "organisms": [
+   "NCBITaxon:10090"
+  ],
+  "acquisition": "DIA",
+  "quant_method": "label_free",
+  "quant_scale": "dia_fragment_area",
+  "labelling": "none",
+  "enrichment": [
+   "none"
+  ],
+  "enrichment_mixed": false,
+  "instrument_vendor": "Thermo",
+  "search_engine": "MetaMorpheus",
+  "search_engine_version": "1.1.18",
+  "unique_peptides_scope": "protein_group",
+  "n_runs": 17,
+  "n_samples": 17,
+  "n_psms_1pct": null,
+  "n_peptidoforms_1pct": 136923,
+  "confidence_rule": "dia_q_value",
+  "n_precursors_1pct": 197094,
+  "n_protein_groups_1pct": 6051,
+  "n_psms_all": null,
+  "n_ptm_sites": 55191,
+  "n_quant_values": 1605290,
+  "n_open_findings": 3,
+  "restrictions": [
+   "age_analysis"
+  ],
+  "split_reason": null,
+  "instruments": [
+   "Q Exactive HF-X"
+  ],
+  "search_database": "UP000000589_all_genecentric_2026_04_agingPTM-v12.xml",
+  "sdrf_status": "trusted",
+  "pipeline_repo": "https://github.com/smith-chem-wisc/PXReprise",
+  "pipeline_commit": "6b39d5d034764665e6d5de3f43f346c2d489c161",
+  "organism_names": [
+   "Mus musculus"
+  ],
+  "licence": "CC-BY-4.0",
+  "credit": "NCEMS Aging Proteome Working Group",
+  "pipeline_public_repo": null,
+  "pipeline_public_commit": null,
+  "findings": [
+   {
+    "code": "dia_quantities_colliding",
+    "severity": "warning",
+    "message": "16 precursor quantities are not stored: two engine full sequences that resolve to one ProForma were quantified in one run at one charge, and one value per precursor and run cannot be chosen between them. Their `precursors` rows are kept."
+   },
+   {
+    "code": "sdrf_uncoded",
+    "severity": "warning",
+    "message": "The deposited SDRF describes its samples only as text with no ontology term, so the curated organism part, cell type, disease and individual columns are empty. The text is in sample_characteristics: cell type: hematopoietic stem cell, myeloid-biased hematopoietic stem cell; disease: normal; organism part: bone marrow. Match on it as text; it has not been mapped to a term."
+   },
+   {
+    "code": "unplaced_ptm_sites",
+    "severity": "warning",
+    "message": "Some modifications on peptides shared between proteins were not written to ptm_sites for one or more of those proteins, because the peptide could not be located in that protein's sequence and the producer's residue spans cannot be paired with its accessions. Of the (PSM, protein) pairs affected: 1014 had no sequence in the searched databases. Sites on the other proteins of the same PSMs are written. Counts are in bundle.json under protein_databases."
+   },
+   {
+    "code": "dia_precursor_quantities_only",
+    "severity": "info",
+    "message": "This dataset's quantities (`quant_values`) are of precursors alone: MetaMorpheus's DIA search writes none for a peptide or a protein group, and datarepo does not work one out. So no row for a protein means that it was not quantified as a protein, not that it was absent."
+   },
+   {
+    "code": "no_output_sdrf",
+    "severity": "info",
+    "message": "The search did not write an SDRF back out, so sample metadata comes from the deposited SDRF only. Producer's note: no reanalysis SDRF written (the profile does not set write_sdrf)"
+   },
+   {
+    "code": "occupancy_not_ingested",
+    "severity": "info",
+    "message": "PTM site occupancy was not stored: for a DIA search it comes only from MetaMorpheus's own DIA writer, which MetaMorpheus 1.1.16 does not have, and the ingest never computes it (dataRepo D79). `ptm_stoichiometry` has no rows here because of that, not because no site was modified."
+   }
+  ],
+  "modifications": [
+   {
+    "modification_name": "Oxidation on M",
+    "modification": "UNIMOD:35",
+    "n_sites": 9973
+   },
+   {
+    "modification_name": "Deamidation on Q",
+    "modification": "UNIMOD:7",
+    "n_sites": 9049
+   },
+   {
+    "modification_name": "Deamidation on N",
+    "modification": "UNIMOD:7",
+    "n_sites": 8948
+   },
+   {
+    "modification_name": "Carbamidomethyl on C",
+    "modification": "UNIMOD:4",
+    "n_sites": 8133
+   },
+   {
+    "modification_name": "Carbamyl on X",
+    "modification": "UNIMOD:5",
+    "n_sites": 5261
+   },
+   {
+    "modification_name": "Citrullination on R",
+    "modification": "UNIMOD:7",
+    "n_sites": 1239
+   },
+   {
+    "modification_name": "Phosphoserine on S",
+    "modification": "UNIMOD:21",
+    "n_sites": 1236
+   },
+   {
+    "modification_name": "Phosphorylation on S",
+    "modification": "UNIMOD:21",
+    "n_sites": 1060
+   },
+   {
+    "modification_name": "Carbamyl on K",
+    "modification": "UNIMOD:5",
+    "n_sites": 944
+   },
+   {
+    "modification_name": "Formylation on K",
+    "modification": "UNIMOD:122",
+    "n_sites": 787
+   },
+   {
+    "modification_name": "Methylation on K",
+    "modification": "UNIMOD:34",
+    "n_sites": 786
+   },
+   {
+    "modification_name": "Phosphorylation on T",
+    "modification": "UNIMOD:21",
+    "n_sites": 785
+   },
+   {
+    "modification_name": "Acetylation on K",
+    "modification": "UNIMOD:1",
+    "n_sites": 689
+   },
+   {
+    "modification_name": "Acetylation on X",
+    "modification": "UNIMOD:1",
+    "n_sites": 569
+   },
+   {
+    "modification_name": "N-acetylalanine on A",
+    "modification": "UNIMOD:1",
+    "n_sites": 439
+   },
+   {
+    "modification_name": "Dimethylation on K",
+    "modification": "UNIMOD:36",
+    "n_sites": 352
+   },
+   {
+    "modification_name": "GG (Ubiquitination Site) on K",
+    "modification": "UNIMOD:121",
+    "n_sites": 322
+   },
+   {
+    "modification_name": "Methylation on R",
+    "modification": "UNIMOD:34",
+    "n_sites": 298
+   },
+   {
+    "modification_name": "Trimethylation on K",
+    "modification": "UNIMOD:37",
+    "n_sites": 273
+   },
+   {
+    "modification_name": "Nethylmaleimide on C",
+    "modification": "UNIMOD:108",
+    "n_sites": 257
+   },
+   {
+    "modification_name": "N-acetylmethionine on M",
+    "modification": "UNIMOD:1",
+    "n_sites": 250
+   },
+   {
+    "modification_name": "Dimethylation on R",
+    "modification": "UNIMOD:36",
+    "n_sites": 247
+   },
+   {
+    "modification_name": "N6-acetyllysine on K",
+    "modification": "UNIMOD:1",
+    "n_sites": 244
+   },
+   {
+    "modification_name": "Phosphothreonine on T",
+    "modification": "UNIMOD:21",
+    "n_sites": 216
+   },
+   {
+    "modification_name": "N-acetylserine on S",
+    "modification": "UNIMOD:1",
+    "n_sites": 189
+   },
+   {
+    "modification_name": "Carbamyl on R",
+    "modification": "UNIMOD:5",
+    "n_sites": 176
+   },
+   {
+    "modification_name": "Succinylation on K",
+    "modification": "UNIMOD:64",
+    "n_sites": 168
+   },
+   {
+    "modification_name": "Phosphorylation on Y",
+    "modification": "UNIMOD:21",
+    "n_sites": 126
+   },
+   {
+    "modification_name": "4-hydroxyproline on P",
+    "modification": "UNIMOD:35",
+    "n_sites": 124
+   },
+   {
+    "modification_name": "Omega-N-methylarginine on R",
+    "modification": "UNIMOD:34",
+    "n_sites": 81
+   },
+   {
+    "modification_name": "N6-methyllysine on K",
+    "modification": "UNIMOD:34",
+    "n_sites": 59
+   },
+   {
+    "modification_name": "N6,N6-dimethyllysine on K",
+    "modification": "UNIMOD:36",
+    "n_sites": 48
+   },
+   {
+    "modification_name": "Asymmetric dimethylarginine on R",
+    "modification": "UNIMOD:36",
+    "n_sites": 38
+   },
+   {
+    "modification_name": "N-acetylthreonine on T",
+    "modification": "UNIMOD:1",
+    "n_sites": 37
+   },
+   {
+    "modification_name": "Deamidated asparagine on N",
+    "modification": "UNIMOD:7",
+    "n_sites": 31
+   },
+   {
+    "modification_name": "N6,N6,N6-trimethyllysine on K",
+    "modification": "UNIMOD:37",
+    "n_sites": 31
+   },
+   {
+    "modification_name": "Phosphotyrosine on Y",
+    "modification": "UNIMOD:21",
+    "n_sites": 28
+   },
+   {
+    "modification_name": "N6-succinyllysine on K",
+    "modification": "UNIMOD:64",
+    "n_sites": 25
+   },
+   {
+    "modification_name": "Methionine (R)-sulfoxide on M",
+    "modification": "UNIMOD:35",
+    "n_sites": 14
+   },
+   {
+    "modification_name": "N-acetylglycine on G",
+    "modification": "UNIMOD:1",
+    "n_sites": 14
+   },
+   {
+    "modification_name": "5-hydroxylysine on K",
+    "modification": "UNIMOD:35",
+    "n_sites": 11
+   },
+   {
+    "modification_name": "N-acetylvaline on V",
+    "modification": "UNIMOD:1",
+    "n_sites": 11
+   },
+   {
+    "modification_name": "Water Loss on E",
+    "modification": "UNIMOD:27",
+    "n_sites": 11
+   },
+   {
+    "modification_name": "Dimethylated arginine on R",
+    "modification": "UNIMOD:36",
+    "n_sites": 8
+   },
+   {
+    "modification_name": "3-hydroxyproline on P",
+    "modification": "UNIMOD:35",
+    "n_sites": 4
+   },
+   {
+    "modification_name": "Citrulline on R",
+    "modification": "UNIMOD:7",
+    "n_sites": 4
+   },
+   {
+    "modification_name": "N-acetylcysteine on C",
+    "modification": "UNIMOD:1",
+    "n_sites": 3
+   },
+   {
+    "modification_name": "N-acetylproline on P",
+    "modification": "UNIMOD:1",
+    "n_sites": 3
+   },
+   {
+    "modification_name": "Symmetric dimethylarginine on R",
+    "modification": "UNIMOD:36",
+    "n_sites": 3
+   },
+   {
+    "modification_name": "Deamidated glutamine on Q",
+    "modification": "UNIMOD:7",
+    "n_sites": 2
+   },
+   {
+    "modification_name": "Hydroxylation on P",
+    "modification": "UNIMOD:35",
+    "n_sites": 2
+   },
+   {
+    "modification_name": "(3S)-3-hydroxylysine on K",
+    "modification": "UNIMOD:35",
+    "n_sites": 1
+   },
+   {
+    "modification_name": "4-hydroxylysine on K",
+    "modification": "UNIMOD:35",
+    "n_sites": 1
+   },
+   {
+    "modification_name": "Hydroxylation on K",
+    "modification": "UNIMOD:35",
+    "n_sites": 1
+   },
+   {
+    "modification_name": "N-acetylaspartate on D",
+    "modification": "UNIMOD:1",
+    "n_sites": 1
+   },
+   {
+    "modification_name": "N-acetylglutamate on E",
+    "modification": "UNIMOD:1",
+    "n_sites": 1
+   }
+  ],
+  "metrics": {},
+  "findings_by_severity": {
+   "error": 0,
+   "warning": 3,
+   "info": 3
+  },
+  "finding_codes": [
+   "dia_precursor_quantities_only",
+   "dia_quantities_colliding",
+   "no_output_sdrf",
+   "occupancy_not_ingested",
+   "sdrf_uncoded",
+   "unplaced_ptm_sites"
+  ],
+  "bundle": {
+   "bundle_id": "20084033cf0d11bf",
+   "written_utc": "2026-12-28T13:28:29+00:00",
+   "ingester_version": "1.6.1",
+   "reconciliation_ok": true,
+   "reconciliation_failed": [],
+   "reconciliation_explained": []
+  },
+  "summary": "PXD011537 is a DIA label-free dataset (Mus musculus) with 17 runs, 17 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.18. At 1% FDR the search finds 197,094 target precursors and 6,051 protein groups; 136,923 peptidoforms pass 1% on its DIA peptide q-value, and the repository holds 55,191 PTM sites for it. 3 open warnings about it are recorded.",
+  "page": "datasets/PXD011537.html",
+  "json": "datasets/PXD011537.json",
+  "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD011537.html",
+  "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD011537.json"
+ },
+ "organisms_are": "`organisms` is the organism of the protein DATABASE the search used, not a statement about the samples. Sample annotation, where any exists, is in the catalog's `samples` and `sample_characteristics` tables."
+}

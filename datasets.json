@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "267af9bda20984d0",
+  "catalog_id": "43f643df4dc0e741",
   "catalog_version": "21",
   "schema_version": "0.0.19",
   "builder_version": "1.5.0",
-  "built_utc": "2026-12-28T03:52:51+00:00",
+  "built_utc": "2026-12-28T13:12:39+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -15659,6 +15659,53 @@
    "json": "datasets/PXD082288.json",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD082288.html",
    "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD082288.json"
+  },
+  {
+   "dataset_id": "PXD082651",
+   "accession": "PXD082651",
+   "split_group": null,
+   "split_reason": null,
+   "title": "A lifespan multi-tissue atlas of non-canonical peptides (75 DIA runs)",
+   "organisms": [
+    "NCBITaxon:10090"
+   ],
+   "organism_names": [
+    "Mus musculus"
+   ],
+   "acquisition": "DIA",
+   "quant_method": "label_free",
+   "labelling": "none",
+   "enrichment": [
+    "none"
+   ],
+   "enrichment_mixed": false,
+   "n_runs": 75,
+   "n_samples": 75,
+   "n_psms_1pct": null,
+   "n_precursors_1pct": 102467,
+   "n_peptidoforms_1pct": 97393,
+   "confidence_rule": "dia_q_value",
+   "n_protein_groups_1pct": 9369,
+   "n_ptm_sites": 43351,
+   "sdrf_status": "trusted",
+   "findings_by_severity": {
+    "error": 0,
+    "warning": 3,
+    "info": 3
+   },
+   "finding_codes": [
+    "dia_precursor_quantities_only",
+    "dia_quantities_colliding",
+    "no_output_sdrf",
+    "occupancy_not_ingested",
+    "sdrf_uncoded",
+    "unplaced_ptm_sites"
+   ],
+   "summary": "PXD082651 is a DIA label-free dataset (Mus musculus) with 75 runs, 75 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.18. At 1% FDR the search finds 102,467 target precursors and 9,369 protein groups; 97,393 peptidoforms pass 1% on its DIA peptide q-value, and the repository holds 43,351 PTM sites for it. 3 open warnings about it are recorded.",
+   "page": "datasets/PXD082651.html",
+   "json": "datasets/PXD082651.json",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD082651.html",
+   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD082651.json"
   }
  ],
  "deposits_are": "Deposits searched in parts (a split, e.g. one search per species), each part a dataset above keyed `<accession>-<group>`. A public dataset is a DEPOSIT: count deposits by `accession`, not entries of `datasets`, and never sum a protein's or peptide's counts over parts, since one can be found in more than one.",

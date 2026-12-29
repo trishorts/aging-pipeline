@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "f26e57bc2490a32f",
+  "catalog_id": "896c52b00566e115",
   "catalog_version": "21",
   "schema_version": "0.0.19",
   "builder_version": "1.5.0",
-  "built_utc": "2026-12-29T17:22:00+00:00",
+  "built_utc": "2026-12-29T18:56:32+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -11236,6 +11236,53 @@
    "json": "datasets/PXD048079.json",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD048079.html",
    "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD048079.json"
+  },
+  {
+   "dataset_id": "PXD048090",
+   "accession": "PXD048090",
+   "split_group": null,
+   "split_reason": null,
+   "title": "Characterization of fibrosis and senescence of human omental peritoneal mesothelial cells",
+   "organisms": [
+    "NCBITaxon:9606"
+   ],
+   "organism_names": [
+    "Homo sapiens"
+   ],
+   "acquisition": "DDA",
+   "quant_method": "isobaric",
+   "labelling": "TMT",
+   "enrichment": [
+    "none"
+   ],
+   "enrichment_mixed": false,
+   "n_runs": 72,
+   "n_samples": 26,
+   "n_psms_1pct": 1312111,
+   "n_peptidoforms_1pct": 218182,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 11097,
+   "n_ptm_sites": 390612,
+   "sdrf_status": "trusted",
+   "findings_by_severity": {
+    "error": 0,
+    "warning": 4,
+    "info": 3
+   },
+   "finding_codes": [
+    "isobaric_reference_channels",
+    "isobaric_rows_ambiguous_peptides",
+    "low_core_use",
+    "occupancy_not_ingested",
+    "qc_payload_definition_unknown",
+    "run_counts_missing",
+    "unplaced_ptm_sites"
+   ],
+   "summary": "PXD048090 is a DDA isobaric dataset (Homo sapiens) with 72 runs, 26 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.18. At 1% FDR the search reports 1,312,111 PSMs and 11,097 protein groups; 218,182 peptidoforms pass 1% on its PEP q-value, and the repository holds 390,612 PTM sites for it. 4 open warnings about it are recorded.",
+   "page": "datasets/PXD048090.html",
+   "json": "datasets/PXD048090.json",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD048090.html",
+   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD048090.json"
   },
   {
    "dataset_id": "PXD048609",

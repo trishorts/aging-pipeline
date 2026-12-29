@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "ab1ab99028975569",
+  "catalog_id": "9d4795e6e3fc5b94",
   "catalog_version": "21",
   "schema_version": "0.0.19",
   "builder_version": "1.5.0",
-  "built_utc": "2026-12-29T05:16:10+00:00",
+  "built_utc": "2026-12-29T11:37:27+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -12,7 +12,7 @@
   "dataset_id": "PXD031223-orbitrap",
   "accession": "PXD031223",
   "split_group": "orbitrap",
-  "bundle_id": "e721af2a086e48f9",
+  "bundle_id": "13bb54400642c492",
   "title": "Chronic Aicar Treatment Identifies Sex-specific Phenotypes in the Aging Mouse Heart",
   "organisms": [
    "NCBITaxon:10090"
@@ -39,7 +39,7 @@
   "n_psms_all": 725004,
   "n_ptm_sites": 8931,
   "n_quant_values": 141652,
-  "n_open_findings": 7,
+  "n_open_findings": 6,
   "restrictions": [],
   "split_reason": "acquisition",
   "instruments": null,
@@ -84,11 +84,6 @@
     "code": "unplaced_ptm_sites",
     "severity": "warning",
     "message": "Some modifications on peptides shared between proteins were not written to ptm_sites for one or more of those proteins, because the peptide could not be located in that protein's sequence and the producer's residue spans cannot be paired with its accessions. Of the (PSM, protein) pairs affected: 629 named a protein that does not contain the stored peptide -- typically a PSM ambiguous between peptide sequences (level 4 or 5), where this protein carries a different candidate than the first, which is the one stored. Sites on the other proteins of the same PSMs are written. Counts are in bundle.json under protein_databases."
-   },
-   {
-    "code": "unresolved_modifications",
-    "severity": "warning",
-    "message": "1 modification(s) could not be mapped to a UNIMOD accession or a mass, and are carried in ProForma as [Info:...] tags: UniProt:S-(15-deoxy-Delta12,14-prostaglandin J2-9-yl)cysteine on C. Their ptm_sites rows exist and carry modification_name, with modification null, so a query by name finds them and a query by UNIMOD accession will not."
    },
    {
     "code": "occupancy_decoy_groups",
@@ -546,7 +541,7 @@
   },
   "findings_by_severity": {
    "error": 0,
-   "warning": 7,
+   "warning": 6,
    "info": 2
   },
   "finding_codes": [
@@ -557,21 +552,20 @@
    "qc_payload_definition_unknown",
    "run_counts_missing",
    "sdrf_uncoded",
-   "unplaced_ptm_sites",
-   "unresolved_modifications"
+   "unplaced_ptm_sites"
   ],
   "siblings": [
    "PXD031223-iontrap"
   ],
   "bundle": {
-   "bundle_id": "e721af2a086e48f9",
-   "written_utc": "2026-12-27T10:02:36+00:00",
-   "ingester_version": "1.6.1",
+   "bundle_id": "13bb54400642c492",
+   "written_utc": "2026-12-29T06:01:03+00:00",
+   "ingester_version": "1.8.0",
    "reconciliation_ok": true,
    "reconciliation_failed": [],
    "reconciliation_explained": []
   },
-  "summary": "PXD031223-orbitrap is a DDA label-free dataset (Mus musculus) with 4 runs, 4 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.18. At 1% FDR the search reports 365,987 PSMs and 3,359 protein groups; 33,062 peptidoforms pass 1% on its PEP q-value, and the repository holds 8,931 PTM sites for it. 7 open warnings about it are recorded. It is one part of deposit PXD031223, which was searched in parts (split by acquisition). The deposit's other part is PXD031223-iontrap.",
+  "summary": "PXD031223-orbitrap is a DDA label-free dataset (Mus musculus) with 4 runs, 4 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.18. At 1% FDR the search reports 365,987 PSMs and 3,359 protein groups; 33,062 peptidoforms pass 1% on its PEP q-value, and the repository holds 8,931 PTM sites for it. 6 open warnings about it are recorded. It is one part of deposit PXD031223, which was searched in parts (split by acquisition). The deposit's other part is PXD031223-iontrap.",
   "page": "datasets/PXD031223-orbitrap.html",
   "json": "datasets/PXD031223-orbitrap.json",
   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD031223-orbitrap.html",

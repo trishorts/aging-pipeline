@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "ab1ab99028975569",
+  "catalog_id": "9d4795e6e3fc5b94",
   "catalog_version": "21",
   "schema_version": "0.0.19",
   "builder_version": "1.5.0",
-  "built_utc": "2026-12-29T05:16:10+00:00",
+  "built_utc": "2026-12-29T11:37:27+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -39,7 +39,7 @@
   "n_psms_all": 1200499,
   "n_ptm_sites": 40040,
   "n_quant_values": 921782,
-  "n_open_findings": 6,
+  "n_open_findings": 5,
   "restrictions": [],
   "split_reason": null,
   "instruments": null,
@@ -79,11 +79,6 @@
     "code": "unplaced_ptm_sites",
     "severity": "warning",
     "message": "Some modifications on peptides shared between proteins were not written to ptm_sites for one or more of those proteins, because the peptide could not be located in that protein's sequence and the producer's residue spans cannot be paired with its accessions. Of the (PSM, protein) pairs affected: 5572 named a protein that does not contain the stored peptide -- typically a PSM ambiguous between peptide sequences (level 4 or 5), where this protein carries a different candidate than the first, which is the one stored. Sites on the other proteins of the same PSMs are written. Counts are in bundle.json under protein_databases."
-   },
-   {
-    "code": "unresolved_modifications",
-    "severity": "warning",
-    "message": "2 modification(s) could not be mapped to a UNIMOD accession or a mass, and are carried in ProForma as [Info:...] tags: UniProt:Lysino-D-alanine (Lys) on K, UniProt:S-(15-deoxy-Delta12,14-prostaglandin J2-9-yl)cysteine on C. Their ptm_sites rows exist and carry modification_name, with modification null, so a query by name finds them and a query by UNIMOD accession will not."
    },
    {
     "code": "occupancy_decoy_groups",
@@ -646,7 +641,7 @@
   },
   "findings_by_severity": {
    "error": 0,
-   "warning": 6,
+   "warning": 5,
    "info": 2
   },
   "finding_codes": [
@@ -656,18 +651,17 @@
    "qc_payload_definition_unknown",
    "run_counts_missing",
    "sdrf_uncoded",
-   "unplaced_ptm_sites",
-   "unresolved_modifications"
+   "unplaced_ptm_sites"
   ],
   "bundle": {
    "bundle_id": "0a75d94f308005eb",
-   "written_utc": "2026-12-27T09:58:27+00:00",
-   "ingester_version": "1.6.1",
+   "written_utc": "2026-12-29T06:05:06+00:00",
+   "ingester_version": "1.8.0",
    "reconciliation_ok": true,
    "reconciliation_failed": [],
    "reconciliation_explained": []
   },
-  "summary": "PXD053288 is a DDA label-free dataset (Mus musculus) with 12 runs, 12 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.18. At 1% FDR the search reports 830,287 PSMs and 7,121 protein groups; 78,556 peptidoforms pass 1% on its PEP q-value, and the repository holds 40,040 PTM sites for it. 6 open warnings about it are recorded.",
+  "summary": "PXD053288 is a DDA label-free dataset (Mus musculus) with 12 runs, 12 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.18. At 1% FDR the search reports 830,287 PSMs and 7,121 protein groups; 78,556 peptidoforms pass 1% on its PEP q-value, and the repository holds 40,040 PTM sites for it. 5 open warnings about it are recorded.",
   "page": "datasets/PXD053288.html",
   "json": "datasets/PXD053288.json",
   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD053288.html",

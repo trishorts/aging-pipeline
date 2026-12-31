@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "896c52b00566e115",
+  "catalog_id": "e3566f45f5209fdf",
   "catalog_version": "21",
   "schema_version": "0.0.19",
   "builder_version": "1.5.0",
-  "built_utc": "2026-12-29T18:56:32+00:00",
+  "built_utc": "2026-12-31T04:02:56+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -12,7 +12,7 @@
   "dataset_id": "PXD002467",
   "accession": "PXD002467",
   "split_group": null,
-  "bundle_id": "08b24c74dfcc8ec3",
+  "bundle_id": "7170c4ee73767a19",
   "title": "Integrated Transcriptome and Proteome Analyses Reveal Organ-Specific Proteome Deterioration in Old Rats",
   "organisms": [
    "NCBITaxon:10116"
@@ -39,7 +39,7 @@
   "n_psms_all": 7073481,
   "n_ptm_sites": 32930,
   "n_quant_values": 2863797,
-  "n_open_findings": 6,
+  "n_open_findings": 4,
   "restrictions": [
    "quantitation"
   ],
@@ -73,11 +73,6 @@
     "message": "26 row(s) of AllQuantifiedPeptides.tsv name several full sequences, joined by `|`: a peptide whose modification site the search did not settle (MetaMorpheus #2917). Their 495 value(s) are not stored, since storing them under one of the sequences would place them on a site the search never decided. The PSMs behind them are in `psms`. E.g. `AEEEGGSDGS[UniProt:Phosphoserine on S]AAEAEPR|AEEEGGS[UniProt:Phosphoserine on S]DGSAAEAEPR`, `DASDNS[UniProt:Phosphoserine on S]DGQNDENKEDYTIPDEYR|DAS[UniProt:Phosphoserine on S]DNSDGQNDENKEDYTIPDEYR`, `DSDS[UniProt:Phosphoserine on S]DADEATPTTTPR|DS[UniProt:Phosphoserine on S]DSDADEATPTTTPR`."
    },
    {
-    "code": "qc_payload_definition_unknown",
-    "severity": "warning",
-    "message": "The QC payload in `05_qc` counts `psms` under `pxreprise:DEF-PSM-1PCT-RUN v2`, `peptides` under `pxreprise:DEF-PEPTIDE-1PCT-RUN v2`, `protein_groups` under `pxreprise:DEF-PROTEINGROUP-1PCT-RUN v2`. This ingester carries no text for that definition at that version, so those counts are not stored: a number is stored only beside its owner's definition."
-   },
-   {
     "code": "sdrf_uncoded",
     "severity": "warning",
     "message": "The deposited SDRF describes its samples only as text with no ontology term, so the curated organism part, cell type, disease and individual columns are empty. The text is in sample_characteristics: organism part: brain, liver. Match on it as text; it has not been mapped to a term."
@@ -86,11 +81,6 @@
     "code": "unplaced_ptm_sites",
     "severity": "warning",
     "message": "Some modifications on peptides shared between proteins were not written to ptm_sites for one or more of those proteins, because the peptide could not be located in that protein's sequence and the producer's residue spans cannot be paired with its accessions. Of the (PSM, protein) pairs affected: 3354 named a protein that does not contain the stored peptide -- typically a PSM ambiguous between peptide sequences (level 4 or 5), where this protein carries a different candidate than the first, which is the one stored. Sites on the other proteins of the same PSMs are written. Counts are in bundle.json under protein_databases."
-   },
-   {
-    "code": "unresolved_modifications",
-    "severity": "warning",
-    "message": "4 modification(s) could not be mapped to a UNIMOD accession or a mass, and are carried in ProForma as [Info:...] tags: UniProt:5-glutamyl histamine on Q, UniProt:Lysino-D-alanine (Lys) on K, UniProt:S-(15-deoxy-Delta12,14-prostaglandin J2-9-yl)cysteine on C, UniProt:S-stearoyl cysteine on C. Their ptm_sites rows exist and carry modification_name, with modification null, so a query by name finds them and a query by UNIMOD accession will not."
    },
    {
     "code": "occupancy_decoy_groups",
@@ -538,7 +528,7 @@
   },
   "findings_by_severity": {
    "error": 0,
-   "warning": 7,
+   "warning": 5,
    "info": 2
   },
   "finding_codes": [
@@ -546,21 +536,19 @@
    "occupancy_decoy_groups",
    "occupancy_not_stored",
    "peptide_rows_localization_ambiguous",
-   "qc_payload_definition_unknown",
    "run_counts_missing",
    "sdrf_uncoded",
-   "unplaced_ptm_sites",
-   "unresolved_modifications"
+   "unplaced_ptm_sites"
   ],
   "bundle": {
-   "bundle_id": "08b24c74dfcc8ec3",
-   "written_utc": "2026-12-23T01:49:39+00:00",
-   "ingester_version": "1.2.0",
+   "bundle_id": "7170c4ee73767a19",
+   "written_utc": "2026-12-30T17:17:37+00:00",
+   "ingester_version": "1.8.0",
    "reconciliation_ok": true,
    "reconciliation_failed": [],
    "reconciliation_explained": []
   },
-  "summary": "PXD002467 is a DDA label-free dataset (Rattus norvegicus) with 96 runs, 48 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.17. At 1% FDR the search reports 2,030,657 PSMs and 7,645 protein groups; 67,609 peptidoforms pass 1% on its PEP q-value, and the repository holds 32,930 PTM sites for it. 7 open warnings about it are recorded.",
+  "summary": "PXD002467 is a DDA label-free dataset (Rattus norvegicus) with 96 runs, 48 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.17. At 1% FDR the search reports 2,030,657 PSMs and 7,645 protein groups; 67,609 peptidoforms pass 1% on its PEP q-value, and the repository holds 32,930 PTM sites for it. 5 open warnings about it are recorded.",
   "page": "datasets/PXD002467.html",
   "json": "datasets/PXD002467.json",
   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD002467.html",

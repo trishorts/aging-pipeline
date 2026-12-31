@@ -19,11 +19,11 @@
  "name": "PXD002467 reanalysis: Integrated Transcriptome and Proteome Analyses Reveal Organ-Specific Proteome Deterioration in Old Rats",
  "identifier": [
   "PXD002467",
-  "datarepo:bundle:08b24c74dfcc8ec3"
+  "datarepo:bundle:7170c4ee73767a19"
  ],
- "description": "PXD002467 is a DDA label-free dataset (Rattus norvegicus) with 96 runs, 48 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.17. At 1% FDR the search reports 2,030,657 PSMs and 7,645 protein groups; 67,609 peptidoforms pass 1% on its PEP q-value, and the repository holds 32,930 PTM sites for it. 7 open warnings about it are recorded.",
- "version": "08b24c74dfcc8ec3",
- "dateModified": "2026-12-23T01:49:39+00:00",
+ "description": "PXD002467 is a DDA label-free dataset (Rattus norvegicus) with 96 runs, 48 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.17. At 1% FDR the search reports 2,030,657 PSMs and 7,645 protein groups; 67,609 peptidoforms pass 1% on its PEP q-value, and the repository holds 32,930 PTM sites for it. 5 open warnings about it are recorded.",
+ "version": "7170c4ee73767a19",
+ "dateModified": "2026-12-30T17:17:37+00:00",
  "keywords": [
   "proteomics",
   "mass spectrometry",
@@ -47,7 +47,7 @@
  },
  "includedInDataCatalog": {
   "@type": "DataCatalog",
-  "name": "datarepo catalog 896c52b00566e115",
+  "name": "datarepo catalog e3566f45f5209fdf",
   "url": "https://trishorts.github.io/aging-pipeline/index.html"
  }
 }
@@ -61,18 +61,16 @@
 </header>
 <main>
 <div class="generated"><span class="label">Generated summary</span>
-PXD002467 is a DDA label-free dataset (Rattus norvegicus) with 96 runs, 48 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.17. At 1% FDR the search reports 2,030,657 PSMs and 7,645 protein groups; 67,609 peptidoforms pass 1% on its PEP q-value, and the repository holds 32,930 PTM sites for it. 7 open warnings about it are recorded.
+PXD002467 is a DDA label-free dataset (Rattus norvegicus) with 96 runs, 48 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.17. At 1% FDR the search reports 2,030,657 PSMs and 7,645 protein groups; 67,609 peptidoforms pass 1% on its PEP q-value, and the repository holds 32,930 PTM sites for it. 5 open warnings about it are recorded.
 <br><span class="note">Written from catalog fields only (D17), with no model involved. It says nothing the tables below do not.</span></div>
 
 <h2>Open findings</h2>
-<p><strong>Recorded against this dataset: 0 errors, 7 warnings and 2 for information</strong></p>
+<p><strong>Recorded against this dataset: 0 errors, 5 warnings and 2 for information</strong></p>
 <div class="finding warning"><span class="code">low_core_use</span> <span class="note">warning</span><br>9.16 avg cores of 32 allowed (S5)</div>
 <div class="finding warning"><span class="code">occupancy_not_stored</span> <span class="note">warning</span><br>Of 73782 occupancy entries MetaMorpheus wrote, some are not in ptm_stoichiometry: 13330 site not in ptm_sites. &#x27;site not in ptm_sites&#x27; means the entry&#x27;s site has no ptm_sites row to key on; &#x27;not determinable&#x27; means a cell&#x27;s segments could not be assigned to its accessions from the sequences (QuantProject DEF-OCC-ACCESSION), which is never guessed. Absence of a row for these sites is therefore not NA. A &#x27;duplicate&#x27; is a second entry for a (site, run) that already has a row: one with identical values loses nothing; one with DIFFERENT values means MetaMorpheus wrote two answers and the first in file order was stored (examples in bundle.json occupancy.differing_duplicates; which one should be stored is QuantProject&#x27;s to define).</div>
 <div class="finding warning"><span class="code">peptide_rows_localization_ambiguous</span> <span class="note">warning</span><br>26 row(s) of AllQuantifiedPeptides.tsv name several full sequences, joined by `|`: a peptide whose modification site the search did not settle (MetaMorpheus #2917). Their 495 value(s) are not stored, since storing them under one of the sequences would place them on a site the search never decided. The PSMs behind them are in `psms`. E.g. `AEEEGGSDGS[UniProt:Phosphoserine on S]AAEAEPR|AEEEGGS[UniProt:Phosphoserine on S]DGSAAEAEPR`, `DASDNS[UniProt:Phosphoserine on S]DGQNDENKEDYTIPDEYR|DAS[UniProt:Phosphoserine on S]DNSDGQNDENKEDYTIPDEYR`, `DSDS[UniProt:Phosphoserine on S]DADEATPTTTPR|DS[UniProt:Phosphoserine on S]DSDADEATPTTTPR`.</div>
-<div class="finding warning"><span class="code">qc_payload_definition_unknown</span> <span class="note">warning</span><br>The QC payload in `05_qc` counts `psms` under `pxreprise:DEF-PSM-1PCT-RUN v2`, `peptides` under `pxreprise:DEF-PEPTIDE-1PCT-RUN v2`, `protein_groups` under `pxreprise:DEF-PROTEINGROUP-1PCT-RUN v2`. This ingester carries no text for that definition at that version, so those counts are not stored: a number is stored only beside its owner&#x27;s definition.</div>
 <div class="finding warning"><span class="code">sdrf_uncoded</span> <span class="note">warning</span><br>The deposited SDRF describes its samples only as text with no ontology term, so the curated organism part, cell type, disease and individual columns are empty. The text is in sample_characteristics: organism part: brain, liver. Match on it as text; it has not been mapped to a term.</div>
 <div class="finding warning"><span class="code">unplaced_ptm_sites</span> <span class="note">warning</span><br>Some modifications on peptides shared between proteins were not written to ptm_sites for one or more of those proteins, because the peptide could not be located in that protein&#x27;s sequence and the producer&#x27;s residue spans cannot be paired with its accessions. Of the (PSM, protein) pairs affected: 3354 named a protein that does not contain the stored peptide -- typically a PSM ambiguous between peptide sequences (level 4 or 5), where this protein carries a different candidate than the first, which is the one stored. Sites on the other proteins of the same PSMs are written. Counts are in bundle.json under protein_databases.</div>
-<div class="finding warning"><span class="code">unresolved_modifications</span> <span class="note">warning</span><br>4 modification(s) could not be mapped to a UNIMOD accession or a mass, and are carried in ProForma as [Info:...] tags: UniProt:5-glutamyl histamine on Q, UniProt:Lysino-D-alanine (Lys) on K, UniProt:S-(15-deoxy-Delta12,14-prostaglandin J2-9-yl)cysteine on C, UniProt:S-stearoyl cysteine on C. Their ptm_sites rows exist and carry modification_name, with modification null, so a query by name finds them and a query by UNIMOD accession will not.</div>
 <div class="finding info"><span class="code">occupancy_decoy_groups</span> <span class="note">info</span><br>435 occupancy entries on decoy protein groups were not stored: MetaMorpheus computes them, and they are FDR machinery, not biology.</div>
 <div class="finding info"><span class="code">run_counts_missing</span> <span class="note">info</span><br>No per-run `metrics` row from results.txt for `psms_1pct` (96 of 96 runs), `peptides` (96 of 96 runs), `protein_groups` (96 of 96 runs). These counts were not written, which is not a count of zero. The search task sets `WriteIndividualFiles = false`, and MetaMorpheus writes results.txt&#x27;s per-file PSM, peptide and protein-group lines only when it is true (before 1.1.14, MetaMorpheus #2955, its per-file precursor and MS2 lines too). No QC payload of this search gives these runs a whole-search count either.</div>
 
@@ -200,7 +198,7 @@ unknown. One chemistry can appear under two names (UniProt's and MetaMorpheus's)
 <h2>Data</h2>
 <p>The Parquet files for this dataset are not published yet.</p>
 <dl>
-<dt>Bundle</dt><dd><code>08b24c74dfcc8ec3</code>, written 2026-12-23T01:49:39+00:00 by ingester 1.2.0</dd>
+<dt>Bundle</dt><dd><code>7170c4ee73767a19</code>, written 2026-12-30T17:17:37+00:00 by ingester 1.8.0</dd>
 <dt>Reconciliation</dt><dd>every check agreed with the producer's own counts</dd>
 <dt>Licence</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/">CC-BY-4.0</a></dd>
 <dt>Credit</dt><dd>NCEMS Aging Proteome Working Group</dd>
@@ -208,7 +206,7 @@ unknown. One chemistry can appear under two names (UniProt's and MetaMorpheus's)
 </main>
 <footer>
 Generated by <a href="https://github.com/smith-chem-wisc/dataRepo">datarepo</a> 1.5.0 from catalog
-<code>896c52b00566e115</code>, built 2026-12-29T18:56:32+00:00 by datarepo
+<code>e3566f45f5209fdf</code>, built 2026-12-31T04:02:56+00:00 by datarepo
 1.5.0 (schema 0.0.19).
 Every number on this site is read from that catalog; cite its id with any number you reuse.
 </footer>

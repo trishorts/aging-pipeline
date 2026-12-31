@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "896c52b00566e115",
+  "catalog_id": "e3566f45f5209fdf",
   "catalog_version": "21",
   "schema_version": "0.0.19",
   "builder_version": "1.5.0",
-  "built_utc": "2026-12-29T18:56:32+00:00",
+  "built_utc": "2026-12-31T04:02:56+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -12,7 +12,7 @@
   "dataset_id": "PXD029785",
   "accession": "PXD029785",
   "split_group": null,
-  "bundle_id": "38738c52be2a7f89",
+  "bundle_id": "012c89938abec8e5",
   "title": "Human skin fibroblast proteome in healthy aging",
   "organisms": [
    "NCBITaxon:9606"
@@ -39,7 +39,7 @@
   "n_psms_all": 3368030,
   "n_ptm_sites": 289816,
   "n_quant_values": 8904864,
-  "n_open_findings": 4,
+  "n_open_findings": 3,
   "restrictions": [
    "age_analysis"
   ],
@@ -78,11 +78,6 @@
     "code": "unplaced_ptm_sites",
     "severity": "warning",
     "message": "Some modifications on peptides shared between proteins were not written to ptm_sites for one or more of those proteins, because the peptide could not be located in that protein's sequence and the producer's residue spans cannot be paired with its accessions. Of the (PSM, protein) pairs affected: 14958 named a protein that does not contain the stored peptide -- typically a PSM ambiguous between peptide sequences (level 4 or 5), where this protein carries a different candidate than the first, which is the one stored. Sites on the other proteins of the same PSMs are written. Counts are in bundle.json under protein_databases."
-   },
-   {
-    "code": "unresolved_modifications",
-    "severity": "warning",
-    "message": "1 modification(s) could not be mapped to a UNIMOD accession or a mass, and are carried in ProForma as [Info:...] tags: UniProt:N,N,N-trimethylglycine on G. Their ptm_sites rows exist and carry modification_name, with modification null, so a query by name finds them and a query by UNIMOD accession will not."
    },
    {
     "code": "isobaric_reference_channels",
@@ -535,7 +530,7 @@
   },
   "findings_by_severity": {
    "error": 0,
-   "warning": 5,
+   "warning": 4,
    "info": 3
   },
   "finding_codes": [
@@ -545,18 +540,17 @@
    "occupancy_not_ingested",
    "run_counts_missing",
    "sdrf_conflicting_rows",
-   "unplaced_ptm_sites",
-   "unresolved_modifications"
+   "unplaced_ptm_sites"
   ],
   "bundle": {
-   "bundle_id": "38738c52be2a7f89",
-   "written_utc": "2026-12-23T18:22:42+00:00",
-   "ingester_version": "1.4.0",
+   "bundle_id": "012c89938abec8e5",
+   "written_utc": "2026-12-30T13:36:56+00:00",
+   "ingester_version": "1.8.0",
    "reconciliation_ok": true,
    "reconciliation_failed": [],
    "reconciliation_explained": []
   },
-  "summary": "PXD029785 is a DDA isobaric dataset (Homo sapiens) with 75 runs, 46 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 1,828,353 PSMs and 10,020 protein groups; 154,877 peptidoforms pass 1% on its PEP q-value, and the repository holds 289,816 PTM sites for it. 5 open warnings about it are recorded.",
+  "summary": "PXD029785 is a DDA isobaric dataset (Homo sapiens) with 75 runs, 46 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.16. At 1% FDR the search reports 1,828,353 PSMs and 10,020 protein groups; 154,877 peptidoforms pass 1% on its PEP q-value, and the repository holds 289,816 PTM sites for it. 4 open warnings about it are recorded.",
   "page": "datasets/PXD029785.html",
   "json": "datasets/PXD029785.json",
   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD029785.html",

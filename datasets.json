@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "e3566f45f5209fdf",
+  "catalog_id": "74b906469f0fe4af",
   "catalog_version": "21",
   "schema_version": "0.0.19",
   "builder_version": "1.5.0",
-  "built_utc": "2026-12-31T04:02:56+00:00",
+  "built_utc": "2026-12-31T10:50:07+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -14422,6 +14422,108 @@
    "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD067102.json"
   },
   {
+   "dataset_id": "PXD067225-polyub",
+   "accession": "PXD067225",
+   "split_group": "polyub",
+   "split_reason": "enrichment",
+   "siblings": [
+    "PXD067225-total"
+   ],
+   "title": "Effect of heat-shock on total, poly-ubiquitylated, and insoluble proteomes of human IMR-90 fibroblasts in different proliferation states",
+   "organisms": [
+    "NCBITaxon:9606"
+   ],
+   "organism_names": [
+    "Homo sapiens"
+   ],
+   "acquisition": "DDA",
+   "quant_method": "isobaric",
+   "labelling": "TMT",
+   "enrichment": [
+    "none"
+   ],
+   "enrichment_mixed": false,
+   "n_runs": 8,
+   "n_samples": 18,
+   "n_psms_1pct": 94530,
+   "n_peptidoforms_1pct": 52115,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 7009,
+   "n_ptm_sites": 99757,
+   "sdrf_status": "partial",
+   "findings_by_severity": {
+    "error": 0,
+    "warning": 6,
+    "info": 2
+   },
+   "finding_codes": [
+    "isobaric_rows_ambiguous_peptides",
+    "low_core_use",
+    "occupancy_not_ingested",
+    "qc_payload_definition_unknown",
+    "run_counts_missing",
+    "sdrf_partial",
+    "sdrf_uncoded",
+    "unplaced_ptm_sites"
+   ],
+   "summary": "PXD067225-polyub is a DDA isobaric dataset (Homo sapiens) with 8 runs, 18 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.18. At 1% FDR the search reports 94,530 PSMs and 7,009 protein groups; 52,115 peptidoforms pass 1% on its PEP q-value, and the repository holds 99,757 PTM sites for it. 6 open warnings about it are recorded. It is one part of deposit PXD067225, which was searched in parts (split by enrichment). The deposit's other part is PXD067225-total.",
+   "page": "datasets/PXD067225-polyub.html",
+   "json": "datasets/PXD067225-polyub.json",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD067225-polyub.html",
+   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD067225-polyub.json"
+  },
+  {
+   "dataset_id": "PXD067225-total",
+   "accession": "PXD067225",
+   "split_group": "total",
+   "split_reason": "enrichment",
+   "siblings": [
+    "PXD067225-polyub"
+   ],
+   "title": "Effect of heat-shock on total, poly-ubiquitylated, and insoluble proteomes of human IMR-90 fibroblasts in different proliferation states",
+   "organisms": [
+    "NCBITaxon:9606"
+   ],
+   "organism_names": [
+    "Homo sapiens"
+   ],
+   "acquisition": "DDA",
+   "quant_method": "isobaric",
+   "labelling": "TMT",
+   "enrichment": [
+    "none"
+   ],
+   "enrichment_mixed": false,
+   "n_runs": 36,
+   "n_samples": 18,
+   "n_psms_1pct": 314596,
+   "n_peptidoforms_1pct": 117880,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 9132,
+   "n_ptm_sites": 223916,
+   "sdrf_status": "partial",
+   "findings_by_severity": {
+    "error": 0,
+    "warning": 6,
+    "info": 2
+   },
+   "finding_codes": [
+    "isobaric_rows_ambiguous_peptides",
+    "low_core_use",
+    "occupancy_not_ingested",
+    "qc_payload_definition_unknown",
+    "run_counts_missing",
+    "sdrf_partial",
+    "sdrf_uncoded",
+    "unplaced_ptm_sites"
+   ],
+   "summary": "PXD067225-total is a DDA isobaric dataset (Homo sapiens) with 36 runs, 18 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.18. At 1% FDR the search reports 314,596 PSMs and 9,132 protein groups; 117,880 peptidoforms pass 1% on its PEP q-value, and the repository holds 223,916 PTM sites for it. 6 open warnings about it are recorded. It is one part of deposit PXD067225, which was searched in parts (split by enrichment). The deposit's other part is PXD067225-polyub.",
+   "page": "datasets/PXD067225-total.html",
+   "json": "datasets/PXD067225-total.json",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD067225-total.html",
+   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD067225-total.json"
+  },
+  {
    "dataset_id": "PXD067595",
    "accession": "PXD067595",
    "split_group": null,
@@ -16326,6 +16428,18 @@
    ],
    "page": "datasets/PXD061756.html",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD061756.html"
+  },
+  {
+   "accession": "PXD067225",
+   "dataset_ids": [
+    "PXD067225-polyub",
+    "PXD067225-total"
+   ],
+   "split_reasons": [
+    "enrichment"
+   ],
+   "page": "datasets/PXD067225.html",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD067225.html"
   },
   {
    "accession": "PXD067637",

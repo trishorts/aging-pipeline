@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "1ad29f6581384644",
+  "catalog_id": "c18993f002675e7a",
   "catalog_version": "21",
   "schema_version": "0.0.19",
   "builder_version": "1.5.0",
-  "built_utc": "2026-12-31T22:01:48+00:00",
+  "built_utc": "2027-01-01T03:51:04+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -329,6 +329,7 @@
    "unplaced_ptm_sites"
   ],
   "siblings": [
+   "PXD067225-insoluble",
    "PXD067225-total"
   ],
   "bundle": {
@@ -339,7 +340,7 @@
    "reconciliation_failed": [],
    "reconciliation_explained": []
   },
-  "summary": "PXD067225-polyub is a DDA isobaric dataset (Homo sapiens) with 8 runs, 18 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.18. At 1% FDR the search reports 94,530 PSMs and 7,009 protein groups; 52,115 peptidoforms pass 1% on its PEP q-value, and the repository holds 99,757 PTM sites for it. 6 open warnings about it are recorded. It is one part of deposit PXD067225, which was searched in parts (split by enrichment). The deposit's other part is PXD067225-total.",
+  "summary": "PXD067225-polyub is a DDA isobaric dataset (Homo sapiens) with 8 runs, 18 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.18. At 1% FDR the search reports 94,530 PSMs and 7,009 protein groups; 52,115 peptidoforms pass 1% on its PEP q-value, and the repository holds 99,757 PTM sites for it. 6 open warnings about it are recorded. It is one part of deposit PXD067225, which was searched in parts (split by enrichment). The deposit's other parts are PXD067225-insoluble and PXD067225-total.",
   "page": "datasets/PXD067225-polyub.html",
   "json": "datasets/PXD067225-polyub.json",
   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD067225-polyub.html",

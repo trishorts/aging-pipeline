@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "1ad29f6581384644",
+  "catalog_id": "c18993f002675e7a",
   "catalog_version": "21",
   "schema_version": "0.0.19",
   "builder_version": "1.5.0",
-  "built_utc": "2026-12-31T22:01:48+00:00",
+  "built_utc": "2027-01-01T03:51:04+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -14422,11 +14422,64 @@
    "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD067102.json"
   },
   {
+   "dataset_id": "PXD067225-insoluble",
+   "accession": "PXD067225",
+   "split_group": "insoluble",
+   "split_reason": "enrichment",
+   "siblings": [
+    "PXD067225-polyub",
+    "PXD067225-total"
+   ],
+   "title": "Effect of heat-shock on total, poly-ubiquitylated, and insoluble proteomes of human IMR-90 fibroblasts in different proliferation states",
+   "organisms": [
+    "NCBITaxon:9606"
+   ],
+   "organism_names": [
+    "Homo sapiens"
+   ],
+   "acquisition": "DDA",
+   "quant_method": "isobaric",
+   "labelling": "TMT",
+   "enrichment": [
+    "none"
+   ],
+   "enrichment_mixed": false,
+   "n_runs": 11,
+   "n_samples": 18,
+   "n_psms_1pct": 146195,
+   "n_peptidoforms_1pct": 57048,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 6322,
+   "n_ptm_sites": 112265,
+   "sdrf_status": "partial",
+   "findings_by_severity": {
+    "error": 0,
+    "warning": 6,
+    "info": 2
+   },
+   "finding_codes": [
+    "isobaric_rows_ambiguous_peptides",
+    "low_core_use",
+    "occupancy_not_ingested",
+    "qc_payload_definition_unknown",
+    "run_counts_missing",
+    "sdrf_partial",
+    "sdrf_uncoded",
+    "unplaced_ptm_sites"
+   ],
+   "summary": "PXD067225-insoluble is a DDA isobaric dataset (Homo sapiens) with 11 runs, 18 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.18. At 1% FDR the search reports 146,195 PSMs and 6,322 protein groups; 57,048 peptidoforms pass 1% on its PEP q-value, and the repository holds 112,265 PTM sites for it. 6 open warnings about it are recorded. It is one part of deposit PXD067225, which was searched in parts (split by enrichment). The deposit's other parts are PXD067225-polyub and PXD067225-total.",
+   "page": "datasets/PXD067225-insoluble.html",
+   "json": "datasets/PXD067225-insoluble.json",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD067225-insoluble.html",
+   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD067225-insoluble.json"
+  },
+  {
    "dataset_id": "PXD067225-polyub",
    "accession": "PXD067225",
    "split_group": "polyub",
    "split_reason": "enrichment",
    "siblings": [
+    "PXD067225-insoluble",
     "PXD067225-total"
    ],
    "title": "Effect of heat-shock on total, poly-ubiquitylated, and insoluble proteomes of human IMR-90 fibroblasts in different proliferation states",
@@ -14466,7 +14519,7 @@
     "sdrf_uncoded",
     "unplaced_ptm_sites"
    ],
-   "summary": "PXD067225-polyub is a DDA isobaric dataset (Homo sapiens) with 8 runs, 18 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.18. At 1% FDR the search reports 94,530 PSMs and 7,009 protein groups; 52,115 peptidoforms pass 1% on its PEP q-value, and the repository holds 99,757 PTM sites for it. 6 open warnings about it are recorded. It is one part of deposit PXD067225, which was searched in parts (split by enrichment). The deposit's other part is PXD067225-total.",
+   "summary": "PXD067225-polyub is a DDA isobaric dataset (Homo sapiens) with 8 runs, 18 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.18. At 1% FDR the search reports 94,530 PSMs and 7,009 protein groups; 52,115 peptidoforms pass 1% on its PEP q-value, and the repository holds 99,757 PTM sites for it. 6 open warnings about it are recorded. It is one part of deposit PXD067225, which was searched in parts (split by enrichment). The deposit's other parts are PXD067225-insoluble and PXD067225-total.",
    "page": "datasets/PXD067225-polyub.html",
    "json": "datasets/PXD067225-polyub.json",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD067225-polyub.html",
@@ -14478,6 +14531,7 @@
    "split_group": "total",
    "split_reason": "enrichment",
    "siblings": [
+    "PXD067225-insoluble",
     "PXD067225-polyub"
    ],
    "title": "Effect of heat-shock on total, poly-ubiquitylated, and insoluble proteomes of human IMR-90 fibroblasts in different proliferation states",
@@ -14517,7 +14571,7 @@
     "sdrf_uncoded",
     "unplaced_ptm_sites"
    ],
-   "summary": "PXD067225-total is a DDA isobaric dataset (Homo sapiens) with 36 runs, 18 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.18. At 1% FDR the search reports 314,596 PSMs and 9,132 protein groups; 117,880 peptidoforms pass 1% on its PEP q-value, and the repository holds 223,916 PTM sites for it. 6 open warnings about it are recorded. It is one part of deposit PXD067225, which was searched in parts (split by enrichment). The deposit's other part is PXD067225-polyub.",
+   "summary": "PXD067225-total is a DDA isobaric dataset (Homo sapiens) with 36 runs, 18 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.18. At 1% FDR the search reports 314,596 PSMs and 9,132 protein groups; 117,880 peptidoforms pass 1% on its PEP q-value, and the repository holds 223,916 PTM sites for it. 6 open warnings about it are recorded. It is one part of deposit PXD067225, which was searched in parts (split by enrichment). The deposit's other parts are PXD067225-insoluble and PXD067225-polyub.",
    "page": "datasets/PXD067225-total.html",
    "json": "datasets/PXD067225-total.json",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD067225-total.html",
@@ -16490,6 +16544,7 @@
   {
    "accession": "PXD067225",
    "dataset_ids": [
+    "PXD067225-insoluble",
     "PXD067225-polyub",
     "PXD067225-total"
    ],

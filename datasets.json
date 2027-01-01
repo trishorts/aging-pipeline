@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "c18993f002675e7a",
+  "catalog_id": "c9a25beb995d0b4d",
   "catalog_version": "21",
   "schema_version": "0.0.19",
   "builder_version": "1.5.0",
-  "built_utc": "2027-01-01T03:51:04+00:00",
+  "built_utc": "2027-01-01T18:44:05+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -13751,6 +13751,54 @@
    "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD059176.json"
   },
   {
+   "dataset_id": "PXD059303-colona",
+   "accession": "PXD059303",
+   "split_group": "colona",
+   "split_reason": "plex",
+   "siblings": [],
+   "title": "GTEx (PXD059303), colon, first half: nine whole TMT sets",
+   "organisms": [
+    "NCBITaxon:9606"
+   ],
+   "organism_names": [
+    "Homo sapiens"
+   ],
+   "acquisition": "DDA",
+   "quant_method": "isobaric",
+   "labelling": "TMT",
+   "enrichment": [
+    "none"
+   ],
+   "enrichment_mixed": false,
+   "n_runs": 108,
+   "n_samples": 73,
+   "n_psms_1pct": 810541,
+   "n_peptidoforms_1pct": 98301,
+   "confidence_rule": "pep_q_value",
+   "n_protein_groups_1pct": 7921,
+   "n_ptm_sites": 206511,
+   "sdrf_status": "trusted",
+   "findings_by_severity": {
+    "error": 0,
+    "warning": 4,
+    "info": 3
+   },
+   "finding_codes": [
+    "isobaric_reference_channels",
+    "isobaric_rows_ambiguous_peptides",
+    "low_core_use",
+    "occupancy_not_ingested",
+    "qc_payload_definition_unknown",
+    "run_counts_missing",
+    "unplaced_ptm_sites"
+   ],
+   "summary": "PXD059303-colona is a DDA isobaric dataset (Homo sapiens) with 108 runs, 73 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.18. At 1% FDR the search reports 810,541 PSMs and 7,921 protein groups; 98,301 peptidoforms pass 1% on its PEP q-value, and the repository holds 206,511 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD059303, which was searched in parts (split by plex). No other part of it is in this repository.",
+   "page": "datasets/PXD059303-colona.html",
+   "json": "datasets/PXD059303-colona.json",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD059303-colona.html",
+   "json_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD059303-colona.json"
+  },
+  {
    "dataset_id": "PXD059520",
    "accession": "PXD059520",
    "split_group": null,
@@ -16528,6 +16576,17 @@
    ],
    "page": "datasets/PXD054205.html",
    "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD054205.html"
+  },
+  {
+   "accession": "PXD059303",
+   "dataset_ids": [
+    "PXD059303-colona"
+   ],
+   "split_reasons": [
+    "plex"
+   ],
+   "page": "datasets/PXD059303.html",
+   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD059303.html"
   },
   {
    "accession": "PXD061756",

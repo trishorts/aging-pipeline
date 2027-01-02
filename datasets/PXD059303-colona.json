@@ -1,10 +1,10 @@
 {
  "catalog": {
-  "catalog_id": "c9a25beb995d0b4d",
+  "catalog_id": "c1d37875a73d08fe",
   "catalog_version": "21",
   "schema_version": "0.0.19",
   "builder_version": "1.5.0",
-  "built_utc": "2027-01-01T18:44:05+00:00",
+  "built_utc": "2027-01-02T06:09:43+00:00",
   "instance": "aging",
   "base_url": "https://trishorts.github.io/aging-pipeline/"
  },
@@ -462,7 +462,10 @@
    "run_counts_missing",
    "unplaced_ptm_sites"
   ],
-  "siblings": [],
+  "siblings": [
+   "PXD059303-heart",
+   "PXD059303-lung"
+  ],
   "bundle": {
    "bundle_id": "e06e95826347acc1",
    "written_utc": "2027-01-01T16:46:30+00:00",
@@ -471,7 +474,7 @@
    "reconciliation_failed": [],
    "reconciliation_explained": []
   },
-  "summary": "PXD059303-colona is a DDA isobaric dataset (Homo sapiens) with 108 runs, 73 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.18. At 1% FDR the search reports 810,541 PSMs and 7,921 protein groups; 98,301 peptidoforms pass 1% on its PEP q-value, and the repository holds 206,511 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD059303, which was searched in parts (split by plex). No other part of it is in this repository.",
+  "summary": "PXD059303-colona is a DDA isobaric dataset (Homo sapiens) with 108 runs, 73 samples and no enrichment step (whole proteome). It was reanalysed with MetaMorpheus 1.1.18. At 1% FDR the search reports 810,541 PSMs and 7,921 protein groups; 98,301 peptidoforms pass 1% on its PEP q-value, and the repository holds 206,511 PTM sites for it. 4 open warnings about it are recorded. It is one part of deposit PXD059303, which was searched in parts (split by plex). The deposit's other parts are PXD059303-heart and PXD059303-lung.",
   "page": "datasets/PXD059303-colona.html",
   "json": "datasets/PXD059303-colona.json",
   "page_url": "https://trishorts.github.io/aging-pipeline/datasets/PXD059303-colona.html",
